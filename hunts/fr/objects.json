@@ -1,0 +1,20 @@
+{
+  "B70": {
+    "title": "Ballon de la Coupe du monde 1970",
+    "text": "Le premier ballon de Coupe du monde avec le motif noir et blanc à 32 panneaux. Il a été conçu pour être facile à suivre à la télévision en noir et blanc.",
+    "tts": "Je suis le ballon de la Coupe du monde 1970. Grâce à mon motif noir et blanc, on pouvait facilement me suivre à la télévision."
+  },
+  "T22": {
+    "title": "Ballon connecté, 2022",
+    "text": "Ce ballon contient un capteur de mouvement en son centre. Il envoie de nombreuses fois par seconde des données sur chaque touche aux arbitres vidéo, ce qui les aide pour les décisions de hors-jeu et de main."
+  },
+  "G14": {
+    "title": "Caméra de la technologie sur la ligne de but",
+    "text": "L'une des caméras à grande vitesse qui surveillent le but. Sept d'entre elles sont braquées sur chaque but. Un ordinateur combine leurs images et indique à l'arbitre en moins d'une seconde si le ballon a franchi la ligne."
+  },
+  "S54": {
+    "title": "Maillot de match, années 1950",
+    "date": "années 1950",
+    "text": "Un maillot de match en laine. La laine tenait chaud, mais elle était lourde et absorbait la pluie et la sueur. Le maillot est conservé à faible lumière et à humidité stable pour préserver ses couleurs et ses fibres."
+  }
+}

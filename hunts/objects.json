@@ -1,0 +1,23 @@
+{
+  "B70": {
+    "title": "Match ball, 1970 World Cup",
+    "date": "1970",
+    "text": "The first World Cup ball with the black-and-white pattern of 32 panels. It was designed to be easy to follow on black-and-white television.",
+    "tts": "I'm the match ball from the 1970 World Cup. My black-and-white pattern made me easy to follow on television."
+  },
+  "T22": {
+    "title": "Connected match ball, 2022",
+    "date": "2022",
+    "text": "This ball has a motion sensor in its centre. It sends data about every touch to the video assistant referees many times per second, which helps with offside and handball decisions."
+  },
+  "G14": {
+    "title": "Goal-line technology camera",
+    "date": "2014",
+    "text": "One of the high-speed cameras that watch the goal. Seven of them point at each goal, and a computer combines their views to tell the referee within a second whether the ball crossed the line."
+  },
+  "S54": {
+    "title": "Match shirt, 1950s",
+    "date": "1950s",
+    "text": "A wool match shirt. Wool was warm but heavy, and it soaked up rain and sweat. It is kept in low light and stable humidity so its colours and fibres last."
+  }
+}

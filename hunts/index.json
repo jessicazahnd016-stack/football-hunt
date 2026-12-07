@@ -1,0 +1,41 @@
+{
+  "settings": {
+    "museum": "Football Museum",
+    "reportEmailEndpoint": "",
+    "levels": [
+      {
+        "id": "younger",
+        "label": "Ages 8–11"
+      },
+      {
+        "id": "middle",
+        "label": "Ages 12–15"
+      },
+      {
+        "id": "older",
+        "label": "Ages 16+"
+      }
+    ],
+    "defaultLanguage": "en",
+    "languages": [
+      {
+        "code": "en",
+        "label": "English"
+      },
+      {
+        "code": "de",
+        "label": "Deutsch"
+      },
+      {
+        "code": "fr",
+        "label": "Français"
+      }
+    ]
+  },
+  "hunts": [
+    "design",
+    "technology",
+    "collections",
+    "showcase"
+  ]
+}

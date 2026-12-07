@@ -1,0 +1,264 @@
+{
+  "id": "design",
+  "title": "Design im Fussball",
+  "subtitle": "Bälle, Trikots und die Entscheidungen dahinter",
+  "duration": "75–90 Min.",
+  "intro": "Jedes Objekt im Fussball wurde von jemandem gestaltet, der ein Problem lösen musste. Euer Team arbeitet als Design-Detektive: Schaut genau hin, testet Ideen und findet heraus, warum die Dinge so aussehen, wie sie aussehen.",
+  "bigQuestion": {
+    "younger": "Gestaltet einen neuen Matchball für die nächste Weltmeisterschaft. Wie sieht er aus, und welches Problem löst er?",
+    "default": "Ihr gestaltet den Matchball für eine Weltmeisterschaft im Jahr 2034. Was behaltet ihr bei, was ändert ihr, und warum? Nutzt mindestens eine Entdeckung von heute."
+  },
+  "stations": [
+    {
+      "id": "d1",
+      "title": "Zählen ohne zu zählen",
+      "zone": "Ballsammlung",
+      "challenge": "Sucht den schwarz-weissen Ball der Weltmeisterschaft 1970 (oder einen anderen klassischen Ball mit 32 Feldern). Er besteht aus weissen Sechsecken und schwarzen Fünfecken. Wie viele schwarze Fünfecke hat er?\n\nIhr seht nur die Hälfte des Balls. Ihr braucht also eine Strategie, nicht nur Zählen.",
+      "think": "Was könnt ihr sehen? Was ist versteckt? Gibt es ein Muster, das sich wiederholt?",
+      "task": { "label": "Anzahl schwarze Fünfecke", "accept": ["12", "zwölf"] },
+      "hints": [
+        "Ihr seht ungefähr die Hälfte des Balls. Sieht die versteckte Hälfte anders aus als die sichtbare?",
+        "Zählt die schwarzen Felder auf der vorderen Seite und überlegt dann, was hinten ist.",
+        "Die Antwort liegt zwischen 10 und 14. Jedes schwarze Fünfeck ist ganz von weissen Sechsecken umgeben."
+      ],
+      "explain": "12 Fünfecke + 20 Sechsecke = 32 Felder. Mathematikerinnen und Mathematiker können beweisen, dass ein Ball aus Sechsecken immer genau 12 Fünfecke braucht, um sich zu schliessen. Chemiker fanden später dieselbe Form in einem Molekül mit dem Spitznamen «Buckyball».",
+      "note": "Mit welcher Strategie habt ihr die versteckten Felder herausgefunden?",
+      "variants": {
+        "younger": { "think": "Zählt die schwarzen Felder, die ihr sehen könnt. Überlegt dann: Was ist auf der Rückseite des Balls?" },
+        "older": {
+          "think": "Könnt ihr eure Antwort beweisen, ohne den Ball zu drehen? Schaut, wie viele Sechsecke jedes Fünfeck berühren.",
+          "explain": "12 Fünfecke + 20 Sechsecke = 32 Felder. Die Eulersche Polyederformel (Ecken − Kanten + Flächen = 2) beweist, dass jeder Ball aus Sechsecken und Fünfecken, bei dem sich an jeder Ecke drei Felder treffen, genau 12 Fünfecke braucht. Dieselbe Form steckt im Kohlenstoff-Molekül «Buckyball»."
+        }
+      }
+    },
+    {
+      "id": "d2",
+      "title": "Schwarz-weiss aus gutem Grund",
+      "zone": "Ballsammlung",
+      "challenge": "Der Ball der Weltmeisterschaft 1970 machte das schwarz-weisse Muster berühmt. Schaut euch den Ball und andere Objekte aus derselben Zeit in der Nähe an.\n\nWarum haben die Designer wohl Schwarz und Weiss gewählt?",
+      "think": "Was war 1970 neu? Wer schaute die Weltmeisterschaft, und wie?",
+      "task": {
+        "options": [
+          { "text": "Damit man ihn im Schwarz-Weiss-Fernsehen besser verfolgen konnte" },
+          { "text": "Weil schwarze Farbe billiger war", "feedback": "Kosten spielen beim Design eine Rolle. Aber was war um 1970 sonst noch neu? Wie haben Millionen Fans zugeschaut?" },
+          { "text": "Damit die Spieler sehen, wie er sich dreht", "feedback": "Mit dem Muster sieht man den Drall besser, aber das war ein Nebeneffekt. Denkt an das grösste Publikum im Jahr 1970." },
+          { "text": "Passend zum schwarzen Dress des Schiedsrichters", "feedback": "Witzige Idee! Gibt es in der Ausstellung Hinweise darauf? Sucht nach Hinweisen zum Fernsehen." }
+        ]
+      },
+      "hints": [
+        "Der Name des Balls, Telstar, stammt von einem Satelliten, der Fernsehbilder um die Welt schickte.",
+        "Die meisten Familien hatten 1970 noch keinen Farbfernseher."
+      ],
+      "explain": "Der Ball wurde nach dem Fernsehsatelliten Telstar benannt. Die meisten Fans schauten noch auf Schwarz-Weiss-Fernsehern, und ein einfarbiger brauner oder weisser Ball war auf dem Bildschirm schwer zu verfolgen. Starker Kontrast löste das Problem.",
+      "note": "Schreibt eine Sache auf, die ihr in der Ausstellung bemerkt habt und die euch bei der Entscheidung geholfen hat."
+    },
+    {
+      "id": "d3",
+      "title": "Zeitreise der Bälle",
+      "zone": "Ballsammlung",
+      "challenge": "Bringt diese vier Bälle in die richtige Reihenfolge, den ältesten zuerst. Auf den Karten stehen keine Jahreszahlen. Nutzt deshalb Hinweise an den Bällen selbst: das Material, wie die Felder verbunden sind und die Technik im Inneren.",
+      "think": "Welche Merkmale sind ältere Technik? Welches Problem hat jede Veränderung vielleicht gelöst?",
+      "task": {
+        "items": [
+          "Brauner Lederball mit Schnürung",
+          "Schwarz-weisser Ball mit 32 genähten Feldern",
+          "Ball mit 14 Feldern, verklebt und verschweisst statt genäht",
+          "Ball mit einem Bewegungssensor, der jede Berührung misst"
+        ]
+      },
+      "hints": [
+        "Die Schnürung war nötig, um das Leder um eine Luftblase im Inneren zu schliessen.",
+        "Felder zu verkleben braucht moderne Materialien und Maschinen. Genäht wurde zuerst.",
+        "Ein Sensor, der während des Spiels Daten sendet, braucht sehr neue Technik."
+      ],
+      "explain": "Geschnürtes Leder (frühe 1900er-Jahre) → 32 genähte Felder (1970) → 14 verschweisste Felder (2006) → ein vernetzter Ball mit Sensor (2022). Jede Veränderung löste ein Problem: schweres, nasses Leder, Sichtbarkeit im Fernsehen, Rundheit und Hilfe für die Schiedsrichter.",
+      "note": "Welche Veränderung am Ball war eurer Meinung nach die grösste Verbesserung? Warum?",
+      "variants": {
+        "younger": { "task": { "items": ["Brauner Lederball mit Schnürung", "Schwarz-weisser Ball mit 32 genähten Feldern", "Ball mit einem Bewegungssensor, der jede Berührung misst"] } }
+      }
+    },
+    {
+      "id": "d9",
+      "title": "Wie schwer ist ein Ball?",
+      "zone": "Ballsammlung",
+      "challenge": "Schaut euch die Matchbälle in der Ausstellung an, aber nicht berühren! Schätzt, wie schwer ein moderner Matchball ist.",
+      "think": "Wovon kennt ihr das Gewicht? Ein Handy? Eine Wasserflasche? Vergleicht.",
+      "task": { "label": "Gewicht eines Matchballs", "unit": "g" },
+      "hints": [
+        "Eine 5-dl-Wasserflasche wiegt 500 g.",
+        "Ein Matchball ist etwas leichter als eine 5-dl-Wasserflasche."
+      ],
+      "explain": "Laut den Spielregeln muss ein Ball zu Spielbeginn 410–450 g wiegen. Alte Lederbälle saugten Regen auf und konnten während eines Spiels viel schwerer werden. Kopfbälle taten dann richtig weh.",
+      "note": "Womit habt ihr den Ball verglichen, um zu schätzen?",
+      "variants": { "younger": { "task": { "label": "Gewicht eines Matchballs", "unit": "g" } } }
+    },
+    {
+      "id": "d4",
+      "title": "Der Ball, der zu viel flatterte",
+      "zone": "Überall: Kopfhörer auf oder zusammenstehen",
+      "challenge": "Hört zu, wie eine Balldesignerin ein Problem mit ihrem neuen Ball beschreibt. Findet heraus, was schiefgelaufen ist.",
+      "media": {
+        "lang": "de-CH",
+        "tts": "Hallo, ich gestalte Fussbälle. Bei unserem neuen Ball haben wir die Zahl der Felder auf nur acht reduziert. Er ist runder als je zuvor, und die Nähte sind sehr glatt. Aber einige Torhüter haben sich beschwert. Bei hohem Tempo hat der Ball in der Luft geflattert und die Richtung gewechselt, und zwar völlig unberechenbar. Findet ihr heraus, warum?"
+      },
+      "task": {
+        "options": [
+          { "text": "Weniger und glattere Nähte veränderten, wie die Luft um den Ball strömt" },
+          { "text": "Der Ball war zu schwer", "feedback": "Das Gewicht ist in den Spielregeln festgelegt und hat sich nicht verändert. Was hat die Designerin gesagt, das sie verändert haben?" },
+          { "text": "Die Handschuhe der Torhüter waren zu rutschig", "feedback": "Das würde das Fangen beeinflussen, nicht den Flug durch die Luft. Hört noch einmal hin: Was ist an der Oberfläche anders?" },
+          { "text": "Der Ball war zu rund", "feedback": "Nah dran! Ein runderer Ball sollte eigentlich berechenbarer fliegen. Was hat sich sonst noch verändert, als es nur noch acht Felder waren?" }
+        ]
+      },
+      "hints": [
+        "Hört noch einmal auf die zwei Dinge, die die Designerin verändert hat.",
+        "Denkt an einen Golfball. Warum hat er Dellen und ist nicht glatt?"
+      ],
+      "explain": "Nähte und Oberflächenstruktur halten die Luft um einen fliegenden Ball stabil. Ein sehr glatter Ball kann «flattern»: Bei bestimmten Geschwindigkeiten wackelt er unberechenbar. Darum haben neuere Bälle absichtlich kleine Strukturen und Rillen.",
+      "note": "Schreibt einen Satz: Wie kann ein winziges Design-Detail ein ganzes Spiel verändern?"
+    },
+    {
+      "id": "d5",
+      "title": "Trikot-Duell",
+      "zone": "Trikots",
+      "challenge": "Geht zu den Trikots. Alle im Team wählen ein anderes Trikot. Tretet ein paar Meter zurück und vergleicht sie.\n\nBesprecht: Was macht ein Trikot von Weitem gut erkennbar, für Spielerinnen und Spieler, Schiedsrichter und Fernsehpublikum?",
+      "task": {
+        "prompts": [
+          "Welches Trikot erkennt man von Weitem am besten? Warum?",
+          "Welches würde mit dem Rasen oder einem anderen Team verwechselt?",
+          "Helfen Nummern, Namen und Logos oder stören sie?"
+        ],
+        "label": "Einigt euch auf 3 Design-Regeln für ein gutes Fussballtrikot"
+      },
+      "hints": [
+        "Kneift die Augen zusammen. Welche Trikots stechen dann noch heraus?",
+        "Denkt an Kontrast: hell gegen dunkel und Farben, die weit auseinanderliegen."
+      ],
+      "explain": "Trikotdesigner bringen Tradition, Sponsoren und Mode unter einen Hut, aber Kontrast kommt immer zuerst. Vor jedem Spiel prüft der Schiedsrichter, ob man beide Teams und die Torhüter auseinanderhalten kann.",
+      "variants": {
+        "younger": {
+          "task": {
+            "prompts": [
+              "Welches Trikot erkennt man von Weitem am besten? Warum?",
+              "Welches würde mit dem Rasen oder einem anderen Team verwechselt?",
+              "Helfen Nummern, Namen und Logos oder stören sie?"
+            ],
+            "label": "Einigt euch auf 3 Design-Regeln für ein gutes Fussballtrikot"
+          }
+        }
+      }
+    },
+    {
+      "id": "d10",
+      "title": "Der Distanztest",
+      "zone": "Trikots",
+      "challenge": "Minispiel: Testet eure Trikot-Regeln in echt.\n\nWählt ein ausgestelltes Trikot. Eine Person stellt sich daneben. Alle anderen gehen Schritt für Schritt rückwärts (normale Schritte), bis sie die Nummer nicht mehr lesen können. Zählt die Schritte. Testet dann ein zweites Trikot mit einem anderen Design.",
+      "think": "Bevor ihr startet: Welches Trikot wird wohl gewinnen, und warum?",
+      "task": {
+        "record": ["Trikot 1: Schritte, bis die Nummer unlesbar war", "Trikot 2: Schritte, bis die Nummer unlesbar war"],
+        "checklist": ["Alle haben mitgemacht", "Wir haben normale Schritte gemacht, keine Riesenschritte"],
+        "label": "Welche Nummer konnte man von weiter weg lesen, und welche Design-Regel erklärt das?"
+      },
+      "hints": [
+        "Vergleicht die Farbe jeder Nummer mit der Farbe des Trikots dahinter.",
+        "Dicke, einfache Ziffern sind leichter zu lesen als dünne oder verschnörkelte."
+      ],
+      "explain": "Ihr habt gerade einen echten Design-Test gemacht: eine Vorhersage, ein fairer Vergleich und ein Ergebnis. Trikotdesigner testen, ob Nummern von der Tribüne und im Fernsehen lesbar sind, auch für Menschen mit Farbenblindheit.",
+      "note": "Stimmte eure Vorhersage? Was hat euch überrascht?"
+    },
+    {
+      "id": "d6",
+      "title": "Gestaltet euer Trikot",
+      "zone": "Überall: Sucht euch einen Sitzplatz",
+      "challenge": "Gestaltet mit euren Regeln aus dem Trikot-Duell ein Heimtrikot für euer Schulteam. Achtet auf die zwei Anzeigen: Sie zeigen, ob man eure Nummer von der Tribüne lesen kann und ob das Trikot auf dem Rasen heraussticht.",
+      "task": {
+        "checklist": ["Wir haben mindestens zwei unserer Regeln angewendet", "Beide Anzeigen sind grün oder gelb", "Alle im Team haben mindestens etwas ausgewählt"],
+        "label": "Welche eurer Regeln habt ihr angewendet, und wo?"
+      },
+      "hints": [
+        "Starker Kontrast heisst hell gegen dunkel. Probiert eine dunkle Nummer auf einem hellen Trikot oder umgekehrt.",
+        "Grüne Trikots sieht man auf dem Rasen schlecht. Manche Grautöne auch."
+      ],
+      "explain": "Professionelle Trikotdesigner machen dieselben Kontrast-Checks. Vor jedem Spiel prüft der Schiedsrichter ausserdem, ob man beide Teams und beide Torhüter unterscheiden kann, auch mit Farbenblindheit."
+    },
+    {
+      "id": "d8",
+      "title": "Die Vitrine prüfen",
+      "zone": "Überall",
+      "challenge": "Ausstellungsdesigner vergleichen jede neue Vitrine mit dem Plan. Oben seht ihr den Plan. Darunter seht ihr, was gebaut wurde, und 5 Dinge sind falsch.\n\nTippt auf jeden Fehler im unteren Bild.",
+      "think": "Teilt das Bild auf. Jede Person prüft einen Teil.",
+      "task": {
+        "labels": ["Der Plan", "Was gebaut wurde: Tippt auf die Fehler"],
+        "spots": [
+          { "label": "Der Kragen ist gelb statt weiss" },
+          { "label": "Der Streifen am linken Ärmel fehlt" },
+          { "label": "Der Stern über dem Wappen fehlt" },
+          { "label": "Die Nummer ist 16 statt 10" },
+          { "label": "Dem Ball fehlt ein schwarzes Feld" }
+        ]
+      },
+      "hints": [
+        "Schaut an den Rändern des Trikots: Kragen und Ärmel.",
+        "Zählt die Felder auf dem Ball."
+      ],
+      "explain": "Arbeit mit einem Plan zu vergleichen ist eine Schlüsselkompetenz für Designerinnen, Ingenieure und Museumsteams. Das Bild aufzuteilen und Stück für Stück zu prüfen geht schneller, als alles auf einmal abzusuchen.",
+      "note": "Mit welcher Strategie hat euer Team die Fehler gefunden?",
+      "variants": {
+        "younger": {
+          "task": {
+            "labels": ["Der Plan", "Was gebaut wurde: Findet 3 Fehler"],
+            "spots": [
+              { "label": "Der Kragen ist gelb statt weiss" },
+              { "label": "Der Streifen am linken Ärmel fehlt" },
+              { "label": "Der Stern über dem Wappen fehlt" },
+              { "label": "Die Nummer ist 16 statt 10" },
+              { "label": "Dem Ball fehlt ein schwarzes Feld" }
+            ]
+          }
+        }
+      }
+    }
+  ],
+  "missions": [
+    {
+      "id": "dm1",
+      "title": "Die Wahl des Scouts",
+      "zone": "Wo ihr gerade seid",
+      "challenge": "Deine Rolle: Scout. Finde in 3 Minuten das Objekt im Museum, das deiner Meinung nach am meisten über Design erzählt. Stell dich daneben, während jemand aus deinem Team dich fotografiert.",
+      "task": {
+        "checklist": ["Du bist auf dem Foto, neben dem Objekt", "Keine Gesichter von anderen Besucherinnen und Besuchern auf dem Foto"],
+        "label": "Warum dieses Objekt? Zeig auf ein Design-Detail, das man sehen kann."
+      },
+      "explain": "Ein Objekt auszuwählen und die Wahl zu begründen, ist die tägliche Arbeit von Kuratorinnen und Kuratoren."
+    },
+    {
+      "id": "dm2",
+      "title": "Design-Detektiv",
+      "zone": "Wo ihr gerade seid",
+      "challenge": "Deine Rolle: Analyst. Finde ein Schild oder eine Tafel, die erklärt, warum etwas so gestaltet wurde. Fotografiere es. Erkläre dann deinem Team die Design-Entscheidung in deinen eigenen Worten.",
+      "task": {
+        "checklist": ["Der Text ist auf dem Foto lesbar", "Ich habe es meinem Team erklärt"],
+        "label": "Welche Design-Entscheidung hast du gefunden, und warum wurde sie getroffen?"
+      },
+      "explain": "Analystinnen und Analysten suchen Belege, bevor sie etwas glauben. Ein Schild ist ein Beleg, und das Objekt selbst auch."
+    },
+    {
+      "id": "dm3",
+      "title": "Der Captain entscheidet",
+      "zone": "Wo ihr gerade seid",
+      "challenge": "Deine Rolle: Captain. Frag alle im Team, welches Design ihr bisher am besten fandet und warum. Hör allen zu, ohne zu unterbrechen. Triff dann die Entscheidung und erkläre sie dem Team.",
+      "task": {
+        "checklist": ["Ich habe alle im Team gefragt", "Ich habe dem Team meine Entscheidung erklärt"],
+        "label": "Das beste Design bisher und die Begründung des Captains"
+      },
+      "explain": "Gute Captains hören zuerst zu und entscheiden danach."
+    },
+    {
+      "id": "dm4",
+      "title": "Interview mit einem Star-Designer",
+      "zone": "Wo ihr gerade seid",
+      "challenge": "Deine Rolle: Reporter. Interviewe jemanden aus deinem Team, als wäre die Person ein Star des Trikotdesigns. Frag, was sie an einem Trikot im Museum ändern würde und warum. Schreib die Antwort als Zitat auf.",
+      "task": { "label": "Das Zitat und der Name eures «Star-Designers»" },
+      "explain": "Reporterinnen und Reporter machen aus Gesprächen Geschichten. Euer Zitat kommt in die Team-Präsentation."
+    }
+  ]
+}

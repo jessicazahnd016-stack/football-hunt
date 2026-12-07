@@ -1,0 +1,264 @@
+{
+  "id": "design",
+  "title": "Le design dans le football",
+  "subtitle": "Ballons, maillots et les choix qui se cachent derrière",
+  "duration": "75 à 90 min",
+  "intro": "Chaque objet du football a été conçu par quelqu'un qui devait résoudre un problème. Votre équipe va jouer les détectives du design : observez attentivement, testez des idées et découvrez pourquoi les choses ont l'apparence qu'elles ont.",
+  "bigQuestion": {
+    "younger": "Imaginez un nouveau ballon pour la prochaine Coupe du monde. À quoi ressemble-t-il, et quel problème résout-il ?",
+    "default": "Vous concevez le ballon officiel d'une Coupe du monde en 2034. Que gardez-vous, que changez-vous, et pourquoi ? Appuyez-vous sur au moins une découverte faite aujourd'hui."
+  },
+  "stations": [
+    {
+      "id": "d1",
+      "title": "Compter sans compter",
+      "zone": "Collection de ballons",
+      "challenge": "Trouvez le ballon noir et blanc de la Coupe du monde 1970 (ou un autre ballon classique à 32 panneaux). Il est fait d'hexagones blancs et de pentagones noirs. Combien de pentagones noirs a-t-il ?\n\nVous ne voyez que la moitié du ballon : il vous faut une stratégie, pas seulement compter.",
+      "think": "Que voyez-vous ? Qu'est-ce qui est caché ? Y a-t-il un motif qui se répète ?",
+      "task": { "label": "Nombre de pentagones noirs", "accept": ["12", "douze"] },
+      "hints": [
+        "Vous voyez environ la moitié du ballon. La moitié cachée est-elle différente de celle que vous voyez ?",
+        "Comptez les panneaux noirs du côté visible, puis réfléchissez à ce qu'il y a derrière.",
+        "La réponse se situe entre 10 et 14. Chaque pentagone noir est entièrement entouré d'hexagones blancs."
+      ],
+      "explain": "12 pentagones + 20 hexagones = 32 panneaux. Les mathématiciens peuvent prouver qu'un ballon fait d'hexagones a toujours besoin d'exactement 12 pentagones pour se refermer. Des chimistes ont ensuite trouvé la même forme dans une molécule surnommée « buckyball ».",
+      "note": "Quelle stratégie votre équipe a-t-elle utilisée pour trouver les panneaux cachés ?",
+      "variants": {
+        "younger": { "think": "Comptez les panneaux noirs que vous voyez. Puis réfléchissez : qu'y a-t-il à l'arrière du ballon ?" },
+        "older": {
+          "think": "Pouvez-vous prouver votre réponse sans tourner le ballon ? Regardez combien d'hexagones touchent chaque pentagone.",
+          "explain": "12 pentagones + 20 hexagones = 32 panneaux. La formule d'Euler (sommets − arêtes + faces = 2) prouve que tout ballon fait d'hexagones et de pentagones, avec trois panneaux à chaque sommet, a besoin d'exactement 12 pentagones. On retrouve cette forme dans la molécule de carbone appelée « buckyball »."
+        }
+      }
+    },
+    {
+      "id": "d2",
+      "title": "Noir et blanc, pour une bonne raison",
+      "zone": "Collection de ballons",
+      "challenge": "Le ballon de la Coupe du monde 1970 a rendu célèbre le motif noir et blanc. Observez le ballon et les objets de la même époque à proximité.\n\nPourquoi les designers ont-ils choisi le noir et le blanc, selon vous ?",
+      "think": "Qu'est-ce qui était nouveau en 1970 ? Qui regardait la Coupe du monde, et comment ?",
+      "task": {
+        "options": [
+          { "text": "Pour qu'on le suive plus facilement à la télévision en noir et blanc" },
+          { "text": "Parce que la peinture noire était moins chère", "feedback": "Le coût compte en design. Mais qu'est-ce qui était nouveau vers 1970 ? Comment des millions de fans regardaient-ils les matchs ?" },
+          { "text": "Pour que les joueurs voient comment il tourne", "feedback": "Le motif permet en effet de mieux voir l'effet, mais c'était une conséquence. Pensez au plus grand public de 1970." },
+          { "text": "Pour aller avec la tenue noire de l'arbitre", "feedback": "Idée amusante ! Y a-t-il des preuves dans l'exposition ? Cherchez des indices sur la télévision." }
+        ]
+      },
+      "hints": [
+        "Le nom du ballon, Telstar, vient d'un satellite qui transmettait des images de télévision dans le monde entier.",
+        "En 1970, la plupart des familles n'avaient pas encore de télévision couleur."
+      ],
+      "explain": "Le ballon porte le nom du satellite de télévision Telstar. La plupart des fans regardaient encore les matchs sur des téléviseurs noir et blanc, et un ballon uni brun ou blanc était difficile à suivre à l'écran. Un fort contraste a résolu le problème.",
+      "note": "Notez un élément de l'exposition qui vous a aidés à décider."
+    },
+    {
+      "id": "d3",
+      "title": "La frise des ballons",
+      "zone": "Collection de ballons",
+      "challenge": "Classez ces quatre ballons du plus ancien au plus récent. Les cartes n'indiquent pas les années : servez-vous d'indices sur les ballons eux-mêmes, comme la matière, la façon dont les panneaux sont assemblés et la technologie à l'intérieur.",
+      "think": "Quelles caractéristiques sont des technologies plus anciennes ? Quel problème chaque changement a-t-il pu résoudre ?",
+      "task": {
+        "items": [
+          "Ballon en cuir brun avec un laçage",
+          "Ballon noir et blanc à 32 panneaux cousus",
+          "Ballon à 14 panneaux collés et thermosoudés, sans coutures",
+          "Ballon avec un capteur de mouvement qui enregistre chaque touche"
+        ]
+      },
+      "hints": [
+        "Le laçage servait à fermer le cuir autour d'une vessie remplie d'air.",
+        "Coller des panneaux demande des matériaux et des machines modernes. La couture est venue d'abord.",
+        "Un capteur qui envoie des données pendant le match exige une technologie très récente."
+      ],
+      "explain": "Cuir lacé (début des années 1900) → 32 panneaux cousus (1970) → 14 panneaux thermosoudés (2006) → un ballon connecté avec capteur (2022). Chaque changement a résolu un problème : le cuir lourd et mouillé, la visibilité à la télévision, la rondeur et l'aide aux arbitres.",
+      "note": "Selon vous, quel changement a été la plus grande amélioration ? Pourquoi ?",
+      "variants": {
+        "younger": { "task": { "items": ["Ballon en cuir brun avec un laçage", "Ballon noir et blanc à 32 panneaux cousus", "Ballon avec un capteur de mouvement qui enregistre chaque touche"] } }
+      }
+    },
+    {
+      "id": "d9",
+      "title": "Combien pèse un ballon ?",
+      "zone": "Collection de ballons",
+      "challenge": "Observez les ballons exposés, mais sans les toucher ! Estimez le poids d'un ballon de match moderne.",
+      "think": "De quoi connaissez-vous le poids ? Un téléphone ? Une bouteille d'eau ? Comparez.",
+      "task": { "label": "Poids d'un ballon de match", "unit": "g" },
+      "hints": [
+        "Une bouteille d'eau de 50 cl pèse 500 g.",
+        "Un ballon de match est un peu plus léger qu'une bouteille d'eau de 50 cl."
+      ],
+      "explain": "Selon les Lois du Jeu, un ballon doit peser entre 410 et 450 g au début du match. Les anciens ballons en cuir absorbaient la pluie et pouvaient devenir bien plus lourds pendant le match, ce qui rendait les têtes douloureuses.",
+      "note": "Avec quoi avez-vous comparé le ballon pour faire votre estimation ?",
+      "variants": { "younger": { "task": { "label": "Poids d'un ballon de match", "unit": "g" } } }
+    },
+    {
+      "id": "d4",
+      "title": "Le ballon qui flottait trop",
+      "zone": "Partout : mettez un casque ou rassemblez-vous",
+      "challenge": "Écoutez une designer de ballons décrire un problème avec son nouveau ballon. Trouvez ce qui n'a pas marché.",
+      "media": {
+        "lang": "fr-CH",
+        "tts": "Bonjour, je conçois des ballons. Pour notre nouveau ballon, nous avons réduit le nombre de panneaux à huit seulement. Il est plus rond que jamais, et ses coutures sont très lisses. Mais certains gardiens se sont plaints. À grande vitesse, le ballon flottait et changeait de direction dans l'air, de façon imprévisible. Pouvez-vous trouver pourquoi ?"
+      },
+      "task": {
+        "options": [
+          { "text": "Des coutures moins nombreuses et plus lisses ont changé la façon dont l'air circule autour du ballon" },
+          { "text": "Le ballon était trop lourd", "feedback": "Le poids est fixé par les Lois du Jeu et n'a pas changé. Qu'est-ce que la designer dit avoir changé ?" },
+          { "text": "Les gants des gardiens étaient trop glissants", "feedback": "Cela jouerait sur l'arrêt du ballon, pas sur sa trajectoire dans l'air. Réécoutez : qu'est-ce qui a changé à la surface ?" },
+          { "text": "Le ballon était trop rond", "feedback": "Presque ! Un ballon plus rond devrait voler de façon plus prévisible. Qu'est-ce qui a changé d'autre en passant à huit panneaux ?" }
+        ]
+      },
+      "hints": [
+        "Réécoutez les deux choses que la designer a changées.",
+        "Pensez à une balle de golf. Pourquoi a-t-elle des alvéoles au lieu d'être lisse ?"
+      ],
+      "explain": "Les coutures et la texture de la surface stabilisent l'air autour d'un ballon en vol. Un ballon très lisse peut « flotter » : à certaines vitesses, il oscille de façon imprévisible. C'est pourquoi les ballons récents ont volontairement de petites textures et rainures.",
+      "note": "Écrivez une phrase : comment un tout petit détail de design peut-il changer tout un match ?"
+    },
+    {
+      "id": "d5",
+      "title": "Duel de maillots",
+      "zone": "Maillots",
+      "challenge": "Rendez-vous vers les maillots. Chaque membre de l'équipe choisit un maillot différent. Reculez de quelques mètres et comparez-les.\n\nDiscutez : qu'est-ce qui rend un maillot facile à reconnaître de loin, pour les joueurs, les arbitres et les téléspectateurs ?",
+      "task": {
+        "prompts": [
+          "Quel maillot reconnaît-on le mieux de loin ? Pourquoi ?",
+          "Lequel se confondrait avec la pelouse ou avec une autre équipe ?",
+          "Les numéros, les noms et les logos aident-ils ou gênent-ils ?"
+        ],
+        "label": "Mettez-vous d'accord sur 3 règles de design pour un bon maillot de football"
+      },
+      "hints": [
+        "Plissez les yeux. Quels maillots ressortent encore ?",
+        "Pensez au contraste : clair contre foncé, et des couleurs très différentes."
+      ],
+      "explain": "Les designers de maillots jonglent avec la tradition, les sponsors et la mode, mais le contraste passe toujours en premier. Avant chaque match, l'arbitre vérifie qu'on peut distinguer les deux équipes et les gardiens.",
+      "variants": {
+        "younger": {
+          "task": {
+            "prompts": [
+              "Quel maillot reconnaît-on le mieux de loin ? Pourquoi ?",
+              "Lequel se confondrait avec la pelouse ou avec une autre équipe ?",
+              "Les numéros, les noms et les logos aident-ils ou gênent-ils ?"
+            ],
+            "label": "Mettez-vous d'accord sur 3 règles de design pour un bon maillot de football"
+          }
+        }
+      }
+    },
+    {
+      "id": "d10",
+      "title": "Le test de distance",
+      "zone": "Maillots",
+      "challenge": "Mini-jeu : testez vos règles de design en vrai.\n\nChoisissez un maillot exposé. Une personne se place à côté. Les autres reculent pas à pas (des pas normaux) jusqu'à ne plus pouvoir lire le numéro. Comptez les pas. Puis testez un deuxième maillot au design différent.",
+      "think": "Avant de commencer : quel maillot va gagner, selon vous, et pourquoi ?",
+      "task": {
+        "record": ["Maillot 1 : nombre de pas avant que le numéro devienne illisible", "Maillot 2 : nombre de pas avant que le numéro devienne illisible"],
+        "checklist": ["Tout le monde a participé", "Nous avons fait des pas normaux, pas des pas de géant"],
+        "label": "Quel numéro pouvait-on lire de plus loin, et quelle règle de design l'explique ?"
+      },
+      "hints": [
+        "Comparez la couleur de chaque numéro avec celle du maillot derrière.",
+        "Des chiffres épais et simples se lisent plus facilement que des chiffres fins ou fantaisie."
+      ],
+      "explain": "Vous venez de réaliser un vrai test de design : une prédiction, une comparaison équitable et un résultat. Les designers vérifient que les numéros sont lisibles depuis les tribunes et à la télévision, y compris pour les personnes daltoniennes.",
+      "note": "Votre prédiction était-elle juste ? Qu'est-ce qui vous a surpris ?"
+    },
+    {
+      "id": "d6",
+      "title": "Créez votre maillot",
+      "zone": "Partout : trouvez un endroit pour vous asseoir",
+      "challenge": "Avec vos règles du Duel de maillots, créez un maillot domicile pour l'équipe de votre école. Surveillez les deux indicateurs : ils montrent si votre numéro est lisible depuis les tribunes et si le maillot ressort sur la pelouse.",
+      "task": {
+        "checklist": ["Nous avons appliqué au moins deux de nos règles", "Les deux indicateurs sont verts ou jaunes", "Chaque membre de l'équipe a choisi au moins un élément"],
+        "label": "Quelles règles avez-vous appliquées, et où ?"
+      },
+      "hints": [
+        "Un fort contraste, c'est du clair contre du foncé. Essayez un numéro foncé sur un maillot clair, ou l'inverse.",
+        "Les maillots verts se voient mal sur la pelouse. Certains gris aussi."
+      ],
+      "explain": "Les designers de maillots professionnels font les mêmes vérifications de contraste. Avant chaque match, l'arbitre vérifie aussi qu'on peut distinguer les deux équipes et les deux gardiens, même en cas de daltonisme."
+    },
+    {
+      "id": "d8",
+      "title": "Vérifier la vitrine",
+      "zone": "Partout",
+      "challenge": "Les scénographes comparent toujours une nouvelle vitrine avec le plan. Le plan est en haut. En dessous, ce qui a été construit : 5 choses ne vont pas.\n\nTouchez chaque erreur sur l'image du bas.",
+      "think": "Partagez l'image. Chaque membre de l'équipe vérifie une partie.",
+      "task": {
+        "labels": ["Le plan", "Ce qui a été construit : touchez les erreurs"],
+        "spots": [
+          { "label": "Le col est jaune au lieu de blanc" },
+          { "label": "La bande sur la manche gauche manque" },
+          { "label": "L'étoile au-dessus de l'écusson manque" },
+          { "label": "Le numéro est 16 au lieu de 10" },
+          { "label": "Il manque un panneau noir au ballon" }
+        ]
+      },
+      "hints": [
+        "Regardez les bords du maillot : le col et les manches.",
+        "Comptez les panneaux du ballon."
+      ],
+      "explain": "Comparer un travail avec un plan est une compétence clé pour les designers, les ingénieurs et les équipes de musée. Découper l'image et la vérifier morceau par morceau est plus rapide que tout parcourir d'un coup.",
+      "note": "Quelle stratégie votre équipe a-t-elle utilisée pour trouver les erreurs ?",
+      "variants": {
+        "younger": {
+          "task": {
+            "labels": ["Le plan", "Ce qui a été construit : trouvez 3 erreurs"],
+            "spots": [
+              { "label": "Le col est jaune au lieu de blanc" },
+              { "label": "La bande sur la manche gauche manque" },
+              { "label": "L'étoile au-dessus de l'écusson manque" },
+              { "label": "Le numéro est 16 au lieu de 10" },
+              { "label": "Il manque un panneau noir au ballon" }
+            ]
+          }
+        }
+      }
+    }
+  ],
+  "missions": [
+    {
+      "id": "dm1",
+      "title": "Le choix de l'éclaireur",
+      "zone": "Là où vous êtes",
+      "challenge": "Ton rôle : éclaireur. En 3 minutes, trouve dans le musée l'objet qui, selon toi, en dit le plus sur le design. Place-toi à côté pendant qu'un membre de ton équipe te prend en photo.",
+      "task": {
+        "checklist": ["Tu es sur la photo, à côté de l'objet", "Aucun visage d'autres visiteurs sur la photo"],
+        "label": "Pourquoi cet objet ? Montre un détail de design visible."
+      },
+      "explain": "Choisir un objet et défendre ce choix, c'est le travail quotidien des conservateurs et conservatrices."
+    },
+    {
+      "id": "dm2",
+      "title": "Détective du design",
+      "zone": "Là où vous êtes",
+      "challenge": "Ton rôle : analyste. Trouve une étiquette ou un panneau qui explique pourquoi un objet a été conçu de cette façon. Prends-le en photo. Puis explique cette décision de design à ton équipe avec tes propres mots.",
+      "task": {
+        "checklist": ["Le texte est lisible sur la photo", "Je l'ai expliqué à mon équipe"],
+        "label": "Quelle décision de design as-tu trouvée, et pourquoi a-t-elle été prise ?"
+      },
+      "explain": "Les analystes cherchent des preuves avant de croire quelque chose. Une étiquette est une preuve, et l'objet lui-même aussi."
+    },
+    {
+      "id": "dm3",
+      "title": "La décision du capitaine",
+      "zone": "Là où vous êtes",
+      "challenge": "Ton rôle : capitaine. Demande à chaque membre de l'équipe quel design vu jusqu'ici est le meilleur, et pourquoi. Écoute tout le monde sans interrompre. Puis prends la décision finale et explique-la à l'équipe.",
+      "task": {
+        "checklist": ["J'ai interrogé chaque coéquipier", "J'ai expliqué ma décision à l'équipe"],
+        "label": "Le meilleur design jusqu'ici, et la raison du capitaine"
+      },
+      "explain": "Les bons capitaines écoutent d'abord et décident ensuite."
+    },
+    {
+      "id": "dm4",
+      "title": "Interview d'un grand designer",
+      "zone": "Là où vous êtes",
+      "challenge": "Ton rôle : reporter. Interviewe un membre de ton équipe comme s'il s'agissait d'une star du design de maillots. Demande-lui ce qu'elle ou il changerait à un maillot du musée, et pourquoi. Note sa réponse sous forme de citation.",
+      "task": { "label": "La citation et le nom de votre « grand designer »" },
+      "explain": "Les reporters transforment des conversations en histoires. Votre citation ira dans la présentation de l'équipe."
+    }
+  ]
+}

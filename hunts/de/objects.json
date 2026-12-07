@@ -1,0 +1,20 @@
+{
+  "B70": {
+    "title": "Matchball der Weltmeisterschaft 1970",
+    "text": "Der erste WM-Ball mit dem schwarz-weissen Muster aus 32 Feldern. Er wurde so gestaltet, dass man ihn im Schwarz-Weiss-Fernsehen gut verfolgen konnte.",
+    "tts": "Ich bin der Matchball der Weltmeisterschaft 1970. Dank meinem schwarz-weissen Muster konnte man mich im Fernsehen gut verfolgen."
+  },
+  "T22": {
+    "title": "Vernetzter Matchball, 2022",
+    "text": "Dieser Ball hat in seiner Mitte einen Bewegungssensor. Er sendet viele Male pro Sekunde Daten zu jeder Berührung an die Video-Schiedsrichter. Das hilft bei Entscheidungen zu Abseits und Handspiel."
+  },
+  "G14": {
+    "title": "Kamera der Torlinientechnik",
+    "text": "Eine der Hochgeschwindigkeitskameras, die das Tor beobachten. Sieben davon sind auf jedes Tor gerichtet. Ein Computer kombiniert ihre Bilder und meldet dem Schiedsrichter innerhalb einer Sekunde, ob der Ball die Linie überquert hat."
+  },
+  "S54": {
+    "title": "Matchtrikot, 1950er-Jahre",
+    "date": "1950er-Jahre",
+    "text": "Ein Matchtrikot aus Wolle. Wolle war warm, aber schwer und saugte Regen und Schweiss auf. Das Trikot wird bei wenig Licht und stabiler Luftfeuchtigkeit aufbewahrt, damit Farben und Fasern erhalten bleiben."
+  }
+}

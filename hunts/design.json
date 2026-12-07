@@ -1,0 +1,461 @@
+{
+  "id": "design",
+  "title": "Design in Football",
+  "subtitle": "Balls, kits and the choices behind them",
+  "accent": "#F5C400",
+  "duration": "75–90 min",
+  "intro": "Every object in football was designed by someone who had a problem to solve. Your team will act as design detectives: look closely, test ideas, and work out why things look the way they do.",
+  "bigQuestion": {
+    "younger": "Design a new match ball for the next World Cup. What would it look like, and what problem would it solve?",
+    "default": "You are designing the match ball for a World Cup in 2034. What would you keep, what would you change, and why? Use at least one thing you discovered today."
+  },
+  "staffCode": "WHISTLE",
+  "stations": [
+    {
+      "id": "d1",
+      "title": "Count without counting",
+      "zone": "Ball collection",
+      "_staffNote": "Needs a classic 32-panel black-and-white ball on display. Change 'zone' to your gallery name.",
+      "challenge": "Find the black-and-white ball from the 1970 World Cup (or any classic 32-panel ball). It is made of white hexagons and black pentagons. How many black pentagons does it have?\n\nYou can only see half of the ball, so you'll need a strategy, not just counting.",
+      "think": "What can you see? What is hidden? Is there a pattern that repeats?",
+      "task": {
+        "type": "text",
+        "label": "Number of black pentagons",
+        "inputmode": "numeric",
+        "accept": [
+          "12",
+          "twelve"
+        ]
+      },
+      "hints": [
+        "You can see about half the ball. Is the hidden half different from the half you can see?",
+        "Count the black panels on the side facing you, then think about what's on the back.",
+        "The answer is between 10 and 14. Every black pentagon is completely surrounded by white hexagons."
+      ],
+      "explain": "12 pentagons + 20 hexagons = 32 panels. Mathematicians can prove that a ball made of hexagons always needs exactly 12 pentagons to close up. Chemists later found the same shape in a molecule nicknamed the 'buckyball'.",
+      "note": "What strategy did your team use to work out the hidden panels?",
+      "variants": {
+        "younger": {
+          "think": "Count the black panels you can see. Then think: what's on the back of the ball?"
+        },
+        "older": {
+          "think": "Can you prove your answer without turning the ball? Look at how many hexagons touch each pentagon.",
+          "explain": "12 pentagons + 20 hexagons = 32 panels. Euler's formula for solids (corners − edges + faces = 2) proves that any ball made only of hexagons and pentagons, with three panels meeting at each corner, needs exactly 12 pentagons. The same shape appears in the 'buckyball' carbon molecule."
+        }
+      }
+    },
+    {
+      "id": "d2",
+      "title": "Black and white for a reason",
+      "zone": "Ball collection",
+      "challenge": "The 1970 World Cup ball made the black-and-white pattern famous. Look at the ball and at objects from the same time nearby.\n\nWhy do you think the designers chose black and white?",
+      "think": "What was new in 1970? Who was watching the World Cup, and how?",
+      "task": {
+        "type": "choice",
+        "options": [
+          {
+            "text": "So it was easier to follow on black-and-white TV",
+            "correct": true
+          },
+          {
+            "text": "Because black paint was cheaper",
+            "feedback": "Cost matters in design. But look at what else was new around 1970. How were millions of fans watching?"
+          },
+          {
+            "text": "So players could see which way it was spinning",
+            "feedback": "The pattern does make spin easier to see, but that was a side effect. Think about the biggest audience in 1970."
+          },
+          {
+            "text": "To match the referee's black kit",
+            "feedback": "Fun idea! Is there any evidence in the exhibition for it? Look for clues about television."
+          }
+        ]
+      },
+      "hints": [
+        "The ball's name, Telstar, comes from a satellite that sent TV pictures around the world.",
+        "Most families in 1970 did not have a colour TV yet."
+      ],
+      "explain": "The ball was named after the Telstar TV satellite. Most fans still watched on black-and-white TVs, and a plain brown or white ball was hard to follow on screen. High contrast solved the problem.",
+      "note": "Write one thing you noticed in the exhibition that helped you decide."
+    },
+    {
+      "id": "d3",
+      "title": "Ball timeline",
+      "zone": "Ball collection",
+      "challenge": "Put these four balls in order, oldest first. You won't find the years on the cards, so use clues on the balls themselves: the material, how the panels are joined, and the technology inside.",
+      "think": "Which features are older technology? What problem might each change have solved?",
+      "task": {
+        "type": "order",
+        "items": [
+          "Brown leather ball with laces",
+          "Black-and-white ball with 32 stitched panels",
+          "Ball with 14 panels glued and heat-bonded, not stitched",
+          "Ball with a motion sensor inside that tracks every touch"
+        ]
+      },
+      "hints": [
+        "Laces were needed to close the leather around an air bladder inside.",
+        "Gluing panels together needs modern materials and machines. Stitching came first.",
+        "A sensor that sends data during a match needs very recent technology."
+      ],
+      "explain": "Laced leather (early 1900s) → 32 stitched panels (1970) → 14 heat-bonded panels (2006) → a connected ball with a sensor (2022). Each change solved a problem: heavy wet leather, visibility on TV, roundness, and helping referees.",
+      "note": "Which change to the ball do you think was the biggest improvement? Why?",
+      "variants": {
+        "younger": {
+          "task": {
+            "type": "order",
+            "items": [
+              "Brown leather ball with laces",
+              "Black-and-white ball with 32 stitched panels",
+              "Ball with a motion sensor inside that tracks every touch"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "d9",
+      "title": "How heavy is a ball?",
+      "zone": "Ball collection",
+      "challenge": "Look at the match balls on display, but don't touch! Estimate how heavy a modern match ball is.",
+      "think": "What do you know the weight of? A phone? A bottle of water? Compare.",
+      "task": {
+        "type": "estimate",
+        "label": "Weight of a match ball",
+        "unit": "g",
+        "min": 50,
+        "max": 1500,
+        "step": 10,
+        "start": 800,
+        "answer": 430,
+        "tolerance": 40
+      },
+      "variants": {
+        "younger": {
+          "task": {
+            "type": "estimate",
+            "label": "Weight of a match ball",
+            "unit": "g",
+            "min": 50,
+            "max": 1500,
+            "step": 10,
+            "start": 800,
+            "answer": 430,
+            "tolerance": 80
+          }
+        }
+      },
+      "hints": [
+        "A 500 ml bottle of water weighs 500 g.",
+        "A match ball is a little lighter than a 500 ml bottle of water."
+      ],
+      "explain": "The Laws of the Game say a ball must weigh 410–450 g at the start of a match. Old leather balls soaked up rain and could get much heavier during a match, which made heading them painful.",
+      "note": "What did you compare the ball with to make your estimate?"
+    },
+    {
+      "id": "d4",
+      "title": "The ball that moved too much",
+      "zone": "Anywhere: put on headphones or gather round",
+      "challenge": "Listen to a ball designer describe a problem with their new ball. Work out what went wrong.",
+      "media": {
+        "type": "audio",
+        "lang": "en-GB",
+        "tts": "Hi, I'm a ball designer. For our new ball, we cut the number of panels down to just eight. It's rounder than ever, and the seams are very smooth. But some goalkeepers complained. At high speed, the ball swerved and wobbled in the air in ways they couldn't predict. Can you work out why?"
+      },
+      "task": {
+        "type": "choice",
+        "options": [
+          {
+            "text": "Fewer, smoother seams changed how air flowed around the ball",
+            "correct": true
+          },
+          {
+            "text": "The ball was too heavy",
+            "feedback": "The weight is set by the Laws of the Game and didn't change. What did the designer say they changed?"
+          },
+          {
+            "text": "The goalkeepers' gloves were too slippery",
+            "feedback": "That would affect catching, not how the ball flies through the air. Listen again: what is different about the surface?"
+          },
+          {
+            "text": "The ball was too round",
+            "feedback": "Close! A rounder ball should fly more predictably. What else changed when they went down to eight panels?"
+          }
+        ]
+      },
+      "hints": [
+        "Listen again for the two things the designer changed.",
+        "Think of a golf ball. Why does it have dimples instead of being smooth?"
+      ],
+      "explain": "Seams and surface texture keep the air around a flying ball stable. A very smooth ball can 'knuckle': it wobbles unpredictably at certain speeds. That's why newer balls have small textures and grooves added on purpose.",
+      "note": "Write one sentence: how can a tiny design detail change a whole match?",
+      "only": [
+        "middle",
+        "older"
+      ]
+    },
+    {
+      "id": "d5",
+      "title": "Kit clash",
+      "zone": "Shirts and kits",
+      "challenge": "Go to the shirts and kits. Each team member picks a different kit. Stand back a few metres and compare them.\n\nTalk it through: what makes a kit easy to recognise from far away, for players, referees and people watching on TV?",
+      "task": {
+        "type": "huddle",
+        "minSeconds": 90,
+        "prompts": [
+          "Which kit is easiest to spot from far away? Why?",
+          "Which one would clash with the grass, or with another team?",
+          "Do numbers, names and logos help or get in the way?"
+        ],
+        "label": "Agree on 3 design rules for a good football kit",
+        "minWords": 15
+      },
+      "hints": [
+        "Try squinting. Which kits still stand out?",
+        "Think about contrast: light against dark, and colours that are far apart."
+      ],
+      "explain": "Kit designers balance tradition, sponsors and fashion, but contrast always comes first. Referees check before every match that both teams and the goalkeepers can be told apart.",
+      "note": null,
+      "variants": {
+        "younger": {
+          "task": {
+            "type": "huddle",
+            "minSeconds": 60,
+            "prompts": [
+              "Which kit is easiest to spot from far away? Why?",
+              "Which one would clash with the grass, or with another team?",
+              "Do numbers, names and logos help or get in the way?"
+            ],
+            "label": "Agree on 3 design rules for a good football kit",
+            "minWords": 10
+          }
+        }
+      }
+    },
+    {
+      "id": "d10",
+      "title": "The distance test",
+      "zone": "Shirts and kits",
+      "follows": "d5",
+      "_staffNote": "Needs about 10 metres of free floor in front of the kits.",
+      "challenge": "Mini game: test your kit rules in real life.\n\nChoose a shirt on display. One player stands next to it. Everyone else walks backwards, one normal step at a time, until they can no longer read the number. Count the steps. Then test a second shirt with a different design.",
+      "think": "Before you start: which shirt do you predict will win, and why?",
+      "task": {
+        "type": "physical",
+        "record": [
+          "Shirt 1: steps until the number was unreadable",
+          "Shirt 2: steps until the number was unreadable"
+        ],
+        "checklist": [
+          "Everyone took part",
+          "We used normal steps, not giant ones"
+        ],
+        "label": "Which number could be read from further away, and which design rule explains it?",
+        "minWords": 10
+      },
+      "hints": [
+        "Compare the colour of each number with the colour of the shirt behind it.",
+        "Thick, simple numbers are easier to read than thin or fancy ones."
+      ],
+      "explain": "You just ran a real design test: a prediction, a fair comparison and a result. Kit designers test numbers for readability from the stands and on TV, including for people with colour blindness.",
+      "note": "Was your prediction right? What surprised you?"
+    },
+    {
+      "id": "d6",
+      "title": "Design your kit",
+      "zone": "Anywhere: find a spot to sit",
+      "challenge": "Use your rules from Kit clash to design a home kit for your school team. Watch the two meters: they tell you whether your number can be read from the stands and whether the kit stands out against the grass.",
+      "task": {
+        "type": "design",
+        "template": "kit",
+        "checklist": [
+          "We used at least two of our rules",
+          "Both meters show green or yellow",
+          "Everyone in the team chose at least one thing"
+        ],
+        "label": "Which of your rules did you use, and where?",
+        "minWords": 8
+      },
+      "hints": [
+        "Strong contrast means light against dark. Try a dark number on a light shirt, or the other way round.",
+        "Green kits are hard to see on grass. So are some greys."
+      ],
+      "explain": "Professional kit designers use the same contrast checks. Referees also check before every match that both teams and both goalkeepers can be told apart, even by viewers with colour blindness.",
+      "note": null,
+      "follows": "d10"
+    },
+    {
+      "id": "d8",
+      "title": "Check the display",
+      "zone": "Anywhere",
+      "_staffNote": "Sample images. Replace with a real photo of one of your displays (top) and an edited copy with 5 changes (bottom), then update the spot coordinates.",
+      "challenge": "Exhibition designers always check a new display against the plan. The plan is at the top. The display that was built is below it, and 5 things are wrong.\n\nTap each mistake on the bottom picture.",
+      "think": "Split the picture into parts. Each team member checks one part.",
+      "task": {
+        "type": "spot",
+        "images": [
+          "media/kit-a.svg",
+          "media/kit-b.svg"
+        ],
+        "labels": [
+          "The plan",
+          "What was built: tap the mistakes"
+        ],
+        "spots": [
+          {
+            "x": 42.5,
+            "y": 12.7,
+            "r": 7,
+            "label": "The collar is yellow instead of white"
+          },
+          {
+            "x": 20.3,
+            "y": 31,
+            "r": 7,
+            "label": "The stripe on the left sleeve is missing"
+          },
+          {
+            "x": 51.3,
+            "y": 22.7,
+            "r": 6,
+            "label": "The star above the badge is missing"
+          },
+          {
+            "x": 42.5,
+            "y": 60,
+            "r": 10,
+            "label": "The number is 16 instead of 10"
+          },
+          {
+            "x": 88.2,
+            "y": 70.9,
+            "r": 6,
+            "label": "The ball is missing a black panel"
+          }
+        ]
+      },
+      "variants": {
+        "younger": {
+          "task": {
+            "type": "spot",
+            "images": [
+              "media/kit-a.svg",
+              "media/kit-b.svg"
+            ],
+            "labels": [
+              "The plan",
+              "What was built: find 3 mistakes"
+            ],
+            "need": 3,
+            "spots": [
+              {
+                "x": 42.5,
+                "y": 12.7,
+                "r": 8,
+                "label": "The collar is yellow instead of white"
+              },
+              {
+                "x": 20.3,
+                "y": 31,
+                "r": 8,
+                "label": "The stripe on the left sleeve is missing"
+              },
+              {
+                "x": 51.3,
+                "y": 22.7,
+                "r": 7,
+                "label": "The star above the badge is missing"
+              },
+              {
+                "x": 42.5,
+                "y": 60,
+                "r": 11,
+                "label": "The number is 16 instead of 10"
+              },
+              {
+                "x": 88.2,
+                "y": 70.9,
+                "r": 7,
+                "label": "The ball is missing a black panel"
+              }
+            ]
+          }
+        }
+      },
+      "hints": [
+        "Look at the edges of the shirt: collar and sleeves.",
+        "Count the panels on the ball."
+      ],
+      "explain": "Checking work against a plan is a key skill for designers, engineers and museum teams. Splitting the picture up and checking it piece by piece is faster than scanning everything at once.",
+      "note": "What was your team's strategy for finding the mistakes?"
+    }
+  ],
+  "routes": 3,
+  "missionEvery": 2,
+  "missions": [
+    {
+      "id": "dm1",
+      "role": "Scout",
+      "title": "Scout's pick",
+      "zone": "Wherever you are",
+      "challenge": "You're the Scout. In 3 minutes, find the object in the museum that you think says the most about design. Stand next to it while a teammate takes your photo.",
+      "task": {
+        "type": "photo",
+        "checklist": [
+          "You are in the photo, next to the object",
+          "No other visitors' faces are in the photo"
+        ],
+        "label": "Why this object? Point to one design detail you can see.",
+        "minWords": 8
+      },
+      "explain": "Choosing and defending one object is what curators do every day."
+    },
+    {
+      "id": "dm2",
+      "role": "Analyst",
+      "title": "Design detective",
+      "zone": "Wherever you are",
+      "challenge": "You're the Analyst. Find a label or panel that explains why something was designed the way it was. Photograph it. Then explain the design decision to your team in your own words.",
+      "task": {
+        "type": "photo",
+        "checklist": [
+          "The text can be read in the photo",
+          "I explained it to my team"
+        ],
+        "label": "Which design decision did you find, and why was it made?",
+        "minWords": 10
+      },
+      "explain": "Analysts look for evidence before they believe something. A label is evidence, and so is the object itself."
+    },
+    {
+      "id": "dm3",
+      "role": "Captain",
+      "title": "Captain's call",
+      "zone": "Wherever you are",
+      "challenge": "You're the Captain. Ask each teammate which design you've seen so far is the best, and why. Listen to everyone without interrupting. Then make the final decision and explain it to the team.",
+      "task": {
+        "type": "write",
+        "checklist": [
+          "I asked every teammate",
+          "I explained my decision to the team"
+        ],
+        "label": "The best design so far, and the Captain's reason",
+        "minWords": 12
+      },
+      "explain": "Good captains listen first and decide second."
+    },
+    {
+      "id": "dm4",
+      "role": "Reporter",
+      "title": "Designer interview",
+      "zone": "Wherever you are",
+      "challenge": "You're the Reporter. Interview a teammate as if they were a famous kit designer. Ask them what they would change about one kit in the museum, and why. Write down their answer as a quote.",
+      "task": {
+        "type": "write",
+        "label": "The quote, and the name of your 'famous designer'",
+        "minWords": 15
+      },
+      "explain": "Reporters turn conversations into stories. Your quote goes into the team presentation."
+    }
+  ]
+}
