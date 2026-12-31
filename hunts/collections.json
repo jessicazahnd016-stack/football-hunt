@@ -1,53 +1,102 @@
 {
   "id": "collections",
   "title": "Collections and Preservation",
-  "subtitle": "How a museum keeps football's story alive",
-  "accent": "#FF7A59",
-  "duration": "75–90 min",
-  "intro": "Every object here survived because someone chose to keep it and look after it. Your team will work like museum curators and conservators: read objects as evidence, spot how they are protected, and decide what is worth saving.",
-  "bigQuestion": "What object from football today should a museum collect now, so people in 100 years understand our time? How would you protect it?",
+  "subtitle": "How a museum keeps football's story",
+  "accent": "#E8DCC4",
+  "duration": "45–60 min",
+  "routes": 3,
+  "missionEvery": 3,
   "staffCode": "WHISTLE",
+  "intro": "Work like museum experts: read objects as evidence, and keep them safe.",
+  "bigQuestion": {
+    "younger": "Which object from today should the museum keep? Why?",
+    "default": "What should a museum collect today, so people in 100 years understand us? How would you protect it?",
+    "older": "What should a museum collect today for people in 100 years? Justify it with story, rarity and risk, and plan its protection."
+  },
   "stations": [
     {
       "id": "c1",
       "title": "Lights down",
-      "zone": "Shirts, flags or paper documents",
-      "challenge": "Some areas of a museum are darker, especially where old shirts, flags and paper are displayed. Look around: compare the light here with the light near the balls or trophies.\n\nWhy is the light kept low?",
-      "think": "Which objects get low light, and which don't? What do they have in common?",
+      "zone": "Old shirts and paper",
+      "challenge": "Why is the light low near old shirts and paper?",
       "task": {
         "type": "choice",
         "options": [
           {
-            "text": "Light slowly fades and weakens fabric and paper",
+            "text": "Light slowly fades and weakens them",
             "correct": true
           },
           {
             "text": "To save electricity",
-            "feedback": "Then all rooms would be dark. Why do only some objects get low light?"
+            "feedback": "Then every room would be dark."
           },
           {
-            "text": "To make the room feel exciting",
-            "feedback": "Atmosphere matters, but would that explain why only some materials get low light?"
+            "text": "To make it exciting",
+            "feedback": "Why only near some objects?"
           },
           {
-            "text": "So visitors don't take photos",
-            "feedback": "Many museums allow photos without flash. Think about what light does to a T-shirt left in a sunny window."
+            "text": "To stop photos",
+            "feedback": "Think of a T-shirt left in a sunny window."
           }
         ]
       },
       "hints": [
-        "Have you ever seen a poster or shirt that faded in the sun?",
-        "Metal and glass objects often get brighter light than textiles. Why?"
+        "Have you seen a poster fade in the sun?"
       ],
-      "explain": "Light damage adds up over time and can't be reversed. Museums often keep light on sensitive textiles and paper to around 50 lux, about as bright as a dim living room, and rest objects off display.",
-      "note": "What clues in the room showed you that objects were being protected?"
+      "explain": "Light damage adds up and can't be undone.",
+      "variants": {
+        "younger": {
+          "challenge": "Why is it dark near the old shirts?",
+          "task": {
+            "type": "choice",
+            "options": [
+              {
+                "text": "Light makes colours fade",
+                "correct": true
+              },
+              {
+                "text": "To save energy",
+                "feedback": "Then every room would be dark."
+              },
+              {
+                "text": "To make it spooky",
+                "feedback": "Fun! But why only near shirts?"
+              }
+            ]
+          }
+        },
+        "older": {
+          "challenge": "Textiles get about 50 lux, like a dim living room. Why so low, and why only some objects?",
+          "task": {
+            "type": "choice",
+            "options": [
+              {
+                "text": "Light damage adds up for good; fabric and paper are most sensitive",
+                "correct": true
+              },
+              {
+                "text": "Bright light cracks glass cases",
+                "feedback": "Look at the brightly lit cases."
+              },
+              {
+                "text": "Metal needs darkness too",
+                "feedback": "Are metal objects in low light?"
+              },
+              {
+                "text": "It stops flash photos",
+                "feedback": "Why would that need low light all day?"
+              }
+            ]
+          },
+          "explain": "Damage from light is cumulative and permanent. Museums also rest objects off display."
+        }
+      }
     },
     {
       "id": "c2",
       "title": "Read the evidence",
       "zone": "History area",
-      "_staffNote": "Point students to the display about the founding of the world football federation. Replace with any primary source in your collection.",
-      "challenge": "Find a document, photo or object that tells the story of how the world football federation was founded.\n\nIn which year was it founded?",
+      "challenge": "Find the founding display. In which year was the world football federation founded?",
       "task": {
         "type": "text",
         "label": "Year",
@@ -57,366 +106,511 @@
         ]
       },
       "hints": [
-        "Look for founding documents, minutes of a meeting, or photos of the first members.",
-        "It was founded in Paris by seven countries.",
-        "Early 20th century, a year ending in 4."
+        "Look for a founding document.",
+        "Early 1900s, ending in 4."
       ],
-      "explain": "1904, in Paris. A founding document is a 'primary source': evidence from the time itself. Museums keep these so anyone can check the story for themselves instead of trusting someone's memory.",
-      "note": "What's the difference between a primary source and someone telling the story later?"
-    },
-    {
-      "id": "c9",
-      "title": "Detail detective",
-      "zone": "Shirts and kits",
-      "_staffNote": "Sample images. Replace 'media.src' with a close-up photo of a real object and 'reveal.image' with a photo of the whole object.",
-      "challenge": "This is a close-up of an object in the museum. Find the whole object and take a photo of it.",
-      "media": {
-        "type": "image",
-        "src": "media/kit-a.svg",
-        "alt": "Close-up of an object",
-        "zoom": {
-          "x": 51,
-          "y": 26,
-          "scale": 4
+      "explain": "1904, in Paris. A founding document is a primary source: evidence from the time.",
+      "variants": {
+        "younger": {
+          "hints": [
+            "Look for an old paper document.",
+            "It's 1900 and something. It ends in 4."
+          ]
         },
-        "caption": "Close-up: what is this part of?"
-      },
-      "task": {
-        "type": "photo",
-        "checklist": [
-          "The whole object is in the photo"
-        ],
-        "label": "Which details helped you find it?",
-        "minWords": 5,
-        "reveal": {
-          "image": "media/kit-a.svg",
-          "alt": "Red match shirt with the number 10",
-          "text": "It's the badge and star on a red match shirt with the number 10.",
-          "retry": "Look for a red object with a yellow badge."
+        "older": {
+          "challenge": "At the founding display: how many countries founded the federation in 1904?",
+          "task": {
+            "type": "text",
+            "label": "Countries",
+            "inputmode": "numeric",
+            "accept": [
+              "7",
+              "seven"
+            ]
+          },
+          "hints": [
+            "Count the signatures or flags."
+          ],
+          "explain": "Seven countries met in Paris in 1904. The document is the evidence."
         }
-      },
-      "hints": [
-        "What colour is the background? It's part of the object itself.",
-        "It's something a player would wear."
-      ],
-      "explain": "Conservators and curators often examine objects in close-up: details like stitching, labels and repairs show how an object was made and used."
+      }
     },
     {
-      "id": "c4",
-      "title": "The conservator's report",
-      "zone": "Anywhere: put on headphones or gather round",
-      "challenge": "Listen to a conservator describe a shirt that has just arrived. Which risk is the most urgent?",
-      "media": {
-        "type": "audio",
-        "lang": "en-GB",
-        "tts": "Conservator's report. A match shirt from the nineteen fifties. The left sleeve has faded colours. There is a small grass stain on the front, probably from the match itself. The storage room it came from had a humidity of eighty percent."
-      },
+      "id": "c3",
+      "title": "A new object arrives",
+      "zone": "Anywhere",
+      "challenge": "An old shirt arrives at the museum. Put the steps in order.",
       "task": {
-        "type": "choice",
-        "options": [
-          {
-            "text": "The high humidity: mould could grow and spread",
-            "correct": true
-          },
-          {
-            "text": "The grass stain",
-            "feedback": "Could the stain be part of the shirt's story? Museums often keep match dirt as evidence."
-          },
-          {
-            "text": "The faded sleeve",
-            "feedback": "The fading has already happened and can't be undone. What could still get worse quickly?"
-          }
+        "type": "order",
+        "label": "First step at the top",
+        "items": [
+          "Check for insects, keep it apart",
+          "Give it a number and a photo",
+          "Clean it gently",
+          "Store or display it safely"
         ]
       },
       "hints": [
-        "Which problem can still get worse quickly, and which ones are already finished?",
-        "What grows in damp bathrooms?"
+        "What if bugs spread to other objects?"
       ],
-      "explain": "Above about 65% humidity, mould can start to grow within days and spread to other objects. Museums aim for stable humidity around 45–55%. And the grass stain? It stays: it's evidence from the match.",
-      "note": "What surprised you about how conservators think?"
+      "explain": "Quarantine first, record it, treat it, then a safe home.",
+      "variants": {
+        "younger": {
+          "task": {
+            "type": "order",
+            "label": "First step at the top",
+            "items": [
+              "Check it for bugs",
+              "Take a photo of it",
+              "Put it in its case"
+            ]
+          }
+        },
+        "older": {
+          "task": {
+            "type": "order",
+            "label": "First step at the top",
+            "items": [
+              "Quarantine it",
+              "Give it an inventory number and photograph it",
+              "Write a condition report",
+              "Clean and stabilise it",
+              "Store or display it in a controlled climate"
+            ]
+          },
+          "hints": [
+            "Record it before you change anything."
+          ],
+          "explain": "Every step is documented, so future curators know what was done."
+        }
+      }
     },
     {
       "id": "c10",
-      "title": "Flood in the storeroom",
-      "zone": "Anywhere: gather round one phone",
-      "challenge": "You are the conservator on duty. Make the decisions. Some paths lead to a dead end, so think before you choose.",
+      "title": "Flood!",
+      "zone": "Anywhere",
+      "challenge": "Water is dripping into the storeroom. You're in charge.",
       "task": {
         "type": "story",
         "start": "start",
         "nodes": {
           "start": {
-            "text": "Monday, 7 a.m. Water is dripping from the ceiling of the storeroom where historic shirts and match programmes are kept. What do you do first?",
+            "text": "Water drips onto boxes of old shirts and paper. What first?",
             "choices": [
               {
-                "text": "Start carrying the most famous objects out of the room.",
+                "text": "Carry out the most famous objects",
                 "next": "carry"
               },
               {
-                "text": "Raise the alarm and get the water switched off.",
+                "text": "Raise the alarm, turn off the water",
                 "next": "alarm"
-              },
-              {
-                "text": "Take photos of the damage for the insurance.",
-                "next": "photos"
               }
             ]
           },
           "carry": {
             "end": "retry",
-            "text": "Brave, but alone you can only carry a few things, and nobody knows there's a problem. The leak keeps going. First stop the damage and get help."
-          },
-          "photos": {
-            "end": "retry",
-            "text": "Records matter, but not while water is still pouring onto paper. Stop the damage first."
+            "text": "Alone, you save little and the leak goes on. Stop the damage first."
           },
           "alarm": {
-            "text": "The caretaker shuts off the water. Now you see three wet boxes: paper match programmes, wool shirts and metal medals. Which do you deal with first?",
+            "text": "The water is off. The paper programmes are soaked. Now?",
             "choices": [
               {
-                "text": "The medals. They're the most valuable.",
-                "next": "medals"
-              },
-              {
-                "text": "The paper programmes.",
-                "next": "paper"
-              },
-              {
-                "text": "The wool shirts.",
-                "next": "wool"
-              }
-            ]
-          },
-          "medals": {
-            "end": "retry",
-            "text": "Metal can wait a few hours: wipe it dry and it will be fine. Paper and wool get worse every minute they stay wet."
-          },
-          "wool": {
-            "text": "Good instinct: wet wool is heavy and can tear if you lift it carelessly. You lay the shirts flat on towels. But the paper programmes are going soft and the ink is starting to run.",
-            "choices": [
-              {
-                "text": "Deal with the programmes now.",
-                "next": "paper"
-              }
-            ]
-          },
-          "paper": {
-            "text": "The programmes are soaked and the pages are starting to stick together. How do you save them?",
-            "choices": [
-              {
-                "text": "Dry them quickly with a hairdryer.",
+                "text": "Dry them with a hairdryer",
                 "next": "heat"
               },
               {
-                "text": "Peel the pages apart now so they dry faster.",
-                "next": "peel"
-              },
-              {
-                "text": "Wrap them and put them in a freezer, then dry them slowly later.",
+                "text": "Freeze them, dry them slowly later",
                 "next": "win"
               }
             ]
           },
           "heat": {
             "end": "retry",
-            "text": "Heat makes wet paper wrinkle and the ink spread even more."
-          },
-          "peel": {
-            "end": "retry",
-            "text": "Wet paper is very weak. The pages tear and the printing comes off."
+            "text": "Heat wrinkles paper and spreads the ink."
           },
           "win": {
             "end": "win",
-            "text": "Freezing stops mould and running ink, and buys time. Later, conservators dry the programmes slowly. You followed the emergency plan: stop the damage, get help, deal with the most urgent objects first, then treat them carefully."
+            "text": "Freezing stops mould and buys time. That's the real emergency plan."
           }
         }
       },
-      "hints": [
-        "What will get worse if you don't act now?",
-        "Which materials are damaged fastest by water?"
-      ],
-      "explain": "Every museum has an emergency plan. The order matters: people first, stop the cause, then save objects by urgency. Freezing wet paper really is what conservators do.",
-      "note": "Which decision was hardest for your team, and why?"
+      "explain": "Stop the damage, get help, save the most urgent objects first.",
+      "variants": {
+        "younger": {
+          "task": {
+            "type": "story",
+            "start": "start",
+            "nodes": {
+              "start": {
+                "text": "Oh no! Water is dripping on old shirts. What do you do?",
+                "choices": [
+                  {
+                    "text": "Call for help and stop the water",
+                    "next": "win"
+                  },
+                  {
+                    "text": "Take a photo first",
+                    "next": "photo"
+                  }
+                ]
+              },
+              "photo": {
+                "end": "retry",
+                "text": "Photos can wait. Stop the water first!"
+              },
+              "win": {
+                "end": "win",
+                "text": "Well done! Stopping the water saves everything."
+              }
+            }
+          }
+        },
+        "older": {
+          "task": {
+            "type": "story",
+            "start": "start",
+            "nodes": {
+              "start": {
+                "text": "7 a.m. Water drips into the storeroom. What first?",
+                "choices": [
+                  {
+                    "text": "Carry out the famous objects",
+                    "next": "carry"
+                  },
+                  {
+                    "text": "Raise the alarm, shut off the water",
+                    "next": "alarm"
+                  },
+                  {
+                    "text": "Photograph the damage for insurance",
+                    "next": "photos"
+                  }
+                ]
+              },
+              "carry": {
+                "end": "retry",
+                "text": "Alone, you save little and the leak goes on."
+              },
+              "photos": {
+                "end": "retry",
+                "text": "Records matter, but not while water still falls."
+              },
+              "alarm": {
+                "text": "Water off. Wet boxes: paper programmes, wool shirts, metal medals. Which first?",
+                "choices": [
+                  {
+                    "text": "The medals: most valuable",
+                    "next": "medals"
+                  },
+                  {
+                    "text": "The paper programmes",
+                    "next": "paper"
+                  },
+                  {
+                    "text": "The wool shirts",
+                    "next": "paper"
+                  }
+                ]
+              },
+              "medals": {
+                "end": "retry",
+                "text": "Metal can wait: wipe it dry later. Paper and wool can't."
+              },
+              "paper": {
+                "text": "The programmes' pages are sticking together. How do you save them?",
+                "choices": [
+                  {
+                    "text": "Hairdryer",
+                    "next": "heat"
+                  },
+                  {
+                    "text": "Peel the pages apart now",
+                    "next": "peel"
+                  },
+                  {
+                    "text": "Wrap and freeze, dry slowly later",
+                    "next": "win"
+                  }
+                ]
+              },
+              "heat": {
+                "end": "retry",
+                "text": "Heat wrinkles paper and spreads the ink."
+              },
+              "peel": {
+                "end": "retry",
+                "text": "Wet paper tears easily."
+              },
+              "win": {
+                "end": "win",
+                "text": "Correct: freezing stops mould and running ink. Stop, prioritise, then treat."
+              }
+            }
+          }
+        }
+      }
     },
     {
       "id": "c5",
       "title": "Save one object",
-      "zone": "Choose any room",
-      "challenge": "Imagine only one object in this room can be preserved for the next 500 years. Each team member picks a candidate. Then decide together.",
+      "zone": "Any room",
+      "challenge": "Only one object in this room can be kept for 500 years. Each person picks one. Then decide together.",
       "task": {
         "type": "huddle",
-        "minSeconds": 120,
+        "minSeconds": 60,
         "prompts": [
-          "Which object tells the most important story?",
-          "Which object is most at risk, or most unique?",
-          "Who would miss it if it were lost?"
+          "Which tells the best story?",
+          "Which is most at risk?"
         ],
-        "label": "Which object did you save, and what convinced the team?",
-        "minWords": 15
+        "label": "The object you saved, and why",
+        "minWords": 8
       },
-      "hints": [
-        "Give each person 30 seconds to pitch their object without being interrupted. Then vote."
-      ],
-      "explain": "Curators make choices like this all the time: no museum can keep everything. The reasons you just used (story, rarity, risk, community) are the same ones professionals use.",
-      "note": null
+      "explain": "Curators choose like this all the time: story, rarity, risk, people.",
+      "variants": {
+        "younger": {
+          "challenge": "Pick ONE object in this room to keep forever. Decide together.",
+          "task": {
+            "type": "huddle",
+            "minSeconds": 45,
+            "prompts": [
+              "Which one is the coolest? Why?"
+            ],
+            "label": "Our object",
+            "minWords": 3
+          }
+        },
+        "older": {
+          "task": {
+            "type": "huddle",
+            "minSeconds": 90,
+            "prompts": [
+              "Which tells the most important story?",
+              "Which is rarest or most at risk?",
+              "Who would miss it?"
+            ],
+            "label": "Your choice, the criteria you used, and what you gave up",
+            "minWords": 15
+          }
+        }
+      }
     },
     {
       "id": "c11",
       "title": "Human timeline",
-      "zone": "Choose any room",
-      "challenge": "Mini game: each team member picks a different object in this room and stands in front of it.\n\nWithout reading the labels, line yourselves up from oldest to newest. Use clues on the objects: materials, colours, wear and technology. Then check the dates on the labels and swap places if you need to.",
+      "zone": "Any room",
+      "challenge": "Each person stands at a different object. Without reading labels, line up oldest to newest. Then check the labels.",
       "task": {
         "type": "physical",
         "record": [
-          "How many of you were in the right place before you checked the labels?"
+          "How many were in the right place?"
         ],
         "checklist": [
-          "Everyone stood in front of a different object",
-          "We discussed before checking the labels",
-          "We checked every date"
+          "We discussed before checking"
         ],
-        "label": "Which clue helped you most to judge an object's age?",
-        "minWords": 8
+        "label": "Which clue helped most?",
+        "minWords": 4
       },
-      "hints": [
-        "Older objects are often made of natural materials like leather, wool and paper."
-      ],
-      "explain": "Curators date objects the same way when there's no label: materials, how something was made, its style and its wear are all evidence.",
-      "note": "Which object fooled you about its age?"
+      "explain": "Curators date objects from materials, wear and how they were made.",
+      "variants": {
+        "younger": {
+          "task": {
+            "type": "physical",
+            "record": [
+              "How many were in the right place?"
+            ],
+            "checklist": [
+              "Everyone found an object"
+            ]
+          }
+        },
+        "older": {
+          "task": {
+            "type": "physical",
+            "record": [
+              "How many were in the right place?",
+              "Which object fooled you?"
+            ],
+            "checklist": [
+              "We discussed before checking",
+              "We checked every date"
+            ],
+            "label": "Which clues are reliable, and which fooled you?",
+            "minWords": 12
+          }
+        }
+      }
     },
     {
       "id": "c8",
       "title": "Collector's bingo",
       "zone": "Whole museum",
-      "challenge": "Curators collect objects that tell different kinds of stories. Find objects that fit these descriptions and photograph them (no flash, please). You need 4 out of 6.",
+      "challenge": "Photograph objects that fit. You need 3.",
       "task": {
         "type": "photohunt",
-        "need": 4,
+        "need": 3,
         "items": [
-          "Something older than your grandparents",
-          "Something made of leather",
-          "Something that has been repaired or mended",
-          "Something signed by a player",
-          "Something from another continent",
-          "Something made by fans"
+          "Older than your grandparents",
+          "Made of leather",
+          "Repaired or mended",
+          "Signed by a player",
+          "Made by fans"
         ],
         "checklist": [
-          "No other visitors' faces are in the photos"
-        ],
-        "label": "Which photo surprised you most, and why?",
-        "minWords": 8
+          "No other visitors in the photo"
+        ]
       },
+      "explain": "Museums collect for many reasons: age, material, a famous owner, or fans' stories.",
       "variants": {
         "younger": {
+          "challenge": "Photograph objects that fit. You need 2.",
           "task": {
             "type": "photohunt",
-            "need": 3,
+            "need": 2,
             "items": [
-              "Something older than your grandparents",
+              "Something very old",
               "Something made of leather",
-              "Something signed by a player",
-              "Something made by fans"
+              "Something with a name on it",
+              "Something red"
             ],
             "checklist": [
-              "No other visitors' faces are in the photos"
+              "No other visitors in the photo"
+            ]
+          }
+        },
+        "older": {
+          "challenge": "Photograph objects that fit. You need 4.",
+          "task": {
+            "type": "photohunt",
+            "need": 4,
+            "items": [
+              "Older than your grandparents",
+              "Made of leather",
+              "Repaired or mended",
+              "Signed by a player",
+              "From another continent",
+              "Made by fans"
             ],
-            "label": "Which photo do you like best, and why?",
-            "minWords": 5
+            "checklist": [
+              "No other visitors in the photo"
+            ],
+            "label": "Which photo surprised you, and why?",
+            "minWords": 8
           }
         }
-      },
-      "hints": [
-        "Labels often say what an object is made of and where it comes from.",
-        "Look closely for stitches, patches or tape: those are repairs."
-      ],
-      "explain": "Museums collect objects for many reasons: age, material, a famous owner, or because they show how ordinary fans lived. A good collection tells many different stories."
+      }
     },
     {
       "id": "c7",
       "title": "Design the case",
-      "zone": "Anywhere: find a spot to sit",
-      "challenge": "Design a display case for your own most treasured football object (a ticket, a shirt, a scarf). Label how your case protects it.",
+      "zone": "Find a seat",
+      "challenge": "Draw a display case for your favourite football object. Show how it's protected.",
       "task": {
         "type": "draw",
         "checklist": [
-          "Our object is shown in the case",
-          "We labelled at least two kinds of protection",
-          "Visitors can still see the object well"
+          "We labelled 2 protections"
         ],
-        "label": "What object is it, and what's the biggest risk to it?",
-        "minWords": 8
+        "label": "Your object, and its biggest risk",
+        "minWords": 5
       },
-      "hints": [
-        "Think about light, humidity, dust, pests and people's hands."
-      ],
-      "explain": "Exhibition designers and conservators balance two jobs: showing objects to people and protecting them from people. Your case had to do both.",
-      "note": null
+      "explain": "A case must show the object and protect it at the same time.",
+      "variants": {
+        "younger": {
+          "challenge": "Draw a case to keep your favourite football thing safe!",
+          "task": {
+            "type": "draw",
+            "checklist": [
+              "Everyone drew something"
+            ],
+            "label": "What's inside?",
+            "minWords": 2
+          }
+        },
+        "older": {
+          "challenge": "Draw a display case for a fragile object. Protect it from light, damp, dust and hands.",
+          "task": {
+            "type": "draw",
+            "checklist": [
+              "We labelled 4 protections",
+              "Visitors can still see it well"
+            ],
+            "label": "The object, its risks, and how the case answers each",
+            "minWords": 12
+          }
+        }
+      }
     }
   ],
-  "routes": 3,
-  "missionEvery": 2,
   "missions": [
     {
       "id": "cm1",
       "role": "Scout",
       "title": "Most at risk",
-      "zone": "Wherever you are",
-      "challenge": "You're the Scout. Find the object you think is most at risk of damage from light, touch, damp or age. Stand next to it, without touching anything, while a teammate takes your photo.",
+      "zone": "Anywhere",
+      "challenge": "Find the object most at risk of damage. Get a photo of you next to it. Don't touch!",
       "task": {
         "type": "photo",
         "checklist": [
-          "You are in the photo, next to the object",
-          "No other visitors' faces are in the photo"
+          "You are in the photo",
+          "No other visitors in the photo"
         ],
-        "label": "What threatens it, and what protects it?",
-        "minWords": 8
+        "label": "What threatens it?",
+        "minWords": 3
       },
-      "explain": "Conservators make this kind of risk assessment for every object in the collection."
+      "variants": {
+        "younger": {
+          "task": {
+            "type": "photo",
+            "checklist": [
+              "You are in the photo",
+              "No other visitors in the photo"
+            ],
+            "label": "Why is it fragile?",
+            "minWords": 2
+          }
+        },
+        "older": {
+          "task": {
+            "type": "photo",
+            "checklist": [
+              "You are in the photo",
+              "No other visitors in the photo"
+            ],
+            "label": "What threatens it, and what protects it?",
+            "minWords": 10
+          }
+        }
+      }
     },
     {
       "id": "cm2",
       "role": "Analyst",
-      "title": "Condition report",
-      "zone": "Wherever you are",
-      "challenge": "You're the Analyst. Choose one object and look at it closely, like a conservator. Look from at least two sides. Then write a short condition report.",
+      "title": "Condition check",
+      "zone": "Anywhere",
+      "challenge": "Look closely at one object, like a conservator.",
       "task": {
         "type": "write",
-        "checklist": [
-          "I looked at the object from at least two sides"
-        ],
-        "label": "Condition report: one thing in good condition, one sign of wear or damage, and one risk for the future",
-        "minWords": 15
+        "label": "One thing in good shape, one sign of wear",
+        "minWords": 8
       },
-      "explain": "Condition reports are written when an object arrives, before it travels and after it's been on display, so changes can be noticed early."
-    },
-    {
-      "id": "cm3",
-      "role": "Captain",
-      "title": "The acquisition",
-      "zone": "Wherever you are",
-      "challenge": "You're the Captain. The museum can collect one object from your team's own lives: a shirt, a ticket, a sticker album… Ask everyone for an idea. Then decide, and explain why it belongs in a museum.",
-      "task": {
-        "type": "write",
-        "checklist": [
-          "Everyone suggested an object",
-          "I explained my decision"
-        ],
-        "label": "The object the Captain chose, and why it belongs in a museum",
-        "minWords": 12
-      },
-      "explain": "Museums are collecting today's objects right now, so people in the future can understand our time."
-    },
-    {
-      "id": "cm4",
-      "role": "Reporter",
-      "title": "A label for a 7-year-old",
-      "zone": "Wherever you are",
-      "challenge": "You're the Reporter. Choose any object and write a new museum label for it that a 7-year-old would understand. Use 40 words or fewer.",
-      "task": {
-        "type": "write",
-        "label": "Your label",
-        "minWords": 12
-      },
-      "explain": "Writing labels is harder than it looks: museum writers test them with real visitors."
+      "variants": {
+        "younger": {
+          "task": {
+            "type": "write",
+            "label": "Is it old or new? How can you tell?",
+            "minWords": 3
+          }
+        },
+        "older": {
+          "task": {
+            "type": "write",
+            "checklist": [
+              "I looked from 2 sides"
+            ],
+            "label": "Condition report: good, worn, and one future risk",
+            "minWords": 15
+          }
+        }
+      }
     }
   ]
 }

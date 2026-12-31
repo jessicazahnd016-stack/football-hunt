@@ -1,33 +1,26 @@
-/* Layout: single phone-width column, pitch-line motifs; scoreboard-style headers, chalk-on-turf in dark. */
+/* Layout: single phone-width column on deep navy; royal-blue angular shapes and a sand accent, after the museum's presentation template.
+   One deliberate dark look in every theme setting. */
 :root {
-  --bg: #EEF2EC;          /* chalked training-ground white */
-  --surface: #FFFFFF;
-  --sunk: #E2E8E1;
-  --ink: #0F2A1E;         /* deep turf ink */
-  --muted: #4E6358;
-  --line: #C9D4CB;
-  --turf: #14532D;
-  --turf-ink: #F2F7F2;
-  --hunt: #F5C400;        /* overridden per hunt */
-  --on-hunt: #10170F;
-  --good: #1E8A4C;
-  --bad: #C62839;         /* red card */
-  --warn: #E0A800;        /* yellow card */
-  --font-display: "Big Shoulders Display", "Arial Narrow", "Roboto Condensed", sans-serif;
+  --bg: #061E4F;          /* navy */
+  --surface: #0C2D6B;     /* card blue */
+  --sunk: #08265C;
+  --ink: #FFFFFF;
+  --muted: #BCCBEA;
+  --line: #2A4E98;
+  --turf: #0B3F9E;        /* royal blue band */
+  --turf-ink: #FFFFFF;
+  --blue: #0B43A0;
+  --blue-deep: #0A3480;
+  --blue-line: #2A5DBA;
+  --sand: #E8DCC4;
+  --hunt: #E8DCC4;        /* primary actions: sand */
+  --on-hunt: #061E4F;
+  --good: #4FD18B;
+  --bad: #FF7A88;
+  --warn: #FFC94D;
+  --font-display: "Montserrat", "Arial Black", "Helvetica Neue", Arial, sans-serif;
   --font-body: "Atkinson Hyperlegible", "Segoe UI", system-ui, sans-serif;
   --radius: 14px;
-  color-scheme: light;
-}
-@media (prefers-color-scheme: dark) {
-  :root:not([data-theme="light"]) {
-    --bg: #08170F; --surface: #0F2419; --sunk: #0B1D14; --ink: #E6EFE8; --muted: #9DB3A5;
-    --line: #22402F; --turf: #1C6B3C; --turf-ink: #F2F7F2; --good: #3CC27A; --bad: #FF5468; --warn: #FFC93C;
-    color-scheme: dark;
-  }
-}
-:root[data-theme="dark"] {
-  --bg: #08170F; --surface: #0F2419; --sunk: #0B1D14; --ink: #E6EFE8; --muted: #9DB3A5;
-  --line: #22402F; --turf: #1C6B3C; --turf-ink: #F2F7F2; --good: #3CC27A; --bad: #FF5468; --warn: #FFC93C;
   color-scheme: dark;
 }
 
@@ -415,3 +408,81 @@ details summary { cursor: pointer; }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation: none !important; transition: none !important; }
 }
+
+/* ---------- test round 2: brand look and simpler screens ---------- */
+body { background: var(--bg); }
+body::after { content: ""; position: fixed; right: -60px; bottom: -40px; width: 220px; height: 220px; background: var(--blue-line); opacity: .18; transform: rotate(28deg); pointer-events: none; z-index: -1; }
+h1, h2, h3, .band .title, .label, .btn, .tag, .stop .meta strong { font-family: var(--font-display); }
+h1 { font-weight: 800; font-size: 2rem; letter-spacing: -0.01em; }
+h2 { font-weight: 800; font-size: 1.5rem; }
+h3 { font-weight: 700; font-size: 1.1rem; letter-spacing: .01em; }
+.label { font-weight: 700; letter-spacing: .1em; font-size: .72rem; }
+.band { background-image: none; background: var(--turf); }
+.band .title { font-size: 1rem; font-weight: 800; }
+.score { background: var(--bg); color: var(--sand); }
+.hero { background: var(--bg); min-height: 300px; display: flex; align-items: center; }
+.hero-art { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; }
+.hero-text { max-width: 60%; }
+@media (max-width: 420px) { .hero-text { max-width: 68%; } }
+.hero h1 { font-size: clamp(2.2rem, 10vw, 3.4rem); font-weight: 800; line-height: 1; }
+.hero .kicker { color: var(--sand); font-size: .78rem; letter-spacing: .16em; }
+.btn { border-color: var(--ink); color: var(--ink); font-weight: 800; letter-spacing: .04em; font-size: 1rem; }
+.btn.primary { background: var(--sand); border-color: var(--sand); color: var(--on-hunt); }
+.btn.big { padding: 16px 22px; font-size: 1.1rem; }
+.btn.ghost { border-color: var(--line); }
+.card { background: var(--surface); border-color: var(--line); }
+.huntcard { grid-template-columns: 1fr auto; align-items: center; border-left: 6px solid var(--sand); }
+.huntcard .go { font-family: var(--font-display); font-weight: 800; font-size: 1.6rem; color: var(--sand); padding-right: 18px; }
+.huntcard:hover { border-color: var(--sand); }
+input[type="text"], input[type="search"], input[type="email"], input[type="password"], textarea, select { background: var(--sunk); border-color: var(--line); color: var(--ink); }
+input::placeholder, textarea::placeholder { color: #8FA3CF; }
+.lead { font-size: 1.15rem; line-height: 1.45; }
+.steps { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
+.steps li { display: grid; grid-template-columns: 34px 1fr; gap: 12px; align-items: center; }
+.stepnum { width: 34px; height: 34px; border-radius: 50%; background: var(--blue); border: 2px solid var(--blue-line); display: grid; place-items: center; font-family: var(--font-display); font-weight: 800; }
+.progress { height: 6px; background: var(--sunk); margin: 0 calc(-1 * max(16px, env(safe-area-inset-left, 0px))); }
+.progress > i { display: block; height: 100%; background: var(--sand); transition: width .4s ease; }
+.tags { gap: 8px; }
+.tag { display: inline-flex; align-items: center; gap: 6px; font-weight: 800; font-size: .75rem; letter-spacing: .1em; text-transform: uppercase; background: var(--blue); border-radius: 999px; padding: 5px 12px; }
+.tag svg { width: 14px; height: 14px; }
+.tag.ghost { background: transparent; border: 1.5px solid var(--line); color: var(--muted); }
+.tag.mission { background: var(--sand); color: var(--on-hunt); }
+.do { display: grid; grid-template-columns: 28px 1fr; gap: 10px; align-items: center; background: var(--blue); border-radius: 12px; padding: 12px 14px; font-weight: 700; }
+.do-ico { width: 28px; height: 28px; border-radius: 50%; background: var(--sand); color: var(--on-hunt); display: grid; place-items: center; font-weight: 800; }
+.rolestrip .chip { background: var(--sunk); border-color: var(--line); color: var(--ink); font-size: .82rem; padding: 3px 10px; }
+.chip { background: var(--sunk); border-color: var(--line); color: var(--ink); }
+.chip.on, .chip.radio:has(input:checked) { background: var(--sand); color: var(--on-hunt); border-color: var(--sand); }
+.opt { background: var(--surface); border-color: var(--line); color: var(--ink); font-size: 1.05rem; }
+.opt:hover { border-color: var(--sand); }
+.opt .k { color: var(--sand); }
+.opt.right { background: color-mix(in srgb, var(--good) 22%, var(--surface)); }
+.order li { background: var(--surface); border-color: var(--line); }
+.order .mv button { background: var(--blue); border-color: var(--blue-line); color: var(--ink); width: 44px; height: 34px; }
+.unlock { display: grid; grid-template-columns: 64px 1fr; gap: 16px; align-items: center; text-align: left; padding: 18px; border: 0; background: var(--good); color: #062A17; }
+.unlock h2 { color: #062A17; }
+.unlock .tick { width: 64px; height: 64px; border-radius: 50%; background: #062A17; color: var(--good); display: grid; place-items: center; font-size: 2rem; font-weight: 800; }
+.unlock .pts { font-family: var(--font-display); font-weight: 800; }
+.fact { background: var(--surface); border-left: 4px solid var(--sand); border-radius: 10px; padding: 12px 14px; }
+.evidence { display: flex; flex-direction: column; gap: 8px; color: var(--muted); }
+.notebox summary { color: var(--sand); font-weight: 700; padding: 6px 0; }
+.linkbtn { color: var(--muted); }
+.linkbtn.center { align-self: center; }
+.feedback.bad { background: color-mix(in srgb, var(--warn) 20%, var(--surface)); }
+.feedback.good { background: color-mix(in srgb, var(--good) 20%, var(--surface)); }
+.hint { background: var(--sunk); }
+.missioncard { background: var(--sand); color: var(--on-hunt); }
+.stop .dot { background: var(--sunk); border-color: var(--line); color: var(--muted); }
+.stop.current .dot { background: var(--sand); border-color: var(--sand); color: var(--on-hunt); }
+.stop.open .dot { background: var(--surface); border-color: var(--ink); color: var(--ink); }
+.timeline::before { background: var(--line); }
+.stat { background: var(--surface); border-color: var(--line); }
+.whistle { background: var(--blue); }
+.whistle h1 { color: var(--sand); }
+.drawwrap, .photo-drop, .bingocell { background: var(--surface); border-color: var(--line); }
+.kitpreview svg, .spotimg img, .shot { border: 1px solid var(--line); }
+.meter { background: var(--surface); }
+.deck-shell { background: var(--bg); }
+.slide h1 { color: var(--sand); }
+.toast { background: var(--sand); color: var(--on-hunt); }
+.draftbar { background: color-mix(in srgb, var(--warn) 25%, var(--bg)); }
+.unlock .muted { color: #0B4426; }

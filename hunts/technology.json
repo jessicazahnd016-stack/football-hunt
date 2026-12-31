@@ -1,19 +1,24 @@
 {
   "id": "technology",
   "title": "Technology in Football",
-  "subtitle": "Cameras, sensors and the fight for fair decisions",
-  "accent": "#3EC6E0",
-  "duration": "75–90 min",
-  "intro": "Football has always used technology, from floodlights to video replays. Your team will investigate how technology changed the game, and decide for yourselves whether it made football better.",
-  "bigQuestion": "Which problem in football should technology solve next? Describe your idea, how it would work, and one thing that could go wrong.",
+  "subtitle": "Cameras, sensors and fair decisions",
+  "accent": "#E8DCC4",
+  "duration": "45–60 min",
+  "routes": 3,
+  "missionEvery": 3,
   "staffCode": "WHISTLE",
+  "intro": "Find out how technology helps referees, players and fans.",
+  "bigQuestion": {
+    "younger": "Invent a gadget that makes football more fun or more fair. What does it do?",
+    "default": "Which football problem should technology solve next? What could go wrong?",
+    "older": "Which football problem should technology solve next? Weigh one benefit against one risk."
+  },
   "stations": [
     {
       "id": "t1",
       "title": "Goal or no goal?",
-      "zone": "Anywhere: gather round one phone",
-      "challenge": "A defender clears the ball off the line at the last moment. Watch the goal-line camera replay and decide.\n\nThe rule (Law 10): a goal counts only when the whole of the ball has passed over the whole of the goal line.",
-      "think": "Use slow motion and zoom. What exactly does the rule say about the ball and the line?",
+      "zone": "Anywhere",
+      "challenge": "Watch the replay. Use Slow and Zoom. The whole ball must cross the line.",
       "media": {
         "type": "video",
         "builtin": "goalline"
@@ -22,57 +27,120 @@
         "type": "choice",
         "options": [
           {
-            "text": "Goal: the ball crossed the line",
-            "feedback": "Most of the ball crossed. Read the rule again: does 'most' count? Try the zoom."
+            "text": "Goal",
+            "feedback": "Most of it is over. Is all of it? Try Zoom."
           },
           {
-            "text": "No goal: part of the ball is still over the line",
+            "text": "No goal",
             "correct": true
           },
           {
-            "text": "Impossible to decide from this camera",
-            "feedback": "This is a top-down camera, exactly above the line. Use the slider to stop at the deepest moment and zoom in."
+            "text": "Can't tell",
+            "feedback": "Stop at the deepest point and zoom in."
           }
         ]
       },
       "hints": [
-        "Drag the slider to the moment the ball is furthest into the goal.",
-        "Turn on Zoom. Is there any gap at all between the ball and the white line?"
+        "Drag the slider to the deepest point, then tap Zoom."
       ],
-      "explain": "Even a sliver of the ball touching the line means no goal. Human eyes can't judge this at full speed, which is why goal-line technology was introduced. It tells the referee within about a second.",
-      "note": "Why can't a referee judge this situation with their own eyes?"
+      "explain": "A sliver on the line means no goal. Eyes can't judge this. Cameras can.",
+      "variants": {
+        "younger": {
+          "challenge": "Watch the replay. Did the ball go ALL the way over the line?",
+          "task": {
+            "type": "choice",
+            "options": [
+              {
+                "text": "Yes: goal!",
+                "feedback": "Look again with Zoom. Is a bit still on the line?"
+              },
+              {
+                "text": "No: a bit is still on the line",
+                "correct": true
+              }
+            ]
+          }
+        },
+        "older": {
+          "challenge": "Law 10: the whole ball must pass the whole line. Decide, with the right reason.",
+          "task": {
+            "type": "choice",
+            "options": [
+              {
+                "text": "Goal: most of the ball is over",
+                "feedback": "\"Most\" isn't \"whole\". Zoom in."
+              },
+              {
+                "text": "No goal: a sliver still overlaps the line",
+                "correct": true
+              },
+              {
+                "text": "Goal: the ball touched the net",
+                "feedback": "The net is behind the line. Look at the line."
+              },
+              {
+                "text": "Can't tell from this angle",
+                "feedback": "This camera is right above the line. Zoom in."
+              }
+            ]
+          }
+        }
+      }
     },
     {
       "id": "t11",
-      "title": "Human goal-line cameras",
-      "zone": "Anywhere with a straight line on the floor",
-      "follows": "t1",
-      "challenge": "Mini game: find a straight line on the floor, like the edge of a tile. That's your goal line.\n\nOne player places a ball (or a scrunched-up piece of paper) on or near the line. Everyone else is a camera: one in front, one at the side, one looking straight down from above. On 3, every camera calls “Goal!” or “No goal!”. Then check from above.\n\nPlay 5 rounds, moving the ball a little each time and swapping positions.",
+      "title": "Human cameras",
+      "zone": "A line on the floor",
+      "challenge": "A floor line is your goal line. Put a ball (or paper ball) on it. Each player looks from a different side and calls goal or no goal. Play 5 rounds.",
       "task": {
         "type": "physical",
-        "counter": "Rounds where our cameras disagreed",
+        "counter": "Rounds where you disagreed",
         "record": [
-          "Which camera position was right most often?"
+          "Best camera position"
         ],
         "checklist": [
-          "We played 5 rounds",
-          "Everyone was a camera at least once"
+          "We played 5 rounds"
         ],
-        "label": "Why do real goal-line systems use several cameras instead of one?",
-        "minWords": 10
+        "label": "Why use several cameras?",
+        "minWords": 5
       },
-      "hints": [
-        "Put the ball so that it only just touches the line. Those are the hard cases."
-      ],
-      "explain": "A single camera can be fooled by its angle, just like your human cameras. Real systems combine several high-speed cameras around the goal, so that at least one always has a clear view of the line.",
-      "note": "Which camera position was the most reliable, and why?"
+      "explain": "One angle can fool you. Real systems use 7 cameras per goal.",
+      "follows": "t1",
+      "variants": {
+        "younger": {
+          "challenge": "A floor line is your goal line. Put a ball on it. Everyone looks from a different side: goal or no goal? Play 3 rounds.",
+          "task": {
+            "type": "physical",
+            "counter": "Rounds played",
+            "target": 3,
+            "checklist": [
+              "Everyone had a turn"
+            ]
+          }
+        },
+        "older": {
+          "task": {
+            "type": "physical",
+            "counter": "Rounds where you disagreed",
+            "record": [
+              "Best camera position",
+              "Worst camera position"
+            ],
+            "checklist": [
+              "We played 5 rounds",
+              "Everyone was a camera"
+            ],
+            "label": "Why does the angle matter? How many cameras would you use?",
+            "minWords": 12
+          }
+        }
+      }
     },
     {
       "id": "t2",
-      "title": "Count the eyes",
-      "zone": "Goal-line technology exhibit",
-      "_staffNote": "Systems at the 2014 and 2018 World Cups used 7 cameras per goal. Change the answer if your exhibit shows a different system.",
-      "challenge": "Find the goal-line technology exhibit. These systems watch each goal with several high-speed cameras placed around the stadium.\n\nHow many cameras point at each goal?",
+      "title": "Count the cameras",
+      "zone": "Goal-line technology",
+      "challenge": "At the goal-line exhibit: how many cameras watch each goal?",
       "task": {
         "type": "text",
         "label": "Cameras per goal",
@@ -83,291 +151,426 @@
         ]
       },
       "hints": [
-        "Look for a diagram, model or panel text near the exhibit.",
-        "The whole stadium uses 14 cameras in total.",
-        "There are two goals in a stadium, and each goal has its own cameras."
+        "Look for a stadium diagram.",
+        "There are 14 in the whole stadium."
       ],
-      "explain": "7 cameras per goal (14 in total). The computer combines their views to work out the ball's exact position, then sends a signal to the referee's watch.",
-      "note": "Why would one camera not be enough?"
+      "explain": "7 cameras per goal, 14 in total. The referee's watch buzzes within a second.",
+      "variants": {
+        "younger": {
+          "challenge": "Look at the goal-line exhibit. How many cameras watch ONE goal?",
+          "hints": [
+            "Count the cameras on the picture."
+          ]
+        },
+        "older": {
+          "challenge": "At the goal-line exhibit: how many cameras does the whole stadium use?",
+          "task": {
+            "type": "text",
+            "label": "Cameras in the stadium",
+            "inputmode": "numeric",
+            "accept": [
+              "14",
+              "fourteen"
+            ]
+          },
+          "hints": [
+            "Find how many watch one goal first."
+          ],
+          "explain": "7 per goal, 14 in total, combined by a computer in under a second."
+        }
+      }
     },
     {
       "id": "t8",
       "title": "Who am I?",
       "zone": "Ball collection",
-      "_staffNote": "Place the QR label for object T22 (from the #teacher page) next to the connected ball.",
-      "challenge": "Listen to the clue. Find the object it describes and scan the QR code on its label.",
+      "challenge": "Listen to the clue. Find the object. Scan its QR code.",
       "media": {
         "type": "audio",
         "lang": "en-GB",
-        "title": "Mystery object",
-        "tts": "I look like an ordinary match ball, but I have a secret. Deep inside me sits a tiny sensor, held in the middle by a suspension system. Every time a player touches me, I tell the video referees. Find me and scan my code."
+        "title": "Clue",
+        "tts": "I look like a normal match ball. But inside me, a tiny sensor tells the video referees about every touch. Find me!"
       },
       "task": {
         "type": "scan",
         "object": "T22"
       },
       "hints": [
-        "Look at the newest balls in the collection.",
-        "It's in the case with the most recent balls. The QR code is on its label."
+        "Look at the newest balls."
       ],
-      "explain": "Connected balls help video assistant referees see exactly when a ball was kicked, which matters for offside, and whether it touched a hand."
+      "explain": "The sensor shows the exact moment of a kick. That helps with offside.",
+      "variants": {
+        "younger": {
+          "media": {
+            "type": "audio",
+            "lang": "en-GB",
+            "title": "Clue",
+            "tts": "I look like a normal ball. But inside me there is a tiny computer. Find me!"
+          }
+        },
+        "older": {
+          "media": {
+            "type": "audio",
+            "lang": "en-GB",
+            "title": "Clue",
+            "tts": "I am round, I am white, and I report to the referees 500 times a second. Find me and scan my code."
+          }
+        }
+      }
     },
     {
       "id": "t12",
       "title": "Faster than a referee?",
       "zone": "Anywhere",
-      "follows": "t8",
-      "challenge": "Reaction game: tap as soon as the screen turns green. Pass the phone so every team member gets a turn.\n\nThe sensor in the connected ball measures 500 times per second. How do humans compare?",
+      "challenge": "Tap when it turns green. Pass the phone around.",
       "task": {
         "type": "reaction",
         "rounds": 6
       },
-      "hints": [
-        "Don't guess: wait for green, or it counts as a false start."
-      ],
-      "explain": "Most people react in about 0.2 to 0.3 seconds (200–300 ms). In that time, a hard shot travels 6 to 9 metres. The ball's sensor measures every 2 ms. That's why referees need technology for split-second decisions.",
-      "note": "How did your reaction times compare with the ball sensor?"
-    },
-    {
-      "id": "t4",
-      "title": "Voice from the VAR room",
-      "zone": "Anywhere: put on headphones or gather round",
-      "challenge": "Listen to the video assistant referee talking to the referee. What should the decision be?",
-      "media": {
-        "type": "audio",
-        "lang": "en-GB",
-        "tts": "VAR to referee. Check complete. At the moment the ball was played forward, the attacker's knee was ahead of the second-last defender. When the attacker scored, they were level with the defender. My recommendation follows."
-      },
-      "task": {
-        "type": "choice",
-        "options": [
-          {
-            "text": "Offside: no goal",
-            "correct": true
-          },
-          {
-            "text": "Goal: the attacker was level when they scored",
-            "feedback": "Listen again. Which moment does the offside rule care about: the pass, or the goal?"
-          },
-          {
-            "text": "Penalty kick",
-            "feedback": "Did the VAR mention a foul? Listen for what they actually checked."
-          },
-          {
-            "text": "Goal: knees don't count for offside",
-            "feedback": "Arms and hands don't count for offside. What about legs?"
+      "explain": "People react in about 0.25 seconds. The ball sensor measures every 0.002 seconds.",
+      "follows": "t8",
+      "variants": {
+        "younger": {
+          "task": {
+            "type": "reaction",
+            "rounds": 4
           }
-        ]
-      },
-      "hints": [
-        "Offside is decided at the moment a teammate plays the ball.",
-        "Any part of the body you can score with counts for offside. Can you score with your knee?"
-      ],
-      "explain": "Offside is judged at the moment the ball is played, not when the goal is scored. Hands and arms don't count, but a knee does. VAR uses frozen camera frames and drawn lines to check this.",
-      "note": "How does VAR help the referee, and what can it still get wrong?",
-      "only": [
-        "middle",
-        "older"
-      ]
+        },
+        "older": {
+          "challenge": "Tap when it turns green. Pass the phone around. How far does a 100 km/h shot fly during your reaction time?",
+          "task": {
+            "type": "reaction",
+            "rounds": 8
+          },
+          "explain": "At 100 km/h (28 m/s), a shot flies about 7 m in 0.25 seconds. The sensor measures every 2 ms."
+        }
+      }
     },
     {
       "id": "t10",
       "title": "You are the referee",
-      "zone": "Anywhere: gather round one phone",
-      "challenge": "You are refereeing a World Cup match. Make the decisions. Some paths lead to a dead end, so think before you choose.",
+      "zone": "Anywhere",
+      "challenge": "Make the calls. Wrong turns lead to a dead end.",
       "task": {
         "type": "story",
         "start": "start",
         "nodes": {
           "start": {
-            "text": "78th minute, 1–1. A striker goes down in the penalty area after contact with a defender. You were 30 metres away and didn't see it clearly. The crowd is screaming for a penalty.",
+            "text": "A striker falls in the box. You didn't see it clearly. The crowd screams \"Penalty!\"",
             "choices": [
               {
-                "text": "Point to the penalty spot. The whole crowd saw it.",
+                "text": "Give a penalty",
                 "next": "crowd"
               },
               {
-                "text": "Let play continue and wait to hear from the video referee (VAR).",
+                "text": "Play on and wait for VAR",
                 "next": "wait"
-              },
-              {
-                "text": "Ask the players what happened.",
-                "next": "ask"
               }
             ]
           },
           "crowd": {
             "end": "retry",
-            "text": "The replays show the striker tripped over the defender's heel. The VAR asks you to review, and you have to cancel your penalty in front of 60,000 people.\n\nNoise isn't evidence."
-          },
-          "ask": {
-            "end": "retry",
-            "text": "Both teams shout completely different stories at you. Players want to win, so they aren't neutral witnesses."
+            "text": "The replay shows no foul. Noise isn't evidence."
           },
           "wait": {
-            "text": "Twenty seconds later, your earpiece crackles: 'Possible penalty. I recommend an on-field review.' What do you do?",
+            "text": "VAR: \"Possible penalty. Please review.\"",
             "choices": [
               {
-                "text": "Go to the pitch-side screen and look at the replays yourself.",
-                "next": "monitor"
+                "text": "Watch the replay yourself",
+                "next": "win"
               },
               {
-                "text": "Trust the VAR and give the penalty without looking.",
+                "text": "Trust VAR without looking",
                 "next": "trust"
               }
             ]
           },
           "trust": {
             "end": "retry",
-            "text": "For a decision like this, the VAR only recommends. The referee makes the final decision, and must look at the evidence first."
-          },
-          "monitor": {
-            "text": "The screen shows three camera angles.\n\nAngle 1, from far away: there is contact, but it's unclear.\nAngle 2, a close-up from the side: the defender's leg stays still, and the striker's foot catches the defender's heel.\nAngle 3, from behind: it looks as if the defender sticks out a leg.\n\nWhich evidence do you trust?",
-            "choices": [
-              {
-                "text": "Angle 3. It looks the most dramatic.",
-                "next": "drama"
-              },
-              {
-                "text": "Angle 2. It shows most clearly what happened.",
-                "next": "win"
-              },
-              {
-                "text": "Count them: two angles look like a foul, so it's a foul.",
-                "next": "vote"
-              }
-            ]
-          },
-          "drama": {
-            "end": "retry",
-            "text": "Dramatic isn't the same as clear. From behind, you can't see who moved into whom."
-          },
-          "vote": {
-            "end": "retry",
-            "text": "Evidence isn't a vote. One clear camera angle beats two unclear ones."
+            "text": "VAR only advises. The referee must look and decide."
           },
           "win": {
             "end": "win",
-            "text": "No penalty. The defender didn't move towards the striker. You used the clearest evidence and you made the decision yourself. That's how VAR is meant to work."
+            "text": "No foul: the striker tripped. You checked the evidence and decided yourself."
           }
         }
       },
-      "hints": [
-        "Which choice lets you collect more evidence before deciding?",
-        "Clear evidence beats loud evidence."
-      ],
-      "explain": "VAR doesn't make decisions: it helps the referee find clear evidence. Thinking like this, gathering evidence before deciding and weighing its quality, is useful far beyond football.",
-      "note": "Which wrong path tempted your team the most, and why?"
+      "explain": "VAR helps the referee find evidence. The referee still decides.",
+      "variants": {
+        "younger": {
+          "task": {
+            "type": "story",
+            "start": "start",
+            "nodes": {
+              "start": {
+                "text": "A player falls. The crowd shouts \"Penalty!\" What do you do?",
+                "choices": [
+                  {
+                    "text": "Give a penalty because the crowd says so",
+                    "next": "crowd"
+                  },
+                  {
+                    "text": "Check the video first",
+                    "next": "win"
+                  }
+                ]
+              },
+              "crowd": {
+                "end": "retry",
+                "text": "The crowd isn't always right. Check first!"
+              },
+              "win": {
+                "end": "win",
+                "text": "Good call! The video shows no foul."
+              }
+            }
+          }
+        },
+        "older": {
+          "task": {
+            "type": "story",
+            "start": "start",
+            "nodes": {
+              "start": {
+                "text": "78th minute, 1–1. A striker falls in the box. You were 30 m away. The crowd screams \"Penalty!\"",
+                "choices": [
+                  {
+                    "text": "Give a penalty: everyone saw it",
+                    "next": "crowd"
+                  },
+                  {
+                    "text": "Ask the players",
+                    "next": "ask"
+                  },
+                  {
+                    "text": "Play on and wait for VAR",
+                    "next": "wait"
+                  }
+                ]
+              },
+              "crowd": {
+                "end": "retry",
+                "text": "The replay shows no foul. Noise isn't evidence."
+              },
+              "ask": {
+                "end": "retry",
+                "text": "Both teams tell different stories. Players aren't neutral."
+              },
+              "wait": {
+                "text": "VAR: \"Possible penalty. Please review.\"",
+                "choices": [
+                  {
+                    "text": "Watch the replays yourself",
+                    "next": "monitor"
+                  },
+                  {
+                    "text": "Trust VAR without looking",
+                    "next": "trust"
+                  }
+                ]
+              },
+              "trust": {
+                "end": "retry",
+                "text": "VAR only advises. The referee must look and decide."
+              },
+              "monitor": {
+                "text": "Angle 1: far away, unclear. Angle 2: side close-up, the defender's leg stays still. Angle 3: from behind, it looks like a trip.",
+                "choices": [
+                  {
+                    "text": "Angle 3: most dramatic",
+                    "next": "drama"
+                  },
+                  {
+                    "text": "Angle 2: clearest view",
+                    "next": "win"
+                  },
+                  {
+                    "text": "2 of 3 look like a foul",
+                    "next": "vote"
+                  }
+                ]
+              },
+              "drama": {
+                "end": "retry",
+                "text": "Dramatic isn't clear. From behind you can't see who moved."
+              },
+              "vote": {
+                "end": "retry",
+                "text": "Evidence isn't a vote. One clear angle beats two unclear ones."
+              },
+              "win": {
+                "end": "win",
+                "text": "No penalty. You used the clearest evidence and decided yourself."
+              }
+            }
+          }
+        }
+      }
     },
     {
       "id": "t5",
-      "title": "Fairer or less fun?",
-      "zone": "Find a quiet corner",
-      "challenge": "Some fans love technology because it makes football fairer. Others say it kills the excitement of a goal.\n\nDebate it as a team. Try to argue the side you don't agree with.",
+      "title": "Fair or fun?",
+      "zone": "A quiet corner",
+      "challenge": "Talk it through: does technology make football fairer, or less fun?",
       "task": {
         "type": "huddle",
-        "minSeconds": 120,
+        "minSeconds": 60,
         "prompts": [
-          "When did technology clearly make a decision fairer?",
-          "What is lost when fans wait two minutes to celebrate?",
-          "Should technology be used in school or amateur matches?"
+          "When does it make football fairer?",
+          "When does it spoil the fun?"
         ],
-        "label": "Your verdict: one argument FOR, one AGAINST, and your final decision",
-        "minWords": 20
+        "label": "One point for, one against, your verdict",
+        "minWords": 10
       },
-      "hints": [
-        "Give each team member one side to argue for one minute, then swap."
-      ],
-      "explain": "There is no single right answer. Football's lawmakers keep changing how technology is used based on exactly these debates.",
-      "note": null
+      "explain": "There's no single right answer. The rules keep changing because of this debate.",
+      "variants": {
+        "younger": {
+          "challenge": "Talk: is video refereeing good or bad?",
+          "task": {
+            "type": "huddle",
+            "minSeconds": 45,
+            "prompts": [
+              "Good or bad? Why?"
+            ],
+            "label": "Your team's answer",
+            "minWords": 4
+          }
+        },
+        "older": {
+          "challenge": "Debate it. Each person argues the side they disagree with.",
+          "task": {
+            "type": "huddle",
+            "minSeconds": 90,
+            "prompts": [
+              "When does it make football fairer?",
+              "What is lost while fans wait?",
+              "Should amateur football use it?"
+            ],
+            "label": "Both sides, then your verdict",
+            "minWords": 18
+          }
+        }
+      }
     },
     {
       "id": "t7",
       "title": "Invent it",
-      "zone": "Anywhere: find a spot to sit",
-      "challenge": "Sketch a gadget or system that solves a problem in football. It can be for players, referees, fans or the pitch itself. Label how it works.",
+      "zone": "Find a seat",
+      "challenge": "Sketch a gadget that fixes a football problem.",
       "task": {
         "type": "draw",
         "checklist": [
-          "Our sketch shows what problem it solves",
-          "We labelled at least two parts",
-          "Everyone in the team added something"
+          "We labelled 2 parts"
         ],
-        "label": "Name your invention and say in one sentence what it does",
-        "minWords": 8
+        "label": "Its name, and what it does",
+        "minWords": 6
       },
-      "hints": [
-        "Think back to the debate. Is there a problem that annoyed your team?"
-      ],
-      "explain": "Inventors start with a problem, not a gadget. You just did the first step of the engineering design process.",
-      "note": null
+      "explain": "Inventors start with a problem, not a gadget.",
+      "variants": {
+        "younger": {
+          "challenge": "Draw a gadget that makes football more fun!",
+          "task": {
+            "type": "draw",
+            "checklist": [
+              "Everyone drew something"
+            ],
+            "label": "What does it do?",
+            "minWords": 3
+          }
+        },
+        "older": {
+          "challenge": "Sketch a gadget that fixes a football problem. Name one risk.",
+          "task": {
+            "type": "draw",
+            "checklist": [
+              "We labelled 3 parts",
+              "We named a risk"
+            ],
+            "label": "Name, how it works, one risk",
+            "minWords": 12
+          }
+        }
+      }
     }
   ],
-  "routes": 3,
-  "missionEvery": 2,
   "missions": [
     {
       "id": "tm1",
       "role": "Scout",
-      "title": "The oldest technology",
-      "zone": "Wherever you are",
-      "challenge": "You're the Scout. Find the oldest piece of technology you can see in the museum. It doesn't have to be electronic: a pump, a whistle or a stopwatch counts. Stand next to it while a teammate takes your photo.",
+      "title": "Oldest tech",
+      "zone": "Anywhere",
+      "challenge": "Find the oldest technology in the museum. A whistle counts! Get a photo of you next to it.",
       "task": {
         "type": "photo",
         "checklist": [
-          "You are in the photo, next to the object",
-          "No other visitors' faces are in the photo"
+          "You are in the photo",
+          "No other visitors in the photo"
         ],
-        "label": "What is it, and what problem did it solve?",
-        "minWords": 8
+        "label": "What problem did it solve?",
+        "minWords": 4
       },
-      "explain": "Technology is any tool that solves a problem. Some of the oldest are still used in every match."
-    },
-    {
-      "id": "tm2",
-      "role": "Analyst",
-      "title": "Fact check",
-      "zone": "Wherever you are",
-      "challenge": "You're the Analyst. Find a number about technology on a label: a speed, a size, a date or an amount. Photograph it. Then compare the number with something from everyday life.",
-      "task": {
-        "type": "photo",
-        "checklist": [
-          "The number can be read in the photo"
-        ],
-        "label": "The number, and what you compared it with",
-        "minWords": 10
-      },
-      "explain": "Comparing a big or small number with something familiar is one of the best ways to understand it."
+      "variants": {
+        "younger": {
+          "task": {
+            "type": "photo",
+            "checklist": [
+              "You are in the photo",
+              "No other visitors in the photo"
+            ],
+            "label": "What is it?",
+            "minWords": 2
+          }
+        },
+        "older": {
+          "task": {
+            "type": "photo",
+            "checklist": [
+              "You are in the photo",
+              "No other visitors in the photo"
+            ],
+            "label": "What problem did it solve, and what replaced it?",
+            "minWords": 10
+          }
+        }
+      }
     },
     {
       "id": "tm3",
       "role": "Captain",
       "title": "Captain's ruling",
-      "zone": "Wherever you are",
-      "challenge": "You're the Captain. Ask every teammate: should video referees be used in school football? Each person gives one reason. Then make the final decision.",
+      "zone": "Anywhere",
+      "challenge": "Ask everyone: should school football use video referees? Then you decide.",
       "task": {
         "type": "write",
         "checklist": [
-          "Everyone gave a reason",
-          "I explained my decision"
+          "Everyone gave a reason"
         ],
-        "label": "The Captain's decision, and the best reason you heard",
-        "minWords": 12
+        "label": "Your decision, and the best reason",
+        "minWords": 6
       },
-      "explain": "Football's lawmakers have the same debate about amateur and youth football."
-    },
-    {
-      "id": "tm4",
-      "role": "Reporter",
-      "title": "Time machine interview",
-      "zone": "Wherever you are",
-      "challenge": "You're the Reporter. Interview a teammate: which invention from the museum would they take back in time to a match in 1930, and how would it change the game? Write their answer as a quote.",
-      "task": {
-        "type": "write",
-        "label": "The quote",
-        "minWords": 15
-      },
-      "explain": "Imagining a different time is a good way to see how much an invention really changed."
+      "variants": {
+        "younger": {
+          "task": {
+            "type": "write",
+            "checklist": [
+              "Everyone said yes or no"
+            ],
+            "label": "Yes or no, and why",
+            "minWords": 3
+          }
+        },
+        "older": {
+          "task": {
+            "type": "write",
+            "checklist": [
+              "Everyone gave a reason",
+              "I explained my decision"
+            ],
+            "label": "Your decision, the best argument for and against",
+            "minWords": 15
+          }
+        }
+      }
     }
   ]
 }

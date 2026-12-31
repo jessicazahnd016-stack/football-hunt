@@ -3,19 +3,19 @@
   "staff": true,
   "sequential": false,
   "title": "Format showcase",
-  "subtitle": "One challenge of every type, all unlocked",
-  "accent": "#B79CFF",
+  "subtitle": "One task of every type, all unlocked",
+  "accent": "#E8DCC4",
   "duration": "Staff demo",
-  "intro": "This demo hunt is for museum staff and teachers. Every challenge is unlocked, so you can try each question format in any order. The location line under each title names the format. Personal missions appear after challenges 5 and 10 (enter at least two player names to see whose turn it is). Students don't see this hunt on the start screen.",
-  "bigQuestion": "Which formats would work best for your next hunt, and where in the museum?",
   "staffCode": "WHISTLE",
+  "missionEvery": 5,
+  "intro": "Staff demo: every format, all unlocked. Switch age group to see how each task changes.",
+  "bigQuestion": "Which formats suit your next hunt?",
   "stations": [
     {
       "id": "x1",
       "title": "Goal or no goal?",
-      "zone": "Video: watch, then decide",
-      "challenge": "A defender clears the ball off the line at the last moment. Watch the goal-line camera replay and decide.\n\nThe rule (Law 10): a goal counts only when the whole of the ball has passed over the whole of the goal line.",
-      "think": "Use slow motion and zoom. What exactly does the rule say about the ball and the line?",
+      "zone": "Video, then decide",
+      "challenge": "Watch the replay. Use Slow and Zoom. The whole ball must cross the line.",
       "media": {
         "type": "video",
         "builtin": "goalline"
@@ -24,74 +24,74 @@
         "type": "choice",
         "options": [
           {
-            "text": "Goal: the ball crossed the line",
-            "feedback": "Most of the ball crossed. Read the rule again: does 'most' count? Try the zoom."
+            "text": "Goal",
+            "feedback": "Most of it is over. Is all of it? Try Zoom."
           },
           {
-            "text": "No goal: part of the ball is still over the line",
+            "text": "No goal",
             "correct": true
           },
           {
-            "text": "Impossible to decide from this camera",
-            "feedback": "This is a top-down camera, exactly above the line. Use the slider to stop at the deepest moment and zoom in."
+            "text": "Can't tell",
+            "feedback": "Stop at the deepest point and zoom in."
           }
         ]
       },
       "hints": [
-        "Drag the slider to the moment the ball is furthest into the goal.",
-        "Turn on Zoom. Is there any gap at all between the ball and the white line?"
+        "Drag the slider to the deepest point, then tap Zoom."
       ],
-      "explain": "Even a sliver of the ball touching the line means no goal. Human eyes can't judge this at full speed, which is why goal-line technology was introduced. It tells the referee within about a second.",
-      "note": "Why can't a referee judge this situation with their own eyes?"
+      "explain": "A sliver on the line means no goal. Eyes can't judge this. Cameras can.",
+      "variants": {
+        "younger": {
+          "challenge": "Watch the replay. Did the ball go ALL the way over the line?",
+          "task": {
+            "type": "choice",
+            "options": [
+              {
+                "text": "Yes: goal!",
+                "feedback": "Look again with Zoom. Is a bit still on the line?"
+              },
+              {
+                "text": "No: a bit is still on the line",
+                "correct": true
+              }
+            ]
+          }
+        },
+        "older": {
+          "challenge": "Law 10: the whole ball must pass the whole line. Decide, with the right reason.",
+          "task": {
+            "type": "choice",
+            "options": [
+              {
+                "text": "Goal: most of the ball is over",
+                "feedback": "\"Most\" isn't \"whole\". Zoom in."
+              },
+              {
+                "text": "No goal: a sliver still overlaps the line",
+                "correct": true
+              },
+              {
+                "text": "Goal: the ball touched the net",
+                "feedback": "The net is behind the line. Look at the line."
+              },
+              {
+                "text": "Can't tell from this angle",
+                "feedback": "This camera is right above the line. Zoom in."
+              }
+            ]
+          }
+        }
+      }
     },
     {
       "id": "x2",
-      "title": "The ball that moved too much",
-      "zone": "Audio: listen, then decide",
-      "challenge": "Listen to a ball designer describe a problem with their new ball. Work out what went wrong.",
-      "media": {
-        "type": "audio",
-        "lang": "en-GB",
-        "tts": "Hi, I'm a ball designer. For our new ball, we cut the number of panels down to just eight. It's rounder than ever, and the seams are very smooth. But some goalkeepers complained. At high speed, the ball swerved and wobbled in the air in ways they couldn't predict. Can you work out why?"
-      },
-      "task": {
-        "type": "choice",
-        "options": [
-          {
-            "text": "Fewer, smoother seams changed how air flowed around the ball",
-            "correct": true
-          },
-          {
-            "text": "The ball was too heavy",
-            "feedback": "The weight is set by the Laws of the Game and didn't change. What did the designer say they changed?"
-          },
-          {
-            "text": "The goalkeepers' gloves were too slippery",
-            "feedback": "That would affect catching, not how the ball flies through the air. Listen again: what is different about the surface?"
-          },
-          {
-            "text": "The ball was too round",
-            "feedback": "Close! A rounder ball should fly more predictably. What else changed when they went down to eight panels?"
-          }
-        ]
-      },
-      "hints": [
-        "Listen again for the two things the designer changed.",
-        "Think of a golf ball. Why does it have dimples instead of being smooth?"
-      ],
-      "explain": "Seams and surface texture keep the air around a flying ball stable. A very smooth ball can 'knuckle': it wobbles unpredictably at certain speeds. That's why newer balls have small textures and grooves added on purpose.",
-      "note": "Write one sentence: how can a tiny design detail change a whole match?"
-    },
-    {
-      "id": "x3",
-      "title": "Count without counting",
-      "zone": "Find the answer at an exhibit",
-      "_staffNote": "Needs a classic 32-panel black-and-white ball on display. Change 'zone' to your gallery name.",
-      "challenge": "Find the black-and-white ball from the 1970 World Cup (or any classic 32-panel ball). It is made of white hexagons and black pentagons. How many black pentagons does it have?\n\nYou can only see half of the ball, so you'll need a strategy, not just counting.",
-      "think": "What can you see? What is hidden? Is there a pattern that repeats?",
+      "title": "Hidden panels",
+      "zone": "Find the answer",
+      "challenge": "Find the black-and-white 1970 ball. How many black panels does it have in total? You only see half of it.",
       "task": {
         "type": "text",
-        "label": "Number of black pentagons",
+        "label": "Black panels",
         "inputmode": "numeric",
         "accept": [
           "12",
@@ -99,192 +99,315 @@
         ]
       },
       "hints": [
-        "You can see about half the ball. Is the hidden half different from the half you can see?",
-        "Count the black panels on the side facing you, then think about what's on the back.",
-        "The answer is between 10 and 14. Every black pentagon is completely surrounded by white hexagons."
+        "The back looks like the front.",
+        "It's between 10 and 14."
       ],
-      "explain": "12 pentagons + 20 hexagons = 32 panels. Mathematicians can prove that a ball made of hexagons always needs exactly 12 pentagons to close up. Chemists later found the same shape in a molecule nicknamed the 'buckyball'.",
-      "note": "What strategy did your team use to work out the hidden panels?",
+      "explain": "12 black pentagons and 20 white hexagons: 32 panels.",
       "variants": {
         "younger": {
-          "think": "Count the black panels you can see. Then think: what's on the back of the ball?"
+          "challenge": "Find the black-and-white ball. Pick one black shape. How many corners does it have?",
+          "task": {
+            "type": "text",
+            "label": "Corners",
+            "inputmode": "numeric",
+            "accept": [
+              "5",
+              "five"
+            ]
+          },
+          "hints": [
+            "Touch each corner with your eyes and count."
+          ],
+          "explain": "Each black shape is a pentagon: 5 corners. The ball has 12 of them."
         },
         "older": {
-          "think": "Can you prove your answer without turning the ball? Look at how many hexagons touch each pentagon.",
-          "explain": "12 pentagons + 20 hexagons = 32 panels. Euler's formula for solids (corners − edges + faces = 2) proves that any ball made only of hexagons and pentagons, with three panels meeting at each corner, needs exactly 12 pentagons. The same shape appears in the 'buckyball' carbon molecule."
+          "challenge": "The 1970 ball has white hexagons and black pentagons. How many panels in total? Work it out without turning it.",
+          "task": {
+            "type": "text",
+            "label": "Panels in total",
+            "inputmode": "numeric",
+            "accept": [
+              "32",
+              "thirty-two",
+              "thirty two"
+            ]
+          },
+          "hints": [
+            "Count the black ones first. The back mirrors the front.",
+            "Each pentagon touches 5 hexagons. Each hexagon touches 3 pentagons."
+          ],
+          "explain": "12 pentagons × 5 = 60 contacts. 60 ÷ 3 = 20 hexagons. 12 + 20 = 32 panels."
         }
       }
     },
     {
-      "id": "x4",
+      "id": "x3",
       "title": "Ball timeline",
       "zone": "Put in order",
-      "challenge": "Put these four balls in order, oldest first. You won't find the years on the cards, so use clues on the balls themselves: the material, how the panels are joined, and the technology inside.",
-      "think": "Which features are older technology? What problem might each change have solved?",
+      "challenge": "Put the balls in order, oldest first.",
       "task": {
         "type": "order",
         "items": [
-          "Brown leather ball with laces",
-          "Black-and-white ball with 32 stitched panels",
-          "Ball with 14 panels glued and heat-bonded, not stitched",
-          "Ball with a motion sensor inside that tracks every touch"
+          "Leather ball with laces",
+          "Black-and-white ball, stitched",
+          "Ball with glued panels",
+          "Ball with a sensor inside"
         ]
       },
       "hints": [
-        "Laces were needed to close the leather around an air bladder inside.",
-        "Gluing panels together needs modern materials and machines. Stitching came first.",
-        "A sensor that sends data during a match needs very recent technology."
+        "Laces came first. Sensors came last."
       ],
-      "explain": "Laced leather (early 1900s) → 32 stitched panels (1970) → 14 heat-bonded panels (2006) → a connected ball with a sensor (2022). Each change solved a problem: heavy wet leather, visibility on TV, roundness, and helping referees.",
-      "note": "Which change to the ball do you think was the biggest improvement? Why?",
+      "explain": "Laces (1930s) → stitched (1970) → glued (2006) → sensor (2022).",
       "variants": {
         "younger": {
           "task": {
             "type": "order",
             "items": [
-              "Brown leather ball with laces",
-              "Black-and-white ball with 32 stitched panels",
-              "Ball with a motion sensor inside that tracks every touch"
+              "Leather ball with laces",
+              "Black-and-white ball",
+              "Ball with a chip inside"
             ]
-          }
+          },
+          "explain": "Laces first, black and white later, a chip inside today."
+        },
+        "older": {
+          "challenge": "Put the balls in order, oldest first. Use the materials and how the panels are joined.",
+          "task": {
+            "type": "order",
+            "items": [
+              "Leather ball with laces",
+              "32 stitched panels, black and white",
+              "14 glued panels",
+              "8 very smooth panels",
+              "Motion sensor inside"
+            ]
+          },
+          "hints": [
+            "Gluing needs modern machines.",
+            "Fewer panels came later."
+          ],
+          "explain": "1930s laces → 1970 stitched → 2006 glued → 2010 eight panels → 2022 sensor."
         }
       }
     },
     {
-      "id": "x5",
-      "title": "How heavy is a ball?",
-      "zone": "Estimate a number",
-      "challenge": "Look at the match balls on display, but don't touch! Estimate how heavy a modern match ball is.",
-      "think": "What do you know the weight of? A phone? A bottle of water? Compare.",
+      "id": "x4",
+      "title": "How heavy?",
+      "zone": "Estimate",
+      "challenge": "Look, don't touch! Guess the weight of a match ball.",
       "task": {
         "type": "estimate",
-        "label": "Weight of a match ball",
         "unit": "g",
         "min": 50,
         "max": 1500,
         "step": 10,
         "start": 800,
         "answer": 430,
-        "tolerance": 40
+        "tolerance": 50
       },
+      "hints": [
+        "A 0.5 L bottle of water weighs 500 g."
+      ],
+      "explain": "The rules say 410–450 g.",
       "variants": {
         "younger": {
+          "challenge": "Guess how heavy a football is.",
           "task": {
             "type": "estimate",
-            "label": "Weight of a match ball",
             "unit": "g",
             "min": 50,
             "max": 1500,
-            "step": 10,
+            "step": 50,
             "start": 800,
             "answer": 430,
-            "tolerance": 80
-          }
+            "tolerance": 150
+          },
+          "hints": [
+            "A small bottle of water weighs 500 g. A ball is a bit lighter."
+          ]
+        },
+        "older": {
+          "challenge": "Estimate a match ball's weight to within 20 g.",
+          "task": {
+            "type": "estimate",
+            "unit": "g",
+            "min": 50,
+            "max": 1500,
+            "step": 5,
+            "start": 800,
+            "answer": 430,
+            "tolerance": 20
+          },
+          "explain": "The rules say 410–450 g at kick-off. Old leather balls got much heavier in the rain."
         }
-      },
-      "hints": [
-        "A 500 ml bottle of water weighs 500 g.",
-        "A match ball is a little lighter than a 500 ml bottle of water."
-      ],
-      "explain": "The Laws of the Game say a ball must weigh 410–450 g at the start of a match. Old leather balls soaked up rain and could get much heavier during a match, which made heading them painful.",
-      "note": "What did you compare the ball with to make your estimate?"
+      }
     },
     {
-      "id": "x6",
+      "id": "x5",
       "title": "You are the referee",
-      "zone": "Decisions in a story",
-      "challenge": "You are refereeing a World Cup match. Make the decisions. Some paths lead to a dead end, so think before you choose.",
+      "zone": "Story decisions",
+      "challenge": "Make the calls. Wrong turns lead to a dead end.",
       "task": {
         "type": "story",
         "start": "start",
         "nodes": {
           "start": {
-            "text": "78th minute, 1–1. A striker goes down in the penalty area after contact with a defender. You were 30 metres away and didn't see it clearly. The crowd is screaming for a penalty.",
+            "text": "A striker falls in the box. You didn't see it clearly. The crowd screams \"Penalty!\"",
             "choices": [
               {
-                "text": "Point to the penalty spot. The whole crowd saw it.",
+                "text": "Give a penalty",
                 "next": "crowd"
               },
               {
-                "text": "Let play continue and wait to hear from the video referee (VAR).",
+                "text": "Play on and wait for VAR",
                 "next": "wait"
-              },
-              {
-                "text": "Ask the players what happened.",
-                "next": "ask"
               }
             ]
           },
           "crowd": {
             "end": "retry",
-            "text": "The replays show the striker tripped over the defender's heel. The VAR asks you to review, and you have to cancel your penalty in front of 60,000 people.\n\nNoise isn't evidence."
-          },
-          "ask": {
-            "end": "retry",
-            "text": "Both teams shout completely different stories at you. Players want to win, so they aren't neutral witnesses."
+            "text": "The replay shows no foul. Noise isn't evidence."
           },
           "wait": {
-            "text": "Twenty seconds later, your earpiece crackles: 'Possible penalty. I recommend an on-field review.' What do you do?",
+            "text": "VAR: \"Possible penalty. Please review.\"",
             "choices": [
               {
-                "text": "Go to the pitch-side screen and look at the replays yourself.",
-                "next": "monitor"
+                "text": "Watch the replay yourself",
+                "next": "win"
               },
               {
-                "text": "Trust the VAR and give the penalty without looking.",
+                "text": "Trust VAR without looking",
                 "next": "trust"
               }
             ]
           },
           "trust": {
             "end": "retry",
-            "text": "For a decision like this, the VAR only recommends. The referee makes the final decision, and must look at the evidence first."
-          },
-          "monitor": {
-            "text": "The screen shows three camera angles.\n\nAngle 1, from far away: there is contact, but it's unclear.\nAngle 2, a close-up from the side: the defender's leg stays still, and the striker's foot catches the defender's heel.\nAngle 3, from behind: it looks as if the defender sticks out a leg.\n\nWhich evidence do you trust?",
-            "choices": [
-              {
-                "text": "Angle 3. It looks the most dramatic.",
-                "next": "drama"
-              },
-              {
-                "text": "Angle 2. It shows most clearly what happened.",
-                "next": "win"
-              },
-              {
-                "text": "Count them: two angles look like a foul, so it's a foul.",
-                "next": "vote"
-              }
-            ]
-          },
-          "drama": {
-            "end": "retry",
-            "text": "Dramatic isn't the same as clear. From behind, you can't see who moved into whom."
-          },
-          "vote": {
-            "end": "retry",
-            "text": "Evidence isn't a vote. One clear camera angle beats two unclear ones."
+            "text": "VAR only advises. The referee must look and decide."
           },
           "win": {
             "end": "win",
-            "text": "No penalty. The defender didn't move towards the striker. You used the clearest evidence and you made the decision yourself. That's how VAR is meant to work."
+            "text": "No foul: the striker tripped. You checked the evidence and decided yourself."
           }
         }
       },
-      "hints": [
-        "Which choice lets you collect more evidence before deciding?",
-        "Clear evidence beats loud evidence."
-      ],
-      "explain": "VAR doesn't make decisions: it helps the referee find clear evidence. Thinking like this, gathering evidence before deciding and weighing its quality, is useful far beyond football.",
-      "note": "Which wrong path tempted your team the most, and why?"
+      "explain": "VAR helps the referee find evidence. The referee still decides.",
+      "variants": {
+        "younger": {
+          "task": {
+            "type": "story",
+            "start": "start",
+            "nodes": {
+              "start": {
+                "text": "A player falls. The crowd shouts \"Penalty!\" What do you do?",
+                "choices": [
+                  {
+                    "text": "Give a penalty because the crowd says so",
+                    "next": "crowd"
+                  },
+                  {
+                    "text": "Check the video first",
+                    "next": "win"
+                  }
+                ]
+              },
+              "crowd": {
+                "end": "retry",
+                "text": "The crowd isn't always right. Check first!"
+              },
+              "win": {
+                "end": "win",
+                "text": "Good call! The video shows no foul."
+              }
+            }
+          }
+        },
+        "older": {
+          "task": {
+            "type": "story",
+            "start": "start",
+            "nodes": {
+              "start": {
+                "text": "78th minute, 1–1. A striker falls in the box. You were 30 m away. The crowd screams \"Penalty!\"",
+                "choices": [
+                  {
+                    "text": "Give a penalty: everyone saw it",
+                    "next": "crowd"
+                  },
+                  {
+                    "text": "Ask the players",
+                    "next": "ask"
+                  },
+                  {
+                    "text": "Play on and wait for VAR",
+                    "next": "wait"
+                  }
+                ]
+              },
+              "crowd": {
+                "end": "retry",
+                "text": "The replay shows no foul. Noise isn't evidence."
+              },
+              "ask": {
+                "end": "retry",
+                "text": "Both teams tell different stories. Players aren't neutral."
+              },
+              "wait": {
+                "text": "VAR: \"Possible penalty. Please review.\"",
+                "choices": [
+                  {
+                    "text": "Watch the replays yourself",
+                    "next": "monitor"
+                  },
+                  {
+                    "text": "Trust VAR without looking",
+                    "next": "trust"
+                  }
+                ]
+              },
+              "trust": {
+                "end": "retry",
+                "text": "VAR only advises. The referee must look and decide."
+              },
+              "monitor": {
+                "text": "Angle 1: far away, unclear. Angle 2: side close-up, the defender's leg stays still. Angle 3: from behind, it looks like a trip.",
+                "choices": [
+                  {
+                    "text": "Angle 3: most dramatic",
+                    "next": "drama"
+                  },
+                  {
+                    "text": "Angle 2: clearest view",
+                    "next": "win"
+                  },
+                  {
+                    "text": "2 of 3 look like a foul",
+                    "next": "vote"
+                  }
+                ]
+              },
+              "drama": {
+                "end": "retry",
+                "text": "Dramatic isn't clear. From behind you can't see who moved."
+              },
+              "vote": {
+                "end": "retry",
+                "text": "Evidence isn't a vote. One clear angle beats two unclear ones."
+              },
+              "win": {
+                "end": "win",
+                "text": "No penalty. You used the clearest evidence and decided yourself."
+              }
+            }
+          }
+        }
+      }
     },
     {
-      "id": "x7",
-      "title": "Check the display",
+      "id": "x6",
+      "title": "Spot the mistakes",
       "zone": "Spot the difference",
-      "_staffNote": "Sample images. Replace with a real photo of one of your displays (top) and an edited copy with 5 changes (bottom), then update the spot coordinates.",
-      "challenge": "Exhibition designers always check a new display against the plan. The plan is at the top. The display that was built is below it, and 5 things are wrong.\n\nTap each mistake on the bottom picture.",
-      "think": "Split the picture into parts. Each team member checks one part.",
+      "challenge": "Top: the plan. Bottom: what was built. Tap 4 mistakes.",
       "task": {
         "type": "spot",
         "images": [
@@ -293,43 +416,97 @@
         ],
         "labels": [
           "The plan",
-          "What was built: tap the mistakes"
+          "Tap the mistakes"
         ],
+        "need": 4,
         "spots": [
           {
             "x": 42.5,
             "y": 12.7,
-            "r": 7,
-            "label": "The collar is yellow instead of white"
+            "label": "Collar is yellow, not white",
+            "r": 7.0
           },
           {
             "x": 20.3,
             "y": 31,
-            "r": 7,
-            "label": "The stripe on the left sleeve is missing"
+            "label": "Sleeve stripe is missing",
+            "r": 7.0
           },
           {
             "x": 51.3,
             "y": 22.7,
-            "r": 6,
-            "label": "The star above the badge is missing"
+            "label": "Star above the badge is missing",
+            "r": 7.0
           },
           {
             "x": 42.5,
             "y": 60,
-            "r": 10,
-            "label": "The number is 16 instead of 10"
+            "label": "Number is 16, not 10",
+            "r": 10.0
           },
           {
             "x": 88.2,
             "y": 70.9,
-            "r": 6,
-            "label": "The ball is missing a black panel"
+            "label": "Ball is missing a black panel",
+            "r": 7.0
           }
         ]
       },
+      "hints": [
+        "Look at the collar and sleeves.",
+        "Count the ball's panels."
+      ],
+      "explain": "Checking work against a plan is what designers do every day.",
       "variants": {
         "younger": {
+          "challenge": "Find 3 differences between the two pictures. Tap them on the bottom one.",
+          "task": {
+            "type": "spot",
+            "images": [
+              "media/kit-a.svg",
+              "media/kit-b.svg"
+            ],
+            "labels": [
+              "Picture 1",
+              "Tap the differences"
+            ],
+            "need": 3,
+            "spots": [
+              {
+                "x": 42.5,
+                "y": 12.7,
+                "label": "Collar is yellow, not white",
+                "r": 9.0
+              },
+              {
+                "x": 20.3,
+                "y": 31,
+                "label": "Sleeve stripe is missing",
+                "r": 9.0
+              },
+              {
+                "x": 51.3,
+                "y": 22.7,
+                "label": "Star above the badge is missing",
+                "r": 9.0
+              },
+              {
+                "x": 42.5,
+                "y": 60,
+                "label": "Number is 16, not 10",
+                "r": 10.0
+              },
+              {
+                "x": 88.2,
+                "y": 70.9,
+                "label": "Ball is missing a black panel",
+                "r": 9.0
+              }
+            ]
+          }
+        },
+        "older": {
+          "challenge": "Top: the plan. Bottom: what was built. Find all 5 mistakes. Wrong taps cost points.",
           "task": {
             "type": "spot",
             "images": [
@@ -338,314 +515,455 @@
             ],
             "labels": [
               "The plan",
-              "What was built: find 3 mistakes"
+              "Tap all 5 mistakes"
             ],
-            "need": 3,
+            "need": 5,
             "spots": [
               {
                 "x": 42.5,
                 "y": 12.7,
-                "r": 8,
-                "label": "The collar is yellow instead of white"
+                "label": "Collar is yellow, not white",
+                "r": 5.0
               },
               {
                 "x": 20.3,
                 "y": 31,
-                "r": 8,
-                "label": "The stripe on the left sleeve is missing"
+                "label": "Sleeve stripe is missing",
+                "r": 5.0
               },
               {
                 "x": 51.3,
                 "y": 22.7,
-                "r": 7,
-                "label": "The star above the badge is missing"
+                "label": "Star above the badge is missing",
+                "r": 5.0
               },
               {
                 "x": 42.5,
                 "y": 60,
-                "r": 11,
-                "label": "The number is 16 instead of 10"
+                "label": "Number is 16, not 10",
+                "r": 10.0
               },
               {
                 "x": 88.2,
                 "y": 70.9,
-                "r": 7,
-                "label": "The ball is missing a black panel"
+                "label": "Ball is missing a black panel",
+                "r": 5.0
               }
             ]
           }
         }
-      },
-      "hints": [
-        "Look at the edges of the shirt: collar and sleeves.",
-        "Count the panels on the ball."
-      ],
-      "explain": "Checking work against a plan is a key skill for designers, engineers and museum teams. Splitting the picture up and checking it piece by piece is faster than scanning everything at once.",
-      "note": "What was your team's strategy for finding the mistakes?"
+      }
     },
     {
-      "id": "x8",
+      "id": "x7",
       "title": "Who am I?",
-      "zone": "Find and scan an object",
-      "_staffNote": "Place the QR label for object T22 (from the #teacher page) next to the connected ball.",
-      "challenge": "Listen to the clue. Find the object it describes and scan the QR code on its label.",
+      "zone": "Audio clue, find and scan",
+      "challenge": "Listen to the clue. Find the object. Scan its QR code.",
       "media": {
         "type": "audio",
         "lang": "en-GB",
-        "title": "Mystery object",
-        "tts": "I look like an ordinary match ball, but I have a secret. Deep inside me sits a tiny sensor, held in the middle by a suspension system. Every time a player touches me, I tell the video referees. Find me and scan my code."
+        "title": "Clue",
+        "tts": "I look like a normal match ball. But inside me, a tiny sensor tells the video referees about every touch. Find me!"
       },
       "task": {
         "type": "scan",
         "object": "T22"
       },
       "hints": [
-        "Look at the newest balls in the collection.",
-        "It's in the case with the most recent balls. The QR code is on its label."
+        "Look at the newest balls."
       ],
-      "explain": "Connected balls help video assistant referees see exactly when a ball was kicked, which matters for offside, and whether it touched a hand."
+      "explain": "The sensor shows the exact moment of a kick. That helps with offside.",
+      "variants": {
+        "younger": {
+          "media": {
+            "type": "audio",
+            "lang": "en-GB",
+            "title": "Clue",
+            "tts": "I look like a normal ball. But inside me there is a tiny computer. Find me!"
+          }
+        },
+        "older": {
+          "media": {
+            "type": "audio",
+            "lang": "en-GB",
+            "title": "Clue",
+            "tts": "I am round, I am white, and I report to the referees 500 times a second. Find me and scan my code."
+          }
+        }
+      }
     },
     {
-      "id": "x9",
-      "title": "Detail detective",
-      "zone": "Photo as the answer",
-      "_staffNote": "Sample images. Replace 'media.src' with a close-up photo of a real object and 'reveal.image' with a photo of the whole object.",
-      "challenge": "This is a close-up of an object in the museum. Find the whole object and take a photo of it.",
-      "media": {
-        "type": "image",
-        "src": "media/kit-a.svg",
-        "alt": "Close-up of an object",
-        "zoom": {
-          "x": 51,
-          "y": 26,
-          "scale": 4
-        },
-        "caption": "Close-up: what is this part of?"
-      },
+      "id": "x8",
+      "title": "Scout's pick",
+      "zone": "Photo",
+      "challenge": "Find the object that says the most about design. Get a photo of you next to it.",
       "task": {
         "type": "photo",
         "checklist": [
-          "The whole object is in the photo"
+          "You are in the photo",
+          "No other visitors in the photo"
         ],
-        "label": "Which details helped you find it?",
-        "minWords": 5,
-        "reveal": {
-          "image": "media/kit-a.svg",
-          "alt": "Red match shirt with the number 10",
-          "text": "It's the badge and star on a red match shirt with the number 10.",
-          "retry": "Look for a red object with a yellow badge."
-        }
-      },
-      "hints": [
-        "What colour is the background? It's part of the object itself.",
-        "It's something a player would wear."
-      ],
-      "explain": "Conservators and curators often examine objects in close-up: details like stitching, labels and repairs show how an object was made and used."
-    },
-    {
-      "id": "x10",
-      "title": "Collector's bingo",
-      "zone": "Photo bingo",
-      "challenge": "Curators collect objects that tell different kinds of stories. Find objects that fit these descriptions and photograph them (no flash, please). You need 4 out of 6.",
-      "task": {
-        "type": "photohunt",
-        "need": 4,
-        "items": [
-          "Something older than your grandparents",
-          "Something made of leather",
-          "Something that has been repaired or mended",
-          "Something signed by a player",
-          "Something from another continent",
-          "Something made by fans"
-        ],
-        "checklist": [
-          "No other visitors' faces are in the photos"
-        ],
-        "label": "Which photo surprised you most, and why?",
-        "minWords": 8
+        "label": "Why this object?",
+        "minWords": 4
       },
       "variants": {
         "younger": {
           "task": {
-            "type": "photohunt",
-            "need": 3,
-            "items": [
-              "Something older than your grandparents",
-              "Something made of leather",
-              "Something signed by a player",
-              "Something made by fans"
-            ],
+            "type": "photo",
             "checklist": [
-              "No other visitors' faces are in the photos"
+              "You are in the photo",
+              "No other visitors in the photo"
             ],
-            "label": "Which photo do you like best, and why?",
-            "minWords": 5
+            "label": "Why this one?",
+            "minWords": 2
+          }
+        },
+        "older": {
+          "task": {
+            "type": "photo",
+            "checklist": [
+              "You are in the photo",
+              "No other visitors in the photo"
+            ],
+            "label": "Point to one design detail that proves your choice",
+            "minWords": 10
           }
         }
+      }
+    },
+    {
+      "id": "x9",
+      "title": "Collector's bingo",
+      "zone": "Photo bingo",
+      "challenge": "Photograph objects that fit. You need 3.",
+      "task": {
+        "type": "photohunt",
+        "need": 3,
+        "items": [
+          "Older than your grandparents",
+          "Made of leather",
+          "Repaired or mended",
+          "Signed by a player",
+          "Made by fans"
+        ],
+        "checklist": [
+          "No other visitors in the photo"
+        ]
       },
-      "hints": [
-        "Labels often say what an object is made of and where it comes from.",
-        "Look closely for stitches, patches or tape: those are repairs."
-      ],
-      "explain": "Museums collect objects for many reasons: age, material, a famous owner, or because they show how ordinary fans lived. A good collection tells many different stories."
+      "explain": "Museums collect for many reasons: age, material, a famous owner, or fans' stories.",
+      "variants": {
+        "younger": {
+          "challenge": "Photograph objects that fit. You need 2.",
+          "task": {
+            "type": "photohunt",
+            "need": 2,
+            "items": [
+              "Something very old",
+              "Something made of leather",
+              "Something with a name on it",
+              "Something red"
+            ],
+            "checklist": [
+              "No other visitors in the photo"
+            ]
+          }
+        },
+        "older": {
+          "challenge": "Photograph objects that fit. You need 4.",
+          "task": {
+            "type": "photohunt",
+            "need": 4,
+            "items": [
+              "Older than your grandparents",
+              "Made of leather",
+              "Repaired or mended",
+              "Signed by a player",
+              "From another continent",
+              "Made by fans"
+            ],
+            "checklist": [
+              "No other visitors in the photo"
+            ],
+            "label": "Which photo surprised you, and why?",
+            "minWords": 8
+          }
+        }
+      }
+    },
+    {
+      "id": "x10",
+      "title": "Distance test",
+      "zone": "Mini game",
+      "challenge": "Walk backwards from a shirt until you can't read its number. Count your steps. Try 2 shirts.",
+      "task": {
+        "type": "physical",
+        "record": [
+          "Shirt 1: steps",
+          "Shirt 2: steps"
+        ],
+        "checklist": [
+          "Everyone took part"
+        ],
+        "label": "Which number was easier to read? Why?",
+        "minWords": 5
+      },
+      "explain": "Strong contrast and thick numbers read from further away.",
+      "variants": {
+        "younger": {
+          "task": {
+            "type": "physical",
+            "record": [
+              "Shirt 1: steps",
+              "Shirt 2: steps"
+            ],
+            "checklist": [
+              "Everyone took part"
+            ],
+            "label": "Which shirt won?",
+            "minWords": 1
+          }
+        },
+        "older": {
+          "challenge": "Predict which shirt's number reads from further away. Then test it: walk backwards and count your steps.",
+          "task": {
+            "type": "physical",
+            "record": [
+              "Our prediction (shirt 1 or 2)",
+              "Shirt 1: steps",
+              "Shirt 2: steps"
+            ],
+            "checklist": [
+              "Everyone took part",
+              "Normal steps, not giant ones"
+            ],
+            "label": "Was your prediction right? Explain with contrast.",
+            "minWords": 12
+          }
+        }
+      }
     },
     {
       "id": "x11",
-      "title": "Human goal-line cameras",
-      "zone": "Mini game outside the app",
-      "challenge": "Mini game: find a straight line on the floor, like the edge of a tile. That's your goal line.\n\nOne player places a ball (or a scrunched-up piece of paper) on or near the line. Everyone else is a camera: one in front, one at the side, one looking straight down from above. On 3, every camera calls “Goal!” or “No goal!”. Then check from above.\n\nPlay 5 rounds, moving the ball a little each time and swapping positions.",
-      "task": {
-        "type": "physical",
-        "counter": "Rounds where our cameras disagreed",
-        "record": [
-          "Which camera position was right most often?"
-        ],
-        "checklist": [
-          "We played 5 rounds",
-          "Everyone was a camera at least once"
-        ],
-        "label": "Why do real goal-line systems use several cameras instead of one?",
-        "minWords": 10
-      },
-      "hints": [
-        "Put the ball so that it only just touches the line. Those are the hard cases."
-      ],
-      "explain": "A single camera can be fooled by its angle, just like your human cameras. Real systems combine several high-speed cameras around the goal, so that at least one always has a clear view of the line.",
-      "note": "Which camera position was the most reliable, and why?"
-    },
-    {
-      "id": "x12",
       "title": "Faster than a referee?",
       "zone": "Reaction game",
-      "challenge": "Reaction game: tap as soon as the screen turns green. Pass the phone so every team member gets a turn.\n\nThe sensor in the connected ball measures 500 times per second. How do humans compare?",
+      "challenge": "Tap when it turns green. Pass the phone around.",
       "task": {
         "type": "reaction",
         "rounds": 6
       },
-      "hints": [
-        "Don't guess: wait for green, or it counts as a false start."
-      ],
-      "explain": "Most people react in about 0.2 to 0.3 seconds (200–300 ms). In that time, a hard shot travels 6 to 9 metres. The ball's sensor measures every 2 ms. That's why referees need technology for split-second decisions.",
-      "note": "How did your reaction times compare with the ball sensor?"
+      "explain": "People react in about 0.25 seconds. The ball sensor measures every 0.002 seconds.",
+      "variants": {
+        "younger": {
+          "task": {
+            "type": "reaction",
+            "rounds": 4
+          }
+        },
+        "older": {
+          "challenge": "Tap when it turns green. Pass the phone around. How far does a 100 km/h shot fly during your reaction time?",
+          "task": {
+            "type": "reaction",
+            "rounds": 8
+          },
+          "explain": "At 100 km/h (28 m/s), a shot flies about 7 m in 0.25 seconds. The sensor measures every 2 ms."
+        }
+      }
     },
     {
-      "id": "x13",
+      "id": "x12",
       "title": "Design your kit",
       "zone": "Design studio",
-      "challenge": "Use your rules from Kit clash to design a home kit for your school team. Watch the two meters: they tell you whether your number can be read from the stands and whether the kit stands out against the grass.",
+      "challenge": "Design a kit for your school. Watch the two meters!",
       "task": {
         "type": "design",
         "template": "kit",
         "checklist": [
-          "We used at least two of our rules",
-          "Both meters show green or yellow",
-          "Everyone in the team chose at least one thing"
+          "Both meters are green or yellow"
         ],
-        "label": "Which of your rules did you use, and where?",
-        "minWords": 8
+        "label": "Which rule did you use?",
+        "minWords": 4
       },
-      "hints": [
-        "Strong contrast means light against dark. Try a dark number on a light shirt, or the other way round.",
-        "Green kits are hard to see on grass. So are some greys."
-      ],
-      "explain": "Professional kit designers use the same contrast checks. Referees also check before every match that both teams and both goalkeepers can be told apart, even by viewers with colour blindness.",
-      "note": null
+      "explain": "Pro designers run the same contrast checks.",
+      "variants": {
+        "younger": {
+          "challenge": "Design a kit for your school team!",
+          "task": {
+            "type": "design",
+            "template": "kit",
+            "checklist": [
+              "We chose the colours together"
+            ],
+            "label": "Give your kit a name",
+            "minWords": 1
+          }
+        },
+        "older": {
+          "challenge": "Design a kit for your school. Both meters must be green.",
+          "task": {
+            "type": "design",
+            "template": "kit",
+            "checklist": [
+              "Both meters are green",
+              "We used our rules from Kit clash"
+            ],
+            "label": "Explain 2 design decisions",
+            "minWords": 12
+          }
+        }
+      }
     },
     {
-      "id": "x14",
+      "id": "x13",
       "title": "Invent it",
-      "zone": "Free sketch",
-      "challenge": "Sketch a gadget or system that solves a problem in football. It can be for players, referees, fans or the pitch itself. Label how it works.",
+      "zone": "Sketch",
+      "challenge": "Sketch a gadget that fixes a football problem.",
       "task": {
         "type": "draw",
         "checklist": [
-          "Our sketch shows what problem it solves",
-          "We labelled at least two parts",
-          "Everyone in the team added something"
+          "We labelled 2 parts"
         ],
-        "label": "Name your invention and say in one sentence what it does",
-        "minWords": 8
+        "label": "Its name, and what it does",
+        "minWords": 6
       },
-      "hints": [
-        "Think back to the debate. Is there a problem that annoyed your team?"
-      ],
-      "explain": "Inventors start with a problem, not a gadget. You just did the first step of the engineering design process.",
-      "note": null
+      "explain": "Inventors start with a problem, not a gadget.",
+      "variants": {
+        "younger": {
+          "challenge": "Draw a gadget that makes football more fun!",
+          "task": {
+            "type": "draw",
+            "checklist": [
+              "Everyone drew something"
+            ],
+            "label": "What does it do?",
+            "minWords": 3
+          }
+        },
+        "older": {
+          "challenge": "Sketch a gadget that fixes a football problem. Name one risk.",
+          "task": {
+            "type": "draw",
+            "checklist": [
+              "We labelled 3 parts",
+              "We named a risk"
+            ],
+            "label": "Name, how it works, one risk",
+            "minWords": 12
+          }
+        }
+      }
     },
     {
-      "id": "x15",
+      "id": "x14",
       "title": "Kit clash",
       "zone": "Team huddle",
-      "challenge": "Go to the shirts and kits. Each team member picks a different kit. Stand back a few metres and compare them.\n\nTalk it through: what makes a kit easy to recognise from far away, for players, referees and people watching on TV?",
+      "challenge": "Go to the kits. Step back and compare.",
       "task": {
         "type": "huddle",
-        "minSeconds": 90,
+        "minSeconds": 60,
         "prompts": [
-          "Which kit is easiest to spot from far away? Why?",
-          "Which one would clash with the grass, or with another team?",
-          "Do numbers, names and logos help or get in the way?"
+          "Which kit is easiest to see from far away?",
+          "What makes it stand out?"
         ],
-        "label": "Agree on 3 design rules for a good football kit",
-        "minWords": 15
+        "label": "2 rules for a good kit",
+        "minWords": 8
       },
-      "hints": [
-        "Try squinting. Which kits still stand out?",
-        "Think about contrast: light against dark, and colours that are far apart."
-      ],
-      "explain": "Kit designers balance tradition, sponsors and fashion, but contrast always comes first. Referees check before every match that both teams and the goalkeepers can be told apart.",
-      "note": null,
+      "explain": "Contrast comes first. Referees check that both teams look different.",
       "variants": {
         "younger": {
           "task": {
             "type": "huddle",
-            "minSeconds": 60,
+            "minSeconds": 45,
             "prompts": [
-              "Which kit is easiest to spot from far away? Why?",
-              "Which one would clash with the grass, or with another team?",
-              "Do numbers, names and logos help or get in the way?"
+              "Which kit can you see best from far away?"
             ],
-            "label": "Agree on 3 design rules for a good football kit",
-            "minWords": 10
+            "label": "1 rule for a good kit",
+            "minWords": 4
+          }
+        },
+        "older": {
+          "task": {
+            "type": "huddle",
+            "minSeconds": 90,
+            "prompts": [
+              "Which kit is easiest to see from far away?",
+              "What makes it stand out?",
+              "How do sponsors and tradition get in the way?"
+            ],
+            "label": "3 rules and 1 trade-off",
+            "minWords": 15
+          }
+        }
+      }
+    },
+    {
+      "id": "x15",
+      "title": "Condition check",
+      "zone": "Write",
+      "challenge": "Look closely at one object, like a conservator.",
+      "task": {
+        "type": "write",
+        "label": "One thing in good shape, one sign of wear",
+        "minWords": 8
+      },
+      "variants": {
+        "younger": {
+          "task": {
+            "type": "write",
+            "label": "Is it old or new? How can you tell?",
+            "minWords": 3
+          }
+        },
+        "older": {
+          "task": {
+            "type": "write",
+            "checklist": [
+              "I looked from 2 sides"
+            ],
+            "label": "Condition report: good, worn, and one future risk",
+            "minWords": 15
           }
         }
       }
     }
   ],
-  "missionEvery": 5,
   "missions": [
-    {
-      "id": "dm1",
-      "role": "Scout",
-      "title": "Scout's pick",
-      "zone": "Wherever you are",
-      "challenge": "You're the Scout. In 3 minutes, find the object in the museum that you think says the most about design. Stand next to it while a teammate takes your photo.",
-      "task": {
-        "type": "photo",
-        "checklist": [
-          "You are in the photo, next to the object",
-          "No other visitors' faces are in the photo"
-        ],
-        "label": "Why this object? Point to one design detail you can see.",
-        "minWords": 8
-      },
-      "explain": "Choosing and defending one object is what curators do every day."
-    },
     {
       "id": "dm3",
       "role": "Captain",
       "title": "Captain's call",
-      "zone": "Wherever you are",
-      "challenge": "You're the Captain. Ask each teammate which design you've seen so far is the best, and why. Listen to everyone without interrupting. Then make the final decision and explain it to the team.",
+      "zone": "Anywhere",
+      "challenge": "Ask everyone: which design was best so far? Then you decide.",
       "task": {
         "type": "write",
         "checklist": [
-          "I asked every teammate",
-          "I explained my decision to the team"
+          "I asked everyone"
         ],
-        "label": "The best design so far, and the Captain's reason",
-        "minWords": 12
+        "label": "Our best design, and why",
+        "minWords": 6
       },
-      "explain": "Good captains listen first and decide second."
+      "variants": {
+        "younger": {
+          "task": {
+            "type": "write",
+            "checklist": [
+              "I asked everyone"
+            ],
+            "label": "Our favourite design",
+            "minWords": 2
+          }
+        },
+        "older": {
+          "task": {
+            "type": "write",
+            "checklist": [
+              "I asked everyone",
+              "I explained my decision"
+            ],
+            "label": "The best design, and the strongest argument you heard",
+            "minWords": 12
+          }
+        }
+      }
     }
   ]
 }

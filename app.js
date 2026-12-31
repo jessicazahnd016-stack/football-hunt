@@ -9,63 +9,63 @@
 
   /* ---------- English app texts (other languages: lang/<code>.json) ---------- */
   const STR = {
-    appKicker: "{museum} · Student Hunt", heroTitle: "Solve the\nmuseum", heroText: "Pick your hunt. Each challenge unlocks the next, and only by working it out as a team.",
-    chooseHunt: "Choose a hunt", challengesCount: "{n} challenges", solvedOnPhone: "{n} solved on this phone", forStaff: "For teachers and museum staff",
+    appKicker: "{museum} · Student Hunt", heroTitle: "Solve the\nmuseum", heroText: "Pick a hunt. Solve each task to unlock the next one.",
+    chooseHunt: "Pick a hunt", challengesCount: "{n} tasks", solvedOnPhone: "{n} solved on this phone", forStaff: "For teachers and museum staff",
     language: "Language", notTranslated: "This hunt isn't translated yet, so some texts are shown in the original language.",
     back: "Back", score: "Score",
     howItWorks: "How it works",
-    how1: "Each challenge sends you to a part of the museum. Solve it to unlock the next one.",
-    how2: "Stuck? Hints are there, but each one costs {n} points. Talk it through first.",
-    how3: "Some challenges have no single right answer: you discuss, design, play or take photos.",
-    how4: "Every few challenges, one of you gets a personal mission that matches their role.",
+    how1: "Solve a task to unlock the next one.",
+    how2: "Stuck? Take a hint. It costs {n} points.",
+    how3: "Sometimes one of you gets a personal mission.",
+    how4: "At the end, show your class what you found.",
     how5: "At the end, you present to your class and save a PDF report.",
-    yourTeam: "Your team", teamName: "Team name", teamNamePh: "e.g. The Offside Detectives", playerNames: "First names (leave empty if you play alone)", playerN: "Player {n}",
-    ageGroup: "Age group", yourGroup: "Your group", groupN: "Group {n}", groupFromQR: "Set by your QR code.", groupAsk: "Ask your teacher.",
-    groupWhy: "Each group starts at a different exhibit, so you won't crowd each other.", rolesRotate: "Team roles: they rotate at every challenge", kickOff: "Kick off",
+    yourTeam: "Your team", teamName: "Team name", teamNamePh: "e.g. The Detectives", playerNames: "Your names (optional)", playerN: "Player {n}",
+    ageGroup: "Age group", yourGroup: "Your group", groupN: "Group {n}", groupFromQR: "From your QR code.", groupAsk: "Ask your teacher.",
+    groupWhy: "", rolesRotate: "Your roles change with every task", kickOff: "Start",
     role_Captain: "Captain", role_Scout: "Scout", role_Analyst: "Analyst", role_Reporter: "Reporter",
     job_Captain: "Reads the challenge aloud and keeps everyone together.", job_Scout: "Leads the search in the exhibition.",
     job_Analyst: "Checks the answer before the team submits it.", job_Reporter: "Writes down what the team learned.",
-    matchProgress: "Match progress", solved: "Solved", time: "Time", hints: "Hints", points: "Points", ofN: "of {n}",
-    locked: "Locked", lockedHint: "Solve the challenge before to unlock", finalWhistle: "Final whistle", goToChallenge: "Go to challenge {n}", challengeN: "Challenge {n}",
+    matchProgress: "All tasks", solved: "Solved", time: "Time", hints: "Hints", points: "Points", ofN: "of {n}",
+    locked: "Locked", lockedHint: "Solve the task before first", finalWhistle: "Finish", goToChallenge: "Go to task {n}", challengeN: "Task {n}",
     personalMission: "Personal mission", missionFor: "Mission for", yourMission: "Your mission", missionShort: "Mission", forName: "For {name}",
     rolesForChallenge: "Roles for this challenge", beforeAnswer: "Before you answer",
     staffUnlock: "Staff unlock", staffCode: "Staff code", unlockChallenge: "Unlock challenge", wrongStaffCode: "That code isn't right.",
-    hintN: "Hint {n}", needHint: "Need a hint? (−{n})", anotherHint: "Another hint (−{n})",
+    hintN: "Hint {n}", needHint: "Hint (−{n} points)", anotherHint: "Another hint (−{n} points)",
     type_choice: "Multiple choice", type_text: "Find the answer", type_order: "Put in order", type_estimate: "Estimate", type_story: "Your story", type_spot: "Spot the difference",
     type_scan: "Find and scan", type_photo: "Photo", type_photohunt: "Photo bingo", type_physical: "Mini game", type_design: "Design studio", type_draw: "Sketch",
     type_huddle: "Team huddle", type_write: "Write", type_reaction: "Reaction game",
-    teamCheck: "Team check before you submit", wordsCount: "{n} / {min} words", answers: "Answers", yourAnswer: "Your answer", checkAnswer: "Check answer",
-    orderLabel: "Oldest at the top · use the arrows", moveUp: "Move up", moveDown: "Move down", checkOrder: "Check order",
-    yourEstimate: "Your estimate", lower: "Lower", higher: "Higher", tooHighChip: "too high ↓", tooLowChip: "too low ↑", lockEstimate: "Lock in our estimate",
-    deadEnd: "Dead end", goBack: "Go back and choose again", decisionN: "Decision {n}",
-    original: "Original", tapDifferences: "Tap each difference", originalAlt: "Original picture", changedAlt: "Picture with differences", foundNofM: "Found {n} of {m}", missedTaps: "{n} missed taps",
-    stopCamera: "Stop the camera", scanQR: "Scan the object's QR code", typeCode: "No camera? Type the code printed under the QR code", check: "Check",
-    nOfMPhotos: "{n} of {m} photos", tapSquare: "Tap a square to take its photo", submitCollection: "Submit our collection",
+    teamCheck: "Before you send", wordsCount: "{n} / {min} words", answers: "Answers", yourAnswer: "Your answer", checkAnswer: "Check",
+    orderLabel: "Oldest at the top", moveUp: "Move up", moveDown: "Move down", checkOrder: "Check order",
+    yourEstimate: "Your estimate", lower: "Lower", higher: "Higher", tooHighChip: "too high ↓", tooLowChip: "too low ↑", lockEstimate: "Check",
+    deadEnd: "Dead end", goBack: "Go back and try again", decisionN: "Decision {n}",
+    original: "Original", tapDifferences: "Tap the differences", originalAlt: "Original picture", changedAlt: "Picture with differences", foundNofM: "Found {n} of {m}", missedTaps: "{n} missed taps",
+    stopCamera: "Stop the camera", scanQR: "Scan the QR code", typeCode: "Or type the code under the QR code", check: "Check",
+    nOfMPhotos: "{n} of {m} photos", tapSquare: "Tap a square to add a photo", submitCollection: "Send",
     teamCounter: "Team counter", targetN: "target {n}", minusOne: "Minus one", plusOne: "Add one",
-    miniClock: "Mini game clock", startWhenReady: "Start when everyone is ready.", staffConfirm: "Museum staff: enter the code to confirm", weDidIt: "We did it!",
-    huddleLabel: "Team huddle", huddleIdle: "Press start when everyone is together.", startClock: "Start the clock", submitAnswer: "Submit our answer",
-    huddleRunning: "Everyone speaks at least once. The Reporter writes down what you agree on.", huddleDone: "Time's up. Agree on your answer and submit it.",
+    miniClock: "Mini game clock", startWhenReady: "Start when everyone is ready.", staffConfirm: "Museum staff: enter the code to confirm", weDidIt: "Done!",
+    huddleLabel: "Team huddle", huddleIdle: "Start when you're all together.", startClock: "Start", submitAnswer: "Send",
+    huddleRunning: "Everyone speaks once. Then agree.", huddleDone: "Time's up. Write your answer.",
     gameRunning: "Go go go!", gameDone: "Time! How did it go?",
-    drawingArea: "Drawing area", colourN: "Colour {n}", thick: "Thick", undo: "Undo", clear: "Clear", submitDrawing: "Submit drawing",
+    drawingArea: "Drawing area", colourN: "Colour {n}", thick: "Thick", undo: "Undo", clear: "Clear", submitDrawing: "Send",
     pattern: "Pattern", pat_plain: "Plain", pat_stripes: "Stripes", pat_hoops: "Hoops", pat_halves: "Halves", pat_sash: "Sash", pat_chevron: "Chevron",
     part_c1: "Main colour", part_c2: "Pattern colour", part_sleeves: "Sleeves", part_collar: "Collar and badge", part_numColor: "Number and name",
-    number: "Number", nameOnFront: "Name on the front", submitDesign: "Submit our design", kitAlt: "Kit design",
+    number: "Number", nameOnFront: "Name on the front", submitDesign: "Send", kitAlt: "Kit design",
     meterNumber: "Number from the stands", meterPitch: "Kit against the grass", hardRead: "Hard to read", readable: "Readable", easyRead: "Easy to read",
     blends: "Blends in", visible: "Visible", standsOut: "Stands out", contrastN: "Contrast {n}:1",
     yourPhoto: "Your photo", lookingFor: "What we were looking for", sameObject: "Did you find the same object?", yesThat: "Yes, that's it", noKeepLooking: "No, keep looking",
-    noPhoto: "No photo yet", takePhoto: "Take a photo", retakePhoto: "Retake photo", checkPhoto: "Check our photo", submitPhoto: "Submit photo", submit: "Submit",
+    noPhoto: "No photo yet", takePhoto: "Take a photo", retakePhoto: "Retake photo", checkPhoto: "Check", submitPhoto: "Send", submit: "Send",
     rxStart: "Tap here to start", rxWait: "Wait for green…", rxGo: "TAP!", rxEarly: "Too early! Tap to try again.", rxNext: "{ms} ms. Tap for the next round.",
     rxRound: "Round {n} of {m}", rxAverage: "Average reaction time: {ms} ms (best {best} ms)", rxPass: "Pass the phone so everyone gets a turn.",
     unknownType: "Unknown task type: {type}",
-    unlocked: "Unlocked!", huntComplete: "Hunt complete!", unlockedByStaff: "Unlocked by staff.", storyEnded: "How your story ended", didYouKnow: "Did you know?",
-    notebook: "Reporter’s notebook", notebookPh: "This goes into your presentation and report.", nextChallenge: "Next challenge",
+    unlocked: "Well done!", huntComplete: "All done!", unlockedByStaff: "Unlocked by staff.", storyEnded: "How your story ended", didYouKnow: "Did you know?",
+    notebook: "Note for your presentation", notebookPh: "Optional", nextChallenge: "Next task",
     audioClip: "Audio clip", playClip: "Play clip", showTranscript: "Show transcript", hideTranscript: "Hide transcript",
     replayAlt: "Goal-line camera replay", play: "Play", replayPos: "Replay position", slow: "Slow", zoom: "Zoom", listen: "Listen",
-    nudge1: "Re-read the challenge. What exactly is it asking?", nudge2: "Go back to the exhibit. Is there a clue you haven't used yet?",
-    nudge3: "Ask each team member for their idea before trying again.", nudge4: "Try ruling out the answers that can't be right.",
-    notQuite: "Not quite. Keep investigating.", yellowCard: "Yellow card! Time for a new strategy.", hintMightHelp: "A hint might help now.",
-    orderPartial: "{n} of {m} are in the right place. Which clue tells you what came first?",
-    tooHigh: "Too high", tooLow: "Too low", tooHighText: "Too high.", tooLowText: "Too low.", close: "You're close!", compareKnown: "Compare it with something you know the size of.",
+    nudge1: "Read the task again.", nudge2: "Look at the object again.",
+    nudge3: "Ask your team.", nudge4: "Rule out the wrong answers.",
+    notQuite: "Not quite. Try again.", yellowCard: "Yellow card! Try a new idea.", hintMightHelp: "Try a hint.",
+    orderPartial: "{n} of {m} are right. Try again.",
+    tooHigh: "Too high", tooLow: "Too low", tooHighText: "Too high.", tooLowText: "Too low.", close: "Close!", compareKnown: "Compare with something you know.",
     goodEyes: "Good eyes!", toGo: "{n} to go.", thatsOne: "That's one.", foundAll: "Found all {n} differences",
     wrongObject: "Wrong object", otherObject: "That's “{title}”. Good find, but it isn't the object we're looking for. Check the clue again.",
     unknownCode: "We don't know that code. Check it on the label and try again.", foundObj: "Found: {title}",
@@ -80,13 +80,13 @@
     a_estimate: "Our estimate: {v}. The real answer: {a}.", a_decisions: "Our decisions: {list}",
     objectFound: "Object found!", challengeSolved: "Challenge solved: {title}", unknownObject: "Unknown object", unknownObjectText: "We couldn't find an object with the code {code}.",
     continueHunt: "Continue the hunt", backToHunt: "Back to the hunt", exploreHunts: "Explore the hunts", objectN: "Object {code}", object: "Object",
-    finalWhistleTitle: "Final whistle!", finishText: "You solved every challenge. Now get ready to teach your class what you found out.",
-    step1: "Step 1 · The big question", bigPh: "Discuss as a team first, then write your answer.", step2: "Step 2 · How you solved it",
-    hardestQ: "Which challenge was the hardest?", chooseOne: "Choose one", howCrack: "How did you finally crack it?", strategiesQ: "Which strategies helped you most? Pick up to 3.",
-    disagreeQ: "When you disagreed, how did your team decide?", step3: "Step 3 · Your takeaway", takeawayQ: "One sentence your class should remember:",
-    buildPres: "Build our presentation", presTip: "Tip: give each team member one slide to present. Aim for about 2 minutes in total.",
-    step4: "Step 4 · Your report", reportText: "Save a PDF with your answers, photos, designs and reflection, and send it to yourself or your teacher.",
-    savePdf: "Save or share PDF report", orEmail: "Or email it", askTeacherEmail: "Ask your teacher which address to use.", emailReport: "Email the report",
+    finalWhistleTitle: "Final whistle!", finishText: "All tasks done! Now get ready to show your class.",
+    step1: "1 · Big question", bigPh: "Talk first, then write.", step2: "2 · What helped you?",
+    hardestQ: "Which challenge was the hardest?", chooseOne: "Choose one", howCrack: "How did you finally crack it?", strategiesQ: "Pick up to 3",
+    disagreeQ: "When you disagreed, how did your team decide?", step3: "3 · Remember this", takeawayQ: "One sentence for your class",
+    buildPres: "Make our presentation", presTip: "Each person presents one slide.",
+    step4: "4 · Report", reportText: "Save your results as a PDF.",
+    savePdf: "Save PDF", orEmail: "Or email it", askTeacherEmail: "Ask your teacher which address to use.", emailReport: "Email the report",
     making: "Making your report…", sending: "Sending…", shared: "Report shared.",
     downloaded: "The report should now be in your downloads. If nothing happened, this browser blocks downloads: try another browser.",
     pdfErr: "Couldn't make the report: {msg}", mailSent: "Sent to {to}. Check the inbox (and the spam folder).", mailErr: "Couldn't send the email ({msg}). Use “Save or share” instead.",
@@ -119,6 +119,13 @@
     resetYes: "Yes, clear everything", cancel: "Cancel", resetBtn: "Reset progress", progressCleared: "Progress cleared.", qrFail: "The QR code component didn't load.",
     draftBanner: "Test mode: this hunt uses unpublished changes from the content editor on this device. Every challenge is unlocked.",
     backToEditor: "Back to the editor", discardDraft: "Stop testing",
+    progressN: "{n} of {m}", addNote: "Add a note", whatToDo: "What to do", whereLabel: "Where",
+    do_choice: "Tap the right answer.", do_text: "Find the answer and type it.", do_order: "Use the arrows to sort.",
+    do_estimate: "Slide to your guess, then tap Check.", do_story: "Choose what to do.", do_spot: "Tap the mistakes on the bottom picture.",
+    do_scan: "Find the object, then scan its QR code.", do_photo: "Take a photo, then write why.", do_photohunt: "Tap a square to take a photo.",
+    do_physical: "Play the game, then fill in your results.", do_reaction: "Tap the big button when it turns green.",
+    do_design: "Pick a pattern and colours, then send.", do_draw: "Draw together, then send.", do_huddle: "Start the timer and talk.",
+    do_write: "Write your answer.",
     loadErrTitle: "Couldn't load the hunt", loadErrText: "Check your connection and reload the page."
   };
 
@@ -425,39 +432,41 @@
       "</header>" + (meta.draft && hunt ? '<div class="draftbar"><span>' + esc(t("draftBanner")) + '</span><span class="row"><button class="linkbtn" data-act="toeditor">' + esc(t("backToEditor")) + '</button><button class="linkbtn" data-act="stoptest">' + esc(t("discardDraft")) + "</button></span></div>" : "") +
       (hunt && !meta.translated && !meta.draft ? '<div class="draftbar">' + esc(t("notTranslated")) + "</div>" : "");
   }
-  function pitchSVG() {
-    return '<svg class="pitch" viewBox="0 0 400 260" preserveAspectRatio="xMidYMid slice" aria-hidden="true" fill="none" stroke="#fff" stroke-width="2">' +
-      '<rect x="10" y="10" width="380" height="240"/><line x1="200" y1="10" x2="200" y2="250"/><circle cx="200" cy="130" r="38"/>' +
-      '<rect x="10" y="70" width="56" height="120"/><rect x="334" y="70" width="56" height="120"/><circle cx="200" cy="130" r="3" fill="#fff"/></svg>';
+  function heroArt() {
+    return '<svg class="hero-art" viewBox="0 0 400 300" preserveAspectRatio="xMaxYMid slice" aria-hidden="true">' +
+      '<path d="M300 300 C318 230 320 170 306 118 L400 88 L400 300 Z" fill="var(--sand)"/>' +
+      '<polygon points="300,120 400,70 400,300 318,300 326,210" fill="var(--blue)"/>' +
+      '<polygon points="268,92 372,36 392,66 290,128" fill="var(--blue-deep)"/>' +
+      '<polygon points="320,30 388,-6 400,10 334,48" fill="var(--blue-line)"/>' +
+      '<polygon points="-10,-10 44,-10 92,40 78,48" fill="var(--blue-line)" opacity="0.7"/>' +
+      '<polygon points="0,282 26,270 34,290 0,300" fill="var(--blue-line)"/></svg>';
   }
 
   /* HOME */
   function vHome() {
-    return '<section class="hero">' + pitchSVG() +
-      '<div class="stack"><div class="row between"><div class="kicker">' + esc(t("appKicker", { museum: config.museum })) + "</div>" + langSelect("onturf") + "</div><h1>" + esc(t("heroTitle")).replace(/\n/g, "<br>") + "</h1>" +
-      '<p style="max-width:34ch">' + esc(t("heroText")) + "</p></div></section>" +
+    return '<section class="hero">' + heroArt() +
+      '<div class="stack hero-text"><div class="row between"><div class="kicker">' + esc(t("appKicker", { museum: config.museum })) + "</div>" + langSelect("onturf") + "</div><h1>" + esc(t("heroTitle")).replace(/\n/g, "<br>") + "</h1>" +
+      '<p style="max-width:26ch">' + esc(t("heroText")) + "</p></div></section>" +
       '<div class="stack" style="margin-top:24px"><div class="label">' + esc(t("chooseHunt")) + "</div>" +
       huntIndex.filter((x) => !x.h.staff).map(({ id, h }) => {
         const raw = store.get("museum-hunt:" + id); let done = 0; try { done = raw ? Object.values(JSON.parse(raw).stations || {}).filter((x) => x.solved).length : 0; } catch (e) {}
         const tt = titles[id] || h;
-        return '<button class="card huntcard" data-act="open" data-id="' + esc(id) + '" style="--c:' + esc(h.accent) + '"><span class="stripe"></span><span class="body">' +
-          "<h3>" + esc(tt.title) + '</h3><span class="muted">' + esc(tt.subtitle) + '</span><span class="small muted">' + esc(t("challengesCount", { n: h.stations.length })) + " · " + esc(h.duration) +
-          (done ? " · <b>" + esc(t("solvedOnPhone", { n: done })) + "</b>" : "") + "</span></span></button>";
+        return '<button class="card huntcard" data-act="open" data-id="' + esc(id) + '"><span class="body"><h3>' + esc(tt.title) + '</h3><span class="muted">' + esc(tt.subtitle) + '</span>' +
+          '<span class="small muted">' + esc(h.duration) + (done ? " · <b>" + esc(t("solvedOnPhone", { n: done })) + "</b>" : "") + '</span></span><span class="go" aria-hidden="true">→</span></button>';
       }).join("") +
-      '<div class="pitch-line" style="margin-top:12px"></div><button class="linkbtn" data-act="teacher">' + esc(t("forStaff")) + "</button></div>";
+      '<button class="linkbtn" data-act="teacher" style="margin-top:8px">' + esc(t("forStaff")) + "</button></div>";
   }
 
   /* INTRO / TEAM SETUP */
   function vIntro() {
     const p = S.team.players.concat(["", "", "", ""]).slice(0, Math.max(4, S.team.players.length));
     const levels = levelsOf(hunt), R = routesOf(hunt), hasMissions = (hunt.missions || []).length && (hunt.missionEvery ?? 3);
+    const steps = ["how1", "how2"].concat(hasMissions ? ["how3"] : [], ["how4"]);
     return band(hunt.title, { back: "home", score: false }) +
       '<div class="stack" style="margin-top:22px">' +
-      '<div class="stack-sm"><div class="label">' + esc(hunt.subtitle) + "</div><h1>" + esc(hunt.title) + '</h1><p class="pre">' + esc(pick(hunt.intro)) + "</p></div>" +
-      '<div class="card stack"><h3>' + esc(t("howItWorks")) + "</h3>" +
-      '<ol class="prompts"><li><b>' + esc(t("how1")) + "</b></li><li>" + esc(t("how2", { n: HINT_COST })) + "</li><li>" + esc(t("how3")) + "</li>" +
-      (hasMissions ? "<li>" + esc(t("how4")) + "</li>" : "") + "<li>" + esc(t("how5")) + "</li></ol></div>" +
-      '<form class="card stack" id="teamform"><h3>' + esc(t("yourTeam")) + "</h3>" +
+      '<div class="stack-sm"><h1>' + esc(hunt.title) + '</h1><p class="lead">' + esc(pick(hunt.intro)) + "</p></div>" +
+      '<ol class="steps">' + steps.map((k, i) => '<li><span class="stepnum">' + (i + 1) + "</span><span>" + esc(t(k, { n: HINT_COST })) + "</span></li>").join("") + "</ol>" +
+      '<form class="card stack" id="teamform">' +
       '<label class="stack-sm"><span class="label">' + esc(t("teamName")) + '</span><input type="text" id="teamname" maxlength="40" required placeholder="' + esc(t("teamNamePh")) + '" value="' + esc(S.team.name) + '"></label>' +
       '<div class="stack-sm"><span class="label">' + esc(t("playerNames")) + '</span><div class="players">' +
       p.map((n, i) => '<input type="text" id="player' + i + '" maxlength="20" placeholder="' + esc(t("playerN", { n: i + 1 })) + '" value="' + esc(n) + '" aria-label="' + esc(t("playerN", { n: i + 1 })) + '">').join("") +
@@ -467,10 +476,9 @@
         "</div></fieldset>" : "") +
       (R > 1 ? '<fieldset class="stack-sm"><legend class="label">' + esc(t("yourGroup")) + '</legend><div class="row">' +
         Array.from({ length: R }, (_, i) => i + 1).map((g) => '<label class="chip radio"><input type="radio" name="group" value="' + g + '"' + (S.group === g ? " checked" : "") + (g === 1 ? " required" : "") + "><span>" + esc(t("groupN", { n: g })) + "</span></label>").join("") +
-        '</div><span class="small muted">' + esc(S.group ? t("groupFromQR") : t("groupAsk")) + " " + esc(t("groupWhy")) + "</span></fieldset>" : "") +
-      '<div class="stack-sm"><span class="label">' + esc(t("rolesRotate")) + '</span><div class="roles">' +
-      ROLE_NAMES.map((r) => '<div class="role"><b>' + esc(t("role_" + r)) + '</b><div class="small muted">' + esc(t("job_" + r)) + "</div></div>").join("") + "</div></div>" +
-      '<button class="btn primary block" type="submit">' + esc(t("kickOff")) + "</button></form></div>";
+        '</div><span class="small muted">' + esc(S.group ? t("groupFromQR") : t("groupAsk")) + "</span></fieldset>" : "") +
+      '<p class="small muted">' + esc(t("rolesRotate")) + ": " + ROLE_NAMES.map((r) => esc(t("role_" + r))).join(" · ") + "</p>" +
+      '<button class="btn primary block big" type="submit">' + esc(t("kickOff")) + " →</button></form></div>";
   }
   after.intro = () => {
     $("#teamform").addEventListener("submit", (e) => {
@@ -518,16 +526,19 @@
     if (pos >= q.length || !unlocked(pos)) pos = currentIndex();
     const s = q[pos], x = st(s.id), mis = isMission(s), roles = rolesFor(pos);
     const who = mis ? holderAt(s.role, pos) : "";
-    let html = band((pos + 1) + " / " + q.length + " · " + fillName(s.title, s, pos), { back: "map" }) +
-      '<article class="stack" style="margin-top:20px">' +
-      '<div class="stack-sm"><div class="label">' + (mis ? esc(t("personalMission")) + " · " + esc(t("role_" + s.role)) : esc(t("challengeN", { n: pos + 1 })) + " · " + esc(t("type_" + s.task.type))) + "</div>" +
-      "<h1>" + esc(fillName(s.title, s, pos)) + '</h1><div class="zone">' + ico.pin + esc(s.zone || "") + "</div></div>";
+    const pct = Math.round(100 * solvedCount() / q.length);
+    let html = band(t("progressN", { n: pos + 1, m: q.length }) + " · " + hunt.title, { back: "map" }) +
+      '<div class="progress" role="progressbar" aria-valuemin="0" aria-valuemax="' + q.length + '" aria-valuenow="' + solvedCount() + '"><i style="width:' + pct + '%"></i></div>' +
+      '<article class="stack" style="margin-top:18px">' +
+      '<div class="row tags"><span class="tag' + (mis ? " mission" : "") + '">' + (mis ? ico.star + " " + esc(t("personalMission")) : esc(t("challengeN", { n: pos + 1 }))) + "</span>" +
+      (s.zone ? '<span class="tag ghost">' + ico.pin + " " + esc(s.zone) + "</span>" : "") + "</div>" +
+      "<h1>" + esc(fillName(s.title, s, pos)) + "</h1>";
     if (mis) html += '<div class="missioncard">' + ico.star + '<div class="stack-sm"><span class="label">' + esc(who ? t("missionFor") : t("yourMission")) + "</span>" + (who ? '<span class="name">' + esc(who) + "</span>" : "") +
-      '<span class="small">' + esc(t("role_" + s.role)) + ": " + esc(t("job_" + s.role)) + "</span></div></div>";
-    else if (roles) html += '<div class="rolestrip" aria-label="' + esc(t("rolesForChallenge")) + '">' + roles.map((r) => '<span class="chip"><b>' + esc(t("role_" + r.role)) + "</b> " + esc(r.who) + "</span>").join("") + "</div>";
-    html += '<p class="pre">' + esc(fillName(pick(s.challenge), s, pos)) + "</p>";
-    if (s.think && !x.solved) html += '<div class="think stack-sm"><div class="label">' + esc(t("beforeAnswer")) + "</div><p>" + esc(pick(s.think)) + "</p></div>";
+      '<span class="small">' + esc(t("role_" + s.role)) + "</span></div></div>";
+    else if (roles && !x.solved) html += '<div class="rolestrip" aria-label="' + esc(t("rolesForChallenge")) + '">' + roles.map((r) => '<span class="chip"><b>' + esc(t("role_" + r.role)) + "</b> " + esc(r.who) + "</span>").join("") + "</div>";
+    html += '<p class="lead pre">' + esc(fillName(pick(s.challenge), s, pos)) + "</p>";
     if (s.media) html += mediaHTML(s.media);
+    if (!x.solved) html += '<div class="do"><span class="do-ico" aria-hidden="true">→</span><span>' + esc(t("do_" + s.task.type)) + "</span></div>";
     html += '<div id="task">' + (x.solved ? solvedHTML(s, x) : taskHTML(s, x)) + "</div>";
     if (!x.solved && s.hints && s.hints.length) html += hintsHTML(s, x);
     if (!x.solved) html += '<div class="row" style="justify-content:flex-end"><button class="linkbtn small" data-act="staff">' + esc(t("staffUnlock")) + "</button></div>";
@@ -685,20 +696,21 @@
     const imgs = imagesOf(s, x);
     if (imgs.length === 1) ev += '<img class="shot" src="' + imgs[0].src + '" alt="' + esc(t("yourAnswer")) + '">';
     if (imgs.length > 1) ev += '<div class="gallery">' + imgs.map((i) => '<figure><img src="' + i.src + '" alt=""><figcaption>' + esc(i.caption) + "</figcaption></figure>").join("") + "</div>";
-    if (x.answer) ev += "<p><b>" + esc(x.answer) + "</b></p>";
     if (x.text && tk.type !== "text") ev += '<p class="pre">' + esc(x.text) + "</p>";
+    else if (x.answer && tk.type !== "spot") ev += "<p>" + esc(x.answer) + "</p>";
     if (tk.type === "spot") ev += '<ul class="prompts">' + tk.spots.map((sp) => "<li>" + esc(sp.label || "") + "</li>").join("") + "</ul>";
     let objCard = "";
     if (tk.type === "scan") { const o = objFor(tk.object || codesOf(tk)[0]); if (o) objCard = objectCardHTML(o, tk.object); }
     const nextUnsolved = q.findIndex((y, i) => i > pos && !isSolved(y));
-    const nextBtn = allSolved() ? '<button class="btn primary block" data-act="finish">' + esc(t("finalWhistle")) + "</button>"
-      : '<button class="btn primary block" data-act="station" data-i="' + (nextUnsolved >= 0 ? nextUnsolved : currentIndex()) + '">' + esc(t("nextChallenge")) + "</button>";
-    return '<div class="stack"><div class="unlock stack-sm"><div class="big">+' + x.points + "</div><h2>" + esc(t(allSolved() ? "huntComplete" : "unlocked")) + "</h2>" +
-      (x.staff ? '<p class="small muted">' + esc(t("unlockedByStaff")) + "</p>" : "") + "</div>" + objCard +
-      (ev ? '<div class="card stack-sm"><div class="label">' + esc(t(tk.type === "story" ? "storyEnded" : "yourAnswer")) + "</div>" + ev + "</div>" : "") +
-      (s.explain ? '<div class="card stack-sm"><div class="label">' + esc(t("didYouKnow")) + "</div><p>" + esc(pick(s.explain)) + "</p></div>" : "") +
-      (s.note ? '<label class="stack-sm"><span class="label">' + esc(t("notebook")) + "</span><span>" + esc(pick(s.note)) + '</span><textarea id="note" placeholder="' + esc(t("notebookPh")) + '">' + esc(x.note || "") + "</textarea></label>" : "") +
-      nextBtn + '<button class="btn ghost block" data-act="map">' + esc(t("matchProgress")) + "</button></div>";
+    const nextBtn = allSolved() ? '<button class="btn primary block big" data-act="finish">' + esc(t("finalWhistle")) + " →</button>"
+      : '<button class="btn primary block big" data-act="station" data-i="' + (nextUnsolved >= 0 ? nextUnsolved : currentIndex()) + '">' + esc(t("nextChallenge")) + " →</button>";
+    return '<div class="stack"><div class="unlock"><div class="tick" aria-hidden="true">✓</div><div class="stack-sm"><h2>' + esc(t(allSolved() ? "huntComplete" : "unlocked")) + '</h2><span class="pts">+' + x.points + " " + esc(t("ptsChip")) + "</span>" +
+      (x.staff ? '<span class="small muted">' + esc(t("unlockedByStaff")) + "</span>" : "") + "</div></div>" + objCard +
+      (s.explain ? '<div class="fact"><b>' + esc(t("didYouKnow")) + "</b> " + esc(pick(s.explain)) + "</div>" : "") +
+      (ev ? '<div class="evidence">' + ev + "</div>" : "") +
+      nextBtn +
+      (s.note ? '<details class="notebox"' + (x.note ? " open" : "") + "><summary>" + esc(t("addNote")) + '</summary><label class="stack-sm"><span class="small muted">' + esc(pick(s.note)) + '</span><textarea id="note" placeholder="' + esc(t("notebookPh")) + '">' + esc(x.note || "") + "</textarea></label></details>" : "") +
+      '<button class="linkbtn center" data-act="map">' + esc(t("matchProgress")) + "</button></div>";
   }
 
   function mediaHTML(m) {
@@ -1115,8 +1127,7 @@
   /* FINISH */
   function vFinish() {
     if (!S.finishedAt) { S.finishedAt = Date.now(); save(); }
-    const R = S.reflection, q = seq();
-    const opts = q.map((s, i) => '<option value="' + esc(s.id) + '"' + (R.hardest === s.id ? " selected" : "") + ">" + (i + 1) + ". " + esc(fillName(s.title, s, i)) + "</option>").join("");
+    const R = S.reflection;
     const strats = Array.from({ length: 10 }, (_, i) => "strat_" + (i + 1));
     return band(hunt.title, { back: "map" }) +
       '<div class="stack" style="margin-top:20px">' +
@@ -1126,22 +1137,18 @@
       '<div class="stat"><div class="label">' + esc(t("hints")) + '</div><div class="v">' + totalHints() + "</div></div></div>" +
       '<form class="stack" id="reflect">' +
       '<div class="card stack"><div class="label">' + esc(t("step1")) + "</div><h3>" + esc(pick(hunt.bigQuestion)) + '</h3><textarea id="r-big" placeholder="' + esc(t("bigPh")) + '">' + esc(R.big || "") + "</textarea></div>" +
-      '<div class="card stack"><div class="label">' + esc(t("step2")) + "</div>" +
-      '<label class="stack-sm"><span>' + esc(t("hardestQ")) + '</span><select id="r-hardest"><option value="">' + esc(t("chooseOne")) + "</option>" + opts + "</select></label>" +
-      '<label class="stack-sm"><span>' + esc(t("howCrack")) + '</span><textarea id="r-how" style="min-height:80px">' + esc(R.how || "") + "</textarea></label>" +
-      '<div class="stack-sm"><span>' + esc(t("strategiesQ")) + '</span><div class="row">' +
+      '<div class="card stack"><div class="label">' + esc(t("step2")) + '</div><span class="small muted">' + esc(t("strategiesQ")) + '</span><div class="row">' +
       strats.map((v) => '<button type="button" class="chip' + (R.strategies.includes(v) ? " on" : "") + '" data-act="strategy" data-v="' + v + '" aria-pressed="' + R.strategies.includes(v) + '">' + esc(t(v)) + "</button>").join("") + "</div></div>" +
-      '<label class="stack-sm"><span>' + esc(t("disagreeQ")) + '</span><textarea id="r-team" style="min-height:80px">' + esc(R.team || "") + "</textarea></label></div>" +
-      '<div class="card stack"><div class="label">' + esc(t("step3")) + '</div><label class="stack-sm"><span>' + esc(t("takeawayQ")) + '</span><textarea id="r-take" style="min-height:70px">' + esc(R.take || "") + "</textarea></label></div>" +
-      '<button class="btn primary block" type="submit">' + esc(t("buildPres")) + "</button>" +
-      '<p class="small muted">' + esc(t("presTip")) + "</p></form>" +
-      '<div class="card stack"><div class="label">' + esc(t("step4")) + "</div><p>" + esc(t("reportText")) + "</p>" +
-      '<button class="btn primary block" data-act="pdf" id="pdfbtn">' + esc(t("savePdf")) + "</button>" +
+      '<div class="card stack"><div class="label">' + esc(t("step3")) + '</div><label class="stack-sm"><span class="small muted">' + esc(t("takeawayQ")) + '</span><textarea id="r-take" style="min-height:70px">' + esc(R.take || "") + "</textarea></label></div>" +
+      '<button class="btn primary block big" type="submit">' + esc(t("buildPres")) + " →</button>" +
+      '<p class="small muted center">' + esc(t("presTip")) + "</p></form>" +
+      '<div class="card stack"><div class="label">' + esc(t("step4")) + '</div><span class="small muted">' + esc(t("reportText")) + "</span>" +
+      '<button class="btn ghost block" data-act="pdf" id="pdfbtn">' + esc(t("savePdf")) + "</button>" +
       (config.reportEmailEndpoint ? '<form id="mailform" class="stack-sm"><label class="stack-sm"><span class="label">' + esc(t("orEmail")) + '</span><input type="email" id="mailto" required placeholder="name@school.ch" autocomplete="email"></label><button class="btn ghost block" type="submit" id="mailbtn">' + esc(t("emailReport")) + '</button><span class="small muted">' + esc(t("askTeacherEmail")) + "</span></form>" : "") +
       '<p class="small muted" id="pdfmsg"></p></div></div>';
   }
   after.finish = () => {
-    const R = S.reflection, map = { "r-big": "big", "r-how": "how", "r-team": "team", "r-take": "take", "r-hardest": "hardest" };
+    const R = S.reflection, map = { "r-big": "big", "r-take": "take" };
     Object.entries(map).forEach(([id, k]) => { const el = $("#" + id); const f = () => { R[k] = el.value; save(); }; el.addEventListener("input", f); el.addEventListener("change", f); });
     $("#reflect").addEventListener("submit", (e) => { e.preventDefault(); go("present"); });
     const mf = $("#mailform"); if (mf) mf.addEventListener("submit", (e) => { e.preventDefault(); emailReport($("#mailto").value.trim()); });

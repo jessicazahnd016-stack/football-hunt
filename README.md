@@ -5,6 +5,14 @@ A browser-based scavenger hunt for school groups. Students scan a QR code, and t
 - **FORMATS.md** is the catalogue of question formats, mini games and personal missions.
 - This file explains how to change the content, translate it, and put it online.
 
+## Current test round (December 2026)
+
+- 3 hunts with 10 tasks each (8 challenges + 2 personal missions), every task a different format.
+- Each task has a separate version for ages 8–11, 12–15 and 16+ (see `variants` in the hunt files).
+- Short texts and a "What to do" line on every task.
+- English only for this round: the German and French app texts are still in `lang/`, but the hunt content isn't translated yet. To switch languages back on, add them to `languages` in `hunts/index.json`.
+- Colours and shapes follow the museum's presentation template. The official logo isn't used on the public test site.
+
 ## Changing the content: use the content editor
 
 Open the teachers' page (link at the bottom of the start screen) → **Open the content editor**, or go straight to `…/#editor`. It works best on a computer.
